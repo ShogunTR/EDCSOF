@@ -159,10 +159,10 @@
     "https://www.instagram.com/reel/Da7cA78IA7Q/"
    ],
    "fiyat": {
-    "standart": null,
-    "karbon": null,
+    "standart": 750.0,
+    "karbon": 1250.0,
     "ilan": null,
-    "adet_indirimi": null
+    "adet_indirimi": false
    }
   },
   {
@@ -189,10 +189,10 @@
     "https://www.instagram.com/reel/DaVnIQcKI5n/"
    ],
    "fiyat": {
-    "standart": null,
-    "karbon": null,
+    "standart": 1000.0,
+    "karbon": 1500.0,
     "ilan": null,
-    "adet_indirimi": null
+    "adet_indirimi": false
    }
   },
   {
