@@ -114,7 +114,7 @@ EXTRA = {
  "ar-125": {"ek_gorsel": ["img/ar-85-ar-125-1.jpg","img/ar-85-ar-125-2.jpg"]},
  "tabanca-stand": {"ek_gorsel_once": ["img/tabanca-stand-1.jpg","img/tabanca-stand-2.jpg","img/tabanca-stand-3.jpg","img/tabanca-stand-4.jpg"]},
  "bust-kalemlik": {"ek_gorsel_once": ["img/bust-kalemlik-1.jpg","img/bust-kalemlik-2.jpg","img/bust-kalemlik-3.jpg","img/bust-kalemlik-4.jpg"]},
- "rrs": {"ek_gorsel_once": ["img/rrs-1.jpg","img/rrs-2.jpg","img/rrs-3.jpg","img/rrs-4.jpg"]},
+ "rrs": {"ek_gorsel_once": ["img/rrs-1.jpg","img/rrs-2.jpg","img/rrs-3.jpg","img/rrs-4.jpg","img/rrs-5.jpg"]},
  "rrs-ksg": {"ek_gorsel_once": ["img/rrs-ksg-1.jpg","img/rrs-ksg-2.jpg","img/rrs-ksg-3.jpg"]},
  "dryfire-sarjor": {"adet_maks": 3, "sor": ["Silah modeli:"]},
  "cup-holster": {"baslangic": True, "sor": ["Araç marka-modeli:", "Tabanca marka-modeli:"]},
