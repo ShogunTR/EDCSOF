@@ -878,6 +878,36 @@
    "malzeme": null
   },
   {
+   "id": "yivli-kutu",
+   "kategori": "depolama",
+   "ad": "Yivli Tüfek Fişek Taşıma Kutusu (7.62 / .308 / .338 vb.)",
+   "durum": "Siparişe üretim",
+   "aciklama": "7.62, .308, .338 vb. yivli tüfek kalibreleri için kapaklı fişek taşıma kutusu. Sipariş esnasında mühimmat detaylarını belirtiniz.",
+   "ozellikler": [
+    "Yivli tüfek kalibrelerine göre üretilir",
+    "Kapaklı taşıma kutusu",
+    "Sipariş esnasında mühimmat detaylarını belirtiniz"
+   ],
+   "gorseller": [
+    "img/yivli-kutu-1.jpg",
+    "img/yivli-kutu-2.jpg",
+    "img/yivli-kutu-3.jpg"
+   ],
+   "instagram": [],
+   "video": [],
+   "fiyat": {
+    "standart": null,
+    "karbon": null,
+    "ilan": 750.0,
+    "adet_indirimi": false,
+    "kademe": []
+   },
+   "sor": [
+    "Mühimmat detayları (kalibre):"
+   ],
+   "malzeme": null
+  },
+  {
    "id": "muhimmat-100",
    "kategori": "depolama",
    "ad": "100'lük Mühimmat Kutusu (9mm)",

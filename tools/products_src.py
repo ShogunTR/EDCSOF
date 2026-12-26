@@ -72,6 +72,9 @@ P = [
  ("muhimmat-50", "depolama", "EDC SOF 4 Kutu Kapasiteli Manyetik Mühimmat Muhafaza Seti", [39], "Siparişe üretim", None,
   "Ofis, kasa veya çanta için modüler manyetik mühimmat kutusu ve 4'lü stant.",
   ["4 kutu, toplam 200 fişek kapasitesi (kutu başı 50 adet 9mm veya .380 ACP)","1-3 mıknatısla ayarlanabilir kapak sertliği","120 x 80 x 40 mm","Mıknatıslı 4'lü stant, vidalı montaj delikleri"]),
+ ("yivli-kutu", "depolama", "Yivli Tüfek Fişek Taşıma Kutusu (7.62 / .308 / .338 vb.)", [], "Siparişe üretim", None,
+  "7.62, .308, .338 vb. yivli tüfek kalibreleri için kapaklı fişek taşıma kutusu. Sipariş esnasında mühimmat detaylarını belirtiniz.",
+  ["Yivli tüfek kalibrelerine göre üretilir","Kapaklı taşıma kutusu","Sipariş esnasında mühimmat detaylarını belirtiniz"]),
  ("muhimmat-100", "depolama", "100'lük Mühimmat Kutusu (9mm)", [4], "Siparişe üretim", None,
   "100 fişek kapasiteli 9 mm mühimmat muhafaza kutusu.",
   ["100 adet 9 mm kapasite"]),
@@ -116,6 +119,7 @@ CATS = {"fisekik":"Fişeklikler","tufek":"Tüfek Tutucu & Askı","tabanca":"Taba
 
 # Ürüne özel ek alanlar: baslangic = fiyat "...'den başlayan"; sor = WhatsApp mesajına eklenecek sorular
 EXTRA = {
+ "yivli-kutu": {"ek_gorsel_once": ["img/yivli-kutu-1.jpg","img/yivli-kutu-2.jpg","img/yivli-kutu-3.jpg"], "sor": ["Mühimmat detayları (kalibre):"]},
  "turk-atalari": {"ek_gorsel_once": ["img/turk-atalari-1.jpg","img/turk-atalari-2.jpg","img/turk-atalari-3.jpg","img/turk-atalari-4.jpg","img/turk-atalari-5.jpg"]},
  "mlok-acil": {"ek_gorsel_once": ["img/mlok-acil-1.jpg","img/mlok-acil-2.jpg","img/mlok-acil-3.jpg","img/mlok-acil-4.jpg"]},
  "kalem-asker": {"ek_gorsel_once": ["img/kalem-asker-1.jpg","img/kalem-asker-2.jpg"], "yerel_video": ["vid/kalem-asker.mp4"]},
