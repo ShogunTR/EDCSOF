@@ -406,7 +406,7 @@ function updateOrder() {
   else if (p.fiyat.ilan != null && p.baslangic) { $('#d-estl').textContent = 'Başlangıç fiyatı · kesin fiyat marka-modele göre verilir'; $('#d-est').textContent = tl(p.fiyat.ilan) + "'den"; }
   else if (p.fiyat.ilan != null) { $('#d-estl').textContent = p._single ? `Birim fiyat · ${qty} adet toplam ${tl(p.fiyat.ilan * qty)}` : 'Son ilan fiyatı'; $('#d-est').textContent = tl(p.fiyat.ilan); }
   else { $('#d-estl').textContent = p.adet_maks && qty > p.adet_maks ? `${p.adet_maks} adetten fazlası için` : 'Fiyat'; $('#d-est').textContent = 'WhatsApp\'tan sorun'; }
-  const noColor = !p._single && mat === 'karbon';
+  const noColor = p.renk_yok === true || (!p._single && mat === 'karbon');
   $('#d-color').closest('label').hidden = noColor;
   const color = noColor ? '' : $('#d-color').value.trim();
   const msg = `Merhaba, EDC SOF web sitesinden yazıyorum.\nÜrün: ${p.ad}` + (p.versiyonlar ? `\nVersiyon: ${p.versiyonlar[ver].ad}` : '') + (p.secenek ? `\n${p.secenek.ad}: ${p.secenek.liste[sec]}` : '') + (p._single ? '' : `\nHammadde: ${S.malzemeler[mat].ad}`) + `\nAdet: ${qty}` + (color ? `\n${$('#d-colorl').textContent}: ${color}` : '') + (p.sor ? '\n' + p.sor.join('\n') : '') + `\nÜrün linki: ${location.origin}${location.pathname}#urun=${encodeURIComponent(p.id)}` + `\nFiyat ve teslim süresi hakkında bilgi alabilir miyim?`;

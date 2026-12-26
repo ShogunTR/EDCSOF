@@ -120,7 +120,7 @@ CATS = {"fisekik":"Fişeklikler","tufek":"Tüfek Tutucu & Askı","tabanca":"Taba
 # Ürüne özel ek alanlar: baslangic = fiyat "...'den başlayan"; sor = WhatsApp mesajına eklenecek sorular
 EXTRA = {
  "yivli-kutu": {"ek_gorsel_once": ["img/yivli-kutu-1.jpg","img/yivli-kutu-2.jpg","img/yivli-kutu-3.jpg"], "sor": ["Mühimmat detayları (kalibre):"]},
- "turk-atalari": {"ek_gorsel_once": ["img/turk-atalari-1.jpg","img/turk-atalari-2.jpg","img/turk-atalari-3.jpg","img/turk-atalari-4.jpg","img/turk-atalari-5.jpg"]},
+ "turk-atalari": {"renk_yok": True, "ek_gorsel_once": ["img/turk-atalari-1.jpg","img/turk-atalari-2.jpg","img/turk-atalari-3.jpg","img/turk-atalari-4.jpg","img/turk-atalari-5.jpg"]},
  "mlok-acil": {"ek_gorsel_once": ["img/mlok-acil-1.jpg","img/mlok-acil-2.jpg","img/mlok-acil-3.jpg","img/mlok-acil-4.jpg"]},
  "kalem-asker": {"ek_gorsel_once": ["img/kalem-asker-1.jpg","img/kalem-asker-2.jpg"], "yerel_video": ["vid/kalem-asker.mp4"]},
  "side-saddle": {"ek_gorsel": ["img/side-saddle-1.jpg","img/side-saddle-2.jpg"]},
