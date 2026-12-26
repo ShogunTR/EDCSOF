@@ -391,9 +391,9 @@
    "durum": "Siparişe üretim",
    "aciklama": "RRS'nin ince profilli versiyonu. Namluyu manyetik iç tutma yapısıyla sıkıca kavrar.",
    "ozellikler": [
-    "Mıknatıslı veya vidalı montaj",
-    "Dar kasalar için ince profil",
-    "Üniversal tüfek uyumu"
+    "3 namlu grubu: Yivli / 36 Ga, 12-20 Cal (Ø 25 mm'ye kadar), PCP ve namlu giydirmeli 12-20 Cal (Ø 40 mm'ye kadar)",
+    "Her grupta Vidalı veya Manyetik montaj",
+    "Dar kasalar için ince profil"
    ],
    "gorseller": [
     "img/DceLNBBoJUa.jpg",
@@ -408,14 +408,40 @@
     "https://www.instagram.com/reel/DdVeUKxokxI/"
    ],
    "fiyat": {
-    "standart": null,
+    "standart": 1750.0,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null,
+    "adet_indirimi": false,
     "kademe": []
    },
    "malzeme": [
     "standart"
+   ],
+   "versiyonlar": [
+    {
+     "ad": "Yivli / 36 Ga · Vidalı",
+     "fiyat": 1750.0
+    },
+    {
+     "ad": "Yivli / 36 Ga · Manyetik",
+     "fiyat": 2000.0
+    },
+    {
+     "ad": "12-20 Cal (namlu Ø 25 mm'ye kadar) · Vidalı",
+     "fiyat": 2000.0
+    },
+    {
+     "ad": "12-20 Cal (namlu Ø 25 mm'ye kadar) · Manyetik",
+     "fiyat": 2250.0
+    },
+    {
+     "ad": "PCP ve namlu giydirmeli 12-20 Cal (Ø 40 mm'ye kadar) · Vidalı",
+     "fiyat": 2250.0
+    },
+    {
+     "ad": "PCP ve namlu giydirmeli 12-20 Cal (Ø 40 mm'ye kadar) · Manyetik",
+     "fiyat": 2500.0
+    }
    ]
   },
   {

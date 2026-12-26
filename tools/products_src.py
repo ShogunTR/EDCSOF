@@ -38,7 +38,7 @@ P = [
   ["İki versiyon: Vidalı veya Manyetik (neodyum mıknatıslı)","Dipçik tablası dahil","Çizmeyen esnek iç tutma yapısı","36 GA, .410 ve yivli/av tüfekleriyle üniversal uyum","Renk kombinasyonu seçilebilir"]),
  ("srs", "tufek", "SRS Slim Retention System", [42,30], "Siparişe üretim", None,
   "RRS'nin ince profilli versiyonu. Namluyu manyetik iç tutma yapısıyla sıkıca kavrar.",
-  ["Mıknatıslı veya vidalı montaj","Dar kasalar için ince profil","Üniversal tüfek uyumu"]),
+  ["3 namlu grubu: Yivli / 36 Ga, 12-20 Cal (Ø 25 mm'ye kadar), PCP ve namlu giydirmeli 12-20 Cal (Ø 40 mm'ye kadar)","Her grupta Vidalı veya Manyetik montaj","Dar kasalar için ince profil"]),
  ("rrs-ksg", "tufek", "RRS KEL-TEC KSG .410 Özel", [24], "Siparişe üretim", None,
   "KEL-TEC KSG .410 için özel üretilmiş Rifle Retention System.",
   ["Mıknatıslı veya vidalı montaj","Dipçik desteği","Renk kombinasyonu seçilebilir"]),
