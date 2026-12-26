@@ -219,8 +219,8 @@ dialog::backdrop{background:rgba(0,0,0,.72)}
   <div class="wrap">
     <div class="fact"><b id="f-count">36</b><span>3D üretim ürün</span></div>
     <div class="fact"><b>2 yıl</b><span>imalat ve hammadde garantisi</span></div>
-    <div class="fact"><b>2 hammadde</b><span>standart veya karbon fiber polimer</span></div>
-    <div class="fact"><b>Siparişe özel</b><span>renk ve adet sizin seçiminiz</span></div>
+    <div class="fact"><b>3 taksit</b><span>2.500 TL ve üzeri, vade farksız</span></div>
+    <div class="fact"><b>Ücretsiz kargo</b><span>tüm siparişlerde</span></div>
   </div>
 </div>
 
@@ -258,6 +258,7 @@ dialog::backdrop{background:rgba(0,0,0,.72)}
         <tbody id="tiers"></tbody>
       </table>
     </div>
+    <ul class="note" id="genel"></ul>
     <p class="note">Toplu alım, bayi ve kurum siparişleri için özel fiyat verilir.</p>
   </div>
 </section>
@@ -313,6 +314,7 @@ dialog::backdrop{background:rgba(0,0,0,.72)}
           <label>Renk / not <input id="d-color" type="text" placeholder="ör. siyah, kırmızı-gri"></label>
         </div>
         <div class="est"><span id="d-estl">Tahmini birim fiyat</span><b id="d-est"></b></div>
+        <p class="note" style="margin:0">Kargo ücretsiz · 2.500 TL ve üzeri vade farksız 3 taksit</p>
         <a class="btn btn-wa" id="d-wa" href="#" target="_blank" rel="noopener">WhatsApp'tan sipariş ver</a>
       </div>
       <p class="ig" id="d-ig"></p>
@@ -426,6 +428,7 @@ Promise.all([fetch('data/ayarlar.json').then(r => r.json()), fetch('data/product
   const sw = { standart: ['#b3261e', '#1f4fa3', '#3f7d3a', '#8a8d90', '#f1f1ee'], karbon: ['#111', '#1c1c1c'] };
   $('#mats').innerHTML = Object.entries(S.malzemeler).map(([k, v]) => `<div class="mat"><span class="eyebrow">${k === 'karbon' ? 'Dayanıklılık' : 'Ekonomik'}</span><h3>${esc(v.ad)}</h3><p>${esc(v.aciklama)}</p><div class="swatches">${(sw[k] || []).map(c => `<i style="background:${c}"></i>`).join('')}</div></div>`).join('');
   $('#tiers').innerHTML = S.kademeler.map(t => `<tr><td>${esc(t.etiket)}</td><td>${t.indirim == null ? 'Adet arttıkça düşer · WhatsApp\'tan sorun' : t.indirim ? '%' + t.indirim + ' indirimli' : 'Liste fiyatı'}</td></tr>`).join('');
+  $('#genel').innerHTML = (S.genel_bilgi || []).map(t => `<li>${esc(t)}</li>`).join('');
   chips(); render();
   const m = location.hash.match(/^#urun=(.+)$/); if (m && DATA.urunler.some(p => p.id === m[1])) open(m[1]);
 });
