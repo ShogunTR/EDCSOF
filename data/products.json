@@ -218,7 +218,7 @@
    ],
    "fiyat": {
     "standart": null,
-    "karbon": null,
+    "karbon": 650.0,
     "ilan": null,
     "adet_indirimi": null
    }

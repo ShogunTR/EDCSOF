@@ -165,7 +165,7 @@ dialog::backdrop{background:rgba(0,0,0,.72)}
 .close{position:absolute;right:.6rem;top:.6rem;z-index:2;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:rgba(15,16,14,.85);color:var(--ink);font-size:1.3rem;cursor:pointer}
 .order{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1rem;display:grid;gap:.8rem}
 .order label{display:grid;gap:.35rem;font:500 .75rem/1 var(--f-m);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.seg{display:grid;grid-template-columns:1fr 1fr;gap:.4rem}
+.seg{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:.4rem}
 .seg button{padding:.65rem .5rem;border:1px solid var(--line);border-radius:4px;background:var(--surface2);color:var(--ink);font:600 .88rem var(--f-b);cursor:pointer}
 .seg button[aria-pressed="true"]{border-color:var(--accent);background:rgba(201,164,106,.14)}
 .order input{font:400 1rem var(--f-b);padding:.6rem .7rem;border:1px solid var(--line);border-radius:4px;background:var(--surface2);color:var(--ink);width:100%}
@@ -404,7 +404,10 @@ function open(id) {
   $('#d-thumbs').innerHTML = media.length > 1 ? media.map((m, i) => `<button aria-label="${m.type === 'vid' ? 'Video' : 'Görsel ' + (i + 1)}">${m.type === 'img' ? `<img src="${m.src}" alt="">` : '▶<br>VİDEO'}</button>`).join('') : '';
   $('#d-thumbs').querySelectorAll('button').forEach((b, i) => b.onclick = () => showMedia(i));
   if (media[0].type === 'ph') $('#d-main').innerHTML = `<div class="ph" style="min-height:360px"><div><b>EDC SOF</b>FOTOĞRAF YAKINDA</div></div>`; else showMedia(0);
-  $('#d-mat').innerHTML = Object.entries(S.malzemeler).map(([k, v]) => `<button type="button" data-m="${k}" aria-pressed="${k === mat}">${esc(v.ad)}</button>`).join('');
+  let mats = Object.entries(S.malzemeler).filter(([k]) => p.fiyat[k] != null);
+  if (!mats.length) mats = Object.entries(S.malzemeler);
+  if (!mats.some(([k]) => k === mat)) mat = mats[0][0];
+  $('#d-mat').innerHTML = mats.map(([k, v]) => `<button type="button" data-m="${k}" aria-pressed="${k === mat}">${esc(v.ad)}</button>`).join('');
   $('#d-mat').querySelectorAll('button').forEach(b => b.onclick = () => { mat = b.dataset.m; $('#d-mat').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); updateOrder(); });
   $('#d-qty').value = 1; $('#d-color').value = '';
   $('#d-ig').innerHTML = p.instagram.length ? 'Instagram gönderileri: ' + p.instagram.map((u, i) => `<a href="${u}" target="_blank" rel="noopener">${i + 1}</a>`).join(' · ') : '';
