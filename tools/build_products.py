@@ -15,7 +15,7 @@ for pid, cat, name, idx, status, price, desc, feats in P:
         "id": pid, "kategori": cat, "ad": name, "durum": status,
         "aciklama": desc, "ozellikler": feats,
         "gorseller": imgs, "instagram": links,
-        "video": [l for l, p in zip(links, ps) if p['type'] == 'R'],
+        "video": ex.pop('yerel_video', []) + [l for l, p in zip(links, ps) if p['type'] == 'R'],
         "fiyat": {"standart": None, "karbon": None, "ilan": price},
         **ex,
     })

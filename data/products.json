@@ -267,7 +267,8 @@
    ],
    "gorseller": [
     "img/DfZK8RroAB1.jpg",
-    "img/DfX8HUHIkBe.jpg"
+    "img/DfX8HUHIkBe.jpg",
+    "img/side-saddle-1.jpg"
    ],
    "instagram": [
     "https://www.instagram.com/reel/DfZK8RroAB1/",
@@ -569,6 +570,7 @@
     "https://www.instagram.com/reel/DhEFu9BIuDJ/"
    ],
    "video": [
+    "vid/qdp-bantli.mp4",
     "https://www.instagram.com/reel/DhEFu9BIuDJ/"
    ],
    "fiyat": {
@@ -582,6 +584,13 @@
       "standart": 625.0,
       "karbon": null
      }
+    ]
+   },
+   "secenek": {
+    "ad": "Montaj",
+    "liste": [
+     "Vidalı",
+     "Bantlı (3M VHB)"
     ]
    },
    "malzeme": [
@@ -641,6 +650,7 @@
     "https://www.instagram.com/reel/De61gnTo6Km/"
    ],
    "video": [
+    "vid/solid-1.mp4",
     "https://www.instagram.com/reel/De61gnTo6Km/"
    ],
    "fiyat": {
