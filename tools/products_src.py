@@ -113,6 +113,7 @@ CATS = {"fisekik":"Fişeklikler","tufek":"Tüfek Tutucu & Askı","tabanca":"Taba
 
 # Ürüne özel ek alanlar: baslangic = fiyat "...'den başlayan"; sor = WhatsApp mesajına eklenecek sorular
 EXTRA = {
+ "mlok-acil": {"ek_gorsel_once": ["img/mlok-acil-1.jpg","img/mlok-acil-2.jpg","img/mlok-acil-3.jpg","img/mlok-acil-4.jpg"]},
  "kalem-asker": {"ek_gorsel_once": ["img/kalem-asker-1.jpg","img/kalem-asker-2.jpg"], "yerel_video": ["vid/kalem-asker.mp4"]},
  "side-saddle": {"ek_gorsel": ["img/side-saddle-1.jpg"]},
  "qdp-askı": {"ek_gorsel_once": ["img/qdp-aski-1.jpg","img/qdp-aski-2.jpg"], "yerel_video": ["vid/qdp-bantli.mp4"], "secenek": {"ad": "Montaj", "liste": ["Vidalı", "Bantlı (3M VHB)"]}},
