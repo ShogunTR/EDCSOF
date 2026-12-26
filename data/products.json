@@ -779,11 +779,11 @@
   {
    "id": "muhimmat-50",
    "kategori": "depolama",
-   "ad": "Manyetik Mühimmat Kutu Seti (50'li, 9mm / .380)",
+   "ad": "EDC SOF 4 Kutu Kapasiteli Manyetik Mühimmat Muhafaza Seti",
    "durum": "Siparişe üretim",
    "aciklama": "Ofis, kasa veya çanta için modüler manyetik mühimmat kutusu ve 4'lü stant.",
    "ozellikler": [
-    "50 adet 9mm veya .380 ACP kapasite",
+    "4 kutu, toplam 200 fişek kapasitesi (kutu başı 50 adet 9mm veya .380 ACP)",
     "1-3 mıknatısla ayarlanabilir kapak sertliği",
     "120 x 80 x 40 mm",
     "Mıknatıslı 4'lü stant, vidalı montaj delikleri"
@@ -800,8 +800,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null,
-    "adet_indirimi": null,
+    "ilan": 3500.0,
+    "adet_indirimi": false,
     "kademe": []
    },
    "malzeme": null
