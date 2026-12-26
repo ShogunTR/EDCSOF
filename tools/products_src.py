@@ -80,7 +80,7 @@ P = [
   ["Farklı sandık ölçülerine uygun üretim","Hafif, kompakt ve ekonomik"]),
  ("ar-125", "egitim", "AR-125 Taktik Eğitim Bıçağı", [46], "Siparişe üretim", None,
   "Çelikten 6 kat hafif, %100 metal içermeyen eğitim ve demonstrasyon bıçağı. Kesici özelliği yoktur.",
-  ["Vida, pim veya metal bileşen yok","Karbon fiber kompozit gövde","AR-15 kurma kolu şeklinde T-kabza","MOLLE uyumlu taktik kılıf"]),
+  ["Vida, pim veya metal bileşen yok","Karbon fiber kompozit gövde","AR-15 kurma kolu şeklinde T-kabza","MOLLE uyumlu taktik kılıf","Kargo dahil"]),
  ("egitim-modeli", "egitim", "Eğitim & Simülasyon Tabanca Modelleri", [43], "Siparişe üretim", None,
   "Manipülasyon antrenmanı, sınıf içi eğitim ve kılıf çekiş pratiği için birebir ölçülü, işlevsiz eğitim modelleri.",
   ["Standart Kydex/polimer kılıflarla uyumlu ölçüler","Yüksek darbe dayanımı","Beretta, Canik, CZ, Glock, FN, SIG gibi geniş model listesi"]),

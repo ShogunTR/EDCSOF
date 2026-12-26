@@ -869,7 +869,8 @@
     "Vida, pim veya metal bileşen yok",
     "Karbon fiber kompozit gövde",
     "AR-15 kurma kolu şeklinde T-kabza",
-    "MOLLE uyumlu taktik kılıf"
+    "MOLLE uyumlu taktik kılıf",
+    "Kargo dahil"
    ],
    "gorseller": [
     "img/Db8bVnpIx5Q.jpg"
@@ -882,12 +883,20 @@
    ],
    "fiyat": {
     "standart": null,
-    "karbon": null,
+    "karbon": 975.0,
     "ilan": null,
-    "adet_indirimi": null,
-    "kademe": []
+    "adet_indirimi": true,
+    "kademe": [
+     {
+      "min": 2,
+      "standart": null,
+      "karbon": 750.0
+     }
+    ]
    },
-   "malzeme": null
+   "malzeme": [
+    "karbon"
+   ]
   },
   {
    "id": "egitim-modeli",
