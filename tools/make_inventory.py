@@ -12,7 +12,7 @@ BF = Font(name='Arial'); IN = Font(name='Arial', color='0000FF'); thin = Side(st
 BR = Border(top=thin, bottom=thin, left=thin, right=thin); YEL = PatternFill('solid', start_color='FFF6D6')
 wb = Workbook(); ws = wb.active; ws.title = '3D Envanter'
 cols = [('Kod',16),('Ürün adı',40),('Kategori',22),('Durum',16),('Stok adedi',11),('Standart polimer fiyatı (TL)',16),('Karbon fiber fiyatı (TL)',16),
-        ('Son ilan fiyatı (TL)',14),('5+ adet birim fiyat (TL)',14),('10+ adet birim fiyat (TL)',14),('Renk seçenekleri',22),('Fotoğraf',22),('Video',8),('Instagram linki',46),('Not',40),('Adet indirimi',13)]
+        ('Tek fiyat / son ilan fiyatı (TL)',14),('5+ adet birim fiyat (TL)',14),('10+ adet birim fiyat (TL)',14),('Renk seçenekleri',22),('Fotoğraf',22),('Video',8),('Instagram linki',46),('Not',40),('Adet indirimi',13)]
 for i,(c,w) in enumerate(cols,1):
     x = ws.cell(row=1, column=i, value=c); x.font = HF; x.fill = HFILL; x.alignment = Alignment(wrap_text=True, vertical='center'); x.border = BR
     ws.column_dimensions[get_column_letter(i)].width = w

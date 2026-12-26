@@ -17,7 +17,7 @@ for row in ws.iter_rows(min_row=2, values_only=True):
     p['ad'] = row[col['Ürün adı']] or p['ad']
     p['fiyat']['standart'] = num(row[col['Standart polimer fiyatı (TL)']])
     p['fiyat']['karbon'] = num(row[col['Karbon fiber fiyatı (TL)']])
-    p['fiyat']['ilan'] = num(row[col['Son ilan fiyatı (TL)']])
+    p['fiyat']['ilan'] = num(row[col['Tek fiyat / son ilan fiyatı (TL)'] if 'Tek fiyat / son ilan fiyatı (TL)' in col else col['Son ilan fiyatı (TL)']])
     ind = row[col['Adet indirimi']] if 'Adet indirimi' in col else None
     p['fiyat']['adet_indirimi'] = {'Var': True, 'Yok': False}.get(ind)
     oz = row[col['Özel adet fiyatı (adet: polimer/karbon birim)']] if 'Özel adet fiyatı (adet: polimer/karbon birim)' in col else None

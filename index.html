@@ -20,6 +20,7 @@
   --gl:max(16px,env(safe-area-inset-left,0px)); --gr:max(16px,env(safe-area-inset-right,0px));
 }
 *,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--f-b)}
@@ -389,10 +390,10 @@ function updateOrder() {
   const p = cur, qty = Math.max(1, parseInt($('#d-qty').value) || 1);
   const u = unitPrice(p, mat, qty);
   if (u != null) { const kd = (p.fiyat.kademe || []).filter(k => k[mat] != null).map(k => `${k.min}+ adet ${tl(k[mat])}/adet`).join(', '); $('#d-estl').textContent = `Birim fiyat · ${qty} adet toplam ${tl(u * qty)}` + (kd ? ` · ${kd}` : p.fiyat.adet_indirimi === false ? ' · adet indirimi yok' : ''); $('#d-est').textContent = tl(u); }
-  else if (p.fiyat.ilan != null) { $('#d-estl').textContent = 'Son ilan fiyatı'; $('#d-est').textContent = tl(p.fiyat.ilan); }
+  else if (p.fiyat.ilan != null) { $('#d-estl').textContent = p._single ? `Birim fiyat · ${qty} adet toplam ${tl(p.fiyat.ilan * qty)}` : 'Son ilan fiyatı'; $('#d-est').textContent = tl(p.fiyat.ilan); }
   else { $('#d-estl').textContent = 'Fiyat'; $('#d-est').textContent = 'WhatsApp\'tan sorun'; }
   const color = $('#d-color').value.trim();
-  const msg = `Merhaba, EDC SOF web sitesinden yazıyorum.\nÜrün: ${p.ad}\nHammadde: ${S.malzemeler[mat].ad}\nAdet: ${qty}` + (color ? `\nRenk / not: ${color}` : '') + `\nFiyat ve teslim süresi hakkında bilgi alabilir miyim?`;
+  const msg = `Merhaba, EDC SOF web sitesinden yazıyorum.\nÜrün: ${p.ad}` + (p._single ? '' : `\nHammadde: ${S.malzemeler[mat].ad}`) + `\nAdet: ${qty}` + (color ? `\nRenk / not: ${color}` : '') + `\nFiyat ve teslim süresi hakkında bilgi alabilir miyim?`;
   $('#d-wa').href = waLink(msg);
 }
 function open(id) {
@@ -407,7 +408,9 @@ function open(id) {
   $('#d-thumbs').querySelectorAll('button').forEach((b, i) => b.onclick = () => showMedia(i));
   if (media[0].type === 'ph') $('#d-main').innerHTML = `<div class="ph" style="min-height:360px"><div><b>EDC SOF</b>FOTOĞRAF YAKINDA</div></div>`; else showMedia(0);
   let mats = Object.entries(S.malzemeler).filter(([k]) => p.fiyat[k] != null);
+  const single = !mats.length && p.fiyat.ilan != null;
   if (!mats.length) mats = Object.entries(S.malzemeler);
+  $('#d-mat').closest('label').hidden = single; cur._single = single;
   if (!mats.some(([k]) => k === mat)) mat = mats[0][0];
   $('#d-mat').innerHTML = mats.map(([k, v]) => `<button type="button" data-m="${k}" aria-pressed="${k === mat}">${esc(v.ad)}</button>`).join('');
   $('#d-mat').querySelectorAll('button').forEach(b => b.onclick = () => { mat = b.dataset.m; $('#d-mat').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); updateOrder(); });
