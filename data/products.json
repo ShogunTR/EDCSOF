@@ -1076,7 +1076,7 @@
    "kategori": "ekipman",
    "ad": "Kurt Dişi",
    "durum": "Sınırlı (100 adet)",
-   "aciklama": "Orijinal Cold Steel polimer av ucu; EDC SOF Atölyesi'nde elmas desenle işlenen karbon fiber katkılı polimer sap ve kılıf ile hayatta kalma aletine dönüşür. Kesme, delme, yarma ve sabitleme işleri için.",
+   "aciklama": "Yalnızca kolluk kuvvetleri mensuplarına satılır; gönderim öncesi WhatsApp'tan kurum kimliği istenir. Orijinal Cold Steel polimer av ucu; EDC SOF Atölyesi'nde elmas desenle işlenen karbon fiber katkılı polimer sap ve kılıf ile hayatta kalma aletine dönüşür. Kesme, delme, yarma ve sabitleme işleri için.",
    "ozellikler": [
     "Yalnızca 100 adet ile sınırlı",
     "Cold Steel polimer av ucu: metal içermez, paslanmaz, kararmaz",
@@ -1099,6 +1099,9 @@
     "adet_indirimi": false,
     "kademe": []
    },
+   "sor": [
+    "Yalnızca kolluk kuvvetleri mensuplarına satılır; gönderim öncesi WhatsApp'tan kurum kimliği istenir."
+   ],
    "malzeme": [
     "karbon"
    ]

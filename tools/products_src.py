@@ -91,7 +91,7 @@ P = [
   "Manipülasyon antrenmanı, sınıf içi eğitim ve kılıf çekiş pratiği için birebir ölçülü, işlevsiz eğitim modelleri.",
   ["Hareketli parçası yoktur, ölçüleri orijinaline çok yakındır","Standart Kydex/polimer kılıflarla uyumlu ölçüler","Yüksek darbe dayanımı","Beretta, Canik, CZ, Glock, FN, SIG gibi geniş model listesi"]),
  ("kurt-disi", "ekipman", "Kurt Dişi", [12], "Sınırlı (100 adet)", None,
-  "Orijinal Cold Steel polimer av ucu; EDC SOF Atölyesi'nde elmas desenle işlenen karbon fiber katkılı polimer sap ve kılıf ile hayatta kalma aletine dönüşür. Kesme, delme, yarma ve sabitleme işleri için.",
+  "Yalnızca kolluk kuvvetleri mensuplarına satılır; gönderim öncesi WhatsApp'tan kurum kimliği istenir. Orijinal Cold Steel polimer av ucu; EDC SOF Atölyesi'nde elmas desenle işlenen karbon fiber katkılı polimer sap ve kılıf ile hayatta kalma aletine dönüşür. Kesme, delme, yarma ve sabitleme işleri için.",
   ["Yalnızca 100 adet ile sınırlı","Cold Steel polimer av ucu: metal içermez, paslanmaz, kararmaz","Tırtıklı ağız","Karbon fiber katkılı polimer sap ve kılıf (EDC SOF Atölyesi)"]),
  ("kulaklik-kutu", "ekipman", "Elektronik Kulaklık Muhafaza Kutusu", [27], "Stokta", None,
   "Walker's, Earmor ve Impact Sport kulaklıklar için darbe, toz ve ezilmeye karşı koruma kutusu.",
@@ -122,6 +122,7 @@ CATS = {"fisekik":"Fişeklikler","tufek":"Tüfek Tutucu & Askı","tabanca":"Taba
 
 # Ürüne özel ek alanlar: baslangic = fiyat "...'den başlayan"; sor = WhatsApp mesajına eklenecek sorular
 EXTRA = {
+ "kurt-disi": {"sor": ["Yalnızca kolluk kuvvetleri mensuplarına satılır; gönderim öncesi WhatsApp'tan kurum kimliği istenir."]},
  "yivli-kutu": {"ek_gorsel_once": ["img/yivli-kutu-1.jpg","img/yivli-kutu-2.jpg","img/yivli-kutu-3.jpg"], "sor": ["Mühimmat detayları (kalibre):"]},
  "turk-atalari": {"renk_yok": True, "ek_gorsel_once": ["img/turk-atalari-1.jpg","img/turk-atalari-2.jpg","img/turk-atalari-3.jpg","img/turk-atalari-4.jpg","img/turk-atalari-5.jpg"]},
  "mlok-acil": {"ek_gorsel_once": ["img/mlok-acil-1.jpg","img/mlok-acil-2.jpg","img/mlok-acil-3.jpg","img/mlok-acil-4.jpg"]},
