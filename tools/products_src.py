@@ -62,7 +62,7 @@ P = [
   ["Neodyum mıknatıslarla sağlam tutuş","Sade, minimalist tasarım"]),
  ("cup-holster", "tabanca", "Cup Holster", [10], "Yeni tasarım", None,
   "Araçların bardaklık yuvasına oturan, minimalist çizgili özel üretim tabancalık konsepti.",
-  ["Bardaklık yuvasına uyumlu","Güvenli ve mevzuata uygun muhafaza esastır"]),
+  ["Fiyat araç ve tabanca marka-modeline göre belirlenir","Bardaklık yuvasına uyumlu","Güvenli ve mevzuata uygun muhafaza esastır"]),
  ("tabanca-stand", "tabanca", "Universal Tabanca Standı", [41], "Siparişe üretim", None,
   "Masada, vitrinde veya kasada tabancaları sergilemek için neredeyse tüm modellerle uyumlu stand.",
   ["Farklı kabza ve tetik korkuluğu yapılarına uyum","Maksimum doluluk oranı, ağır tabancada bile sarsılmaz","Özel renk ve toplu sipariş mümkün"]),
@@ -113,3 +113,8 @@ P = [
   ["Yüksek doluluk oranı, ağır gövde","Yalnızca 5 adet üretildi"]),
 ]
 CATS = {"fisekik":"Fişeklikler","tufek":"Tüfek Tutucu & Askı","tabanca":"Tabanca Tutucu & Stand","sarjor":"Şarjör Ekipmanı","depolama":"Mühimmat Depolama","egitim":"Eğitim Ekipmanı","ekipman":"Ekipman & EDC","koleksiyon":"Koleksiyon & Dekor"}
+
+# Ürüne özel ek alanlar: baslangic = fiyat "...'den başlayan"; sor = WhatsApp mesajına eklenecek sorular
+EXTRA = {
+ "cup-holster": {"baslangic": True, "sor": ["Araç marka-modeli:", "Tabanca marka-modeli:"]},
+}

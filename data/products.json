@@ -677,6 +677,7 @@
    "durum": "Yeni tasarım",
    "aciklama": "Araçların bardaklık yuvasına oturan, minimalist çizgili özel üretim tabancalık konsepti.",
    "ozellikler": [
+    "Fiyat araç ve tabanca marka-modeline göre belirlenir",
     "Bardaklık yuvasına uyumlu",
     "Güvenli ve mevzuata uygun muhafaza esastır"
    ],
@@ -690,10 +691,15 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null,
-    "adet_indirimi": null,
+    "ilan": 1000.0,
+    "adet_indirimi": false,
     "kademe": []
    },
+   "baslangic": true,
+   "sor": [
+    "Araç marka-modeli:",
+    "Tabanca marka-modeli:"
+   ],
    "malzeme": null
   },
   {
@@ -719,8 +725,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null,
-    "adet_indirimi": null,
+    "ilan": 900.0,
+    "adet_indirimi": false,
     "kademe": []
    },
    "malzeme": null

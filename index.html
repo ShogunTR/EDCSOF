@@ -348,8 +348,8 @@ function unitPrice(p, m, qty) {
 }
 function priceLabel(p) {
   const v = p.versiyonlar ? p.versiyonlar.map(x => x.fiyat) : [p.fiyat.standart, p.fiyat.karbon].filter(x => x != null);
-  if (v.length) return { t: v.length > 1 ? tl(Math.min(...v)) + "'den" : tl(v[0]), ask: false };
-  if (p.fiyat.ilan != null) return { t: tl(p.fiyat.ilan), ask: false };
+  if (v.length) return { t: v.length > 1 || p.baslangic ? tl(Math.min(...v)) + "'den başlayan" : tl(v[0]), ask: false };
+  if (p.fiyat.ilan != null) return { t: tl(p.fiyat.ilan) + (p.baslangic ? "'den başlayan" : ''), ask: false };
   return { t: 'Fiyat için yazın', ask: true };
 }
 function badgeCls(d) { return /stok|ilk parti/i.test(d) ? 'ok' : /tükendi|sınırlı|prototip|ön sipariş/i.test(d) ? 'warn' : ''; }
@@ -394,10 +394,11 @@ function updateOrder() {
   const p = cur, qty = Math.max(1, parseInt($('#d-qty').value) || 1);
   const u = unitPrice(p, mat, qty);
   if (u != null) { const kd = (p.fiyat.kademe || []).filter(k => k[mat] != null).map(k => `${k.min}+ adet ${tl(k[mat])}/adet`).join(', '); $('#d-estl').textContent = `Birim fiyat · ${qty} adet toplam ${tl(u * qty)}` + (kd ? ` · ${kd}` : p.fiyat.adet_indirimi === false ? ' · adet indirimi yok' : ''); $('#d-est').textContent = tl(u); }
+  else if (p.fiyat.ilan != null && p.baslangic) { $('#d-estl').textContent = 'Başlangıç fiyatı · kesin fiyat marka-modele göre verilir'; $('#d-est').textContent = tl(p.fiyat.ilan) + "'den"; }
   else if (p.fiyat.ilan != null) { $('#d-estl').textContent = p._single ? `Birim fiyat · ${qty} adet toplam ${tl(p.fiyat.ilan * qty)}` : 'Son ilan fiyatı'; $('#d-est').textContent = tl(p.fiyat.ilan); }
   else { $('#d-estl').textContent = 'Fiyat'; $('#d-est').textContent = 'WhatsApp\'tan sorun'; }
   const color = $('#d-color').value.trim();
-  const msg = `Merhaba, EDC SOF web sitesinden yazıyorum.\nÜrün: ${p.ad}` + (p.versiyonlar ? `\nVersiyon: ${p.versiyonlar[ver].ad}` : '') + (p._single ? '' : `\nHammadde: ${S.malzemeler[mat].ad}`) + `\nAdet: ${qty}` + (color ? `\nRenk / not: ${color}` : '') + `\nFiyat ve teslim süresi hakkında bilgi alabilir miyim?`;
+  const msg = `Merhaba, EDC SOF web sitesinden yazıyorum.\nÜrün: ${p.ad}` + (p.versiyonlar ? `\nVersiyon: ${p.versiyonlar[ver].ad}` : '') + (p._single ? '' : `\nHammadde: ${S.malzemeler[mat].ad}`) + `\nAdet: ${qty}` + (color ? `\nRenk / not: ${color}` : '') + (p.sor ? '\n' + p.sor.join('\n') : '') + `\nFiyat ve teslim süresi hakkında bilgi alabilir miyim?`;
   $('#d-wa').href = waLink(msg);
 }
 function open(id) {

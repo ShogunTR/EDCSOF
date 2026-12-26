@@ -1,7 +1,7 @@
 """products_src.py + img/ -> data/products.json"""
 import json, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
-from products_src import P, CATS
+from products_src import P, CATS, EXTRA
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 posts = json.load(open(os.path.join(root, 'tools', 'posts.json')))
 out = []
@@ -15,6 +15,7 @@ for pid, cat, name, idx, status, price, desc, feats in P:
         "gorseller": imgs, "instagram": links,
         "video": [l for l, p in zip(links, ps) if p['type'] == 'R'],
         "fiyat": {"standart": None, "karbon": None, "ilan": price},
+        **EXTRA.get(pid, {}),
     })
 os.makedirs(os.path.join(root, 'data'), exist_ok=True)
 json.dump({"kategoriler": CATS, "urunler": out}, open(os.path.join(root, 'data', 'products.json'), 'w'), ensure_ascii=False, indent=1)
