@@ -49,7 +49,8 @@
    "fiyat": {
     "standart": 2000.0,
     "karbon": 3500.0,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": false
    }
   },
   {
@@ -76,7 +77,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   },
   {
@@ -103,7 +105,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   },
   {
@@ -129,7 +132,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   },
   {
@@ -155,7 +159,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   },
   {
@@ -184,7 +189,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   },
   {
@@ -211,7 +217,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   },
   {
@@ -240,7 +247,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   },
   {
@@ -267,7 +275,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   },
   {
@@ -290,7 +299,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   },
   {
@@ -323,7 +333,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   },
   {
@@ -352,7 +363,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   },
   {
@@ -378,7 +390,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   },
   {
@@ -402,7 +415,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   },
   {
@@ -427,7 +441,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   },
   {
@@ -450,7 +465,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   },
   {
@@ -474,7 +490,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   },
   {
@@ -500,7 +517,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   },
   {
@@ -525,7 +543,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   },
   {
@@ -548,7 +567,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   },
   {
@@ -574,7 +594,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   },
   {
@@ -595,7 +616,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": 1100.0
+    "ilan": 1100.0,
+    "adet_indirimi": null
    }
   },
   {
@@ -618,7 +640,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": 1200.0
+    "ilan": 1200.0,
+    "adet_indirimi": null
    }
   },
   {
@@ -640,7 +663,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": 1500.0
+    "ilan": 1500.0,
+    "adet_indirimi": null
    }
   },
   {
@@ -663,7 +687,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   },
   {
@@ -690,7 +715,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   },
   {
@@ -714,7 +740,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   },
   {
@@ -737,7 +764,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   },
   {
@@ -764,7 +792,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   },
   {
@@ -788,7 +817,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   },
   {
@@ -813,7 +843,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   },
   {
@@ -838,7 +869,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   },
   {
@@ -864,7 +896,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": 650.0
+    "ilan": 650.0,
+    "adet_indirimi": null
    }
   },
   {
@@ -890,7 +923,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   },
   {
@@ -917,7 +951,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   },
   {
@@ -942,7 +977,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null
+    "ilan": null,
+    "adet_indirimi": null
    }
   }
  ]

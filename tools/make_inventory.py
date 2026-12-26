@@ -12,17 +12,17 @@ BF = Font(name='Arial'); IN = Font(name='Arial', color='0000FF'); thin = Side(st
 BR = Border(top=thin, bottom=thin, left=thin, right=thin); YEL = PatternFill('solid', start_color='FFF6D6')
 wb = Workbook(); ws = wb.active; ws.title = '3D Envanter'
 cols = [('Kod',16),('Ürün adı',40),('Kategori',22),('Durum',16),('Stok adedi',11),('Standart polimer fiyatı (TL)',16),('Karbon fiber fiyatı (TL)',16),
-        ('Son ilan fiyatı (TL)',14),('5+ adet birim fiyat (TL)',14),('10+ adet birim fiyat (TL)',14),('Renk seçenekleri',22),('Fotoğraf',22),('Video',8),('Instagram linki',46),('Not',40)]
+        ('Son ilan fiyatı (TL)',14),('5+ adet birim fiyat (TL)',14),('10+ adet birim fiyat (TL)',14),('Renk seçenekleri',22),('Fotoğraf',22),('Video',8),('Instagram linki',46),('Not',40),('Adet indirimi',13)]
 for i,(c,w) in enumerate(cols,1):
     x = ws.cell(row=1, column=i, value=c); x.font = HF; x.fill = HFILL; x.alignment = Alignment(wrap_text=True, vertical='center'); x.border = BR
     ws.column_dimensions[get_column_letter(i)].width = w
 ws.row_dimensions[1].height = 34
 for r,p in enumerate(D['urunler'],2):
     vals = [p['id'], p['ad'], D['kategoriler'][p['kategori']], p['durum'], None, p['fiyat']['standart'], p['fiyat']['karbon'], p['fiyat']['ilan'], None, None, None,
-            'Instagram görseli var' if p['gorseller'] else 'EKSİK, çekilecek', 'Var' if p['video'] else '', p['instagram'][0] if p['instagram'] else '', '']
+            'Instagram görseli var' if p['gorseller'] else 'EKSİK, çekilecek', 'Var' if p['video'] else '', p['instagram'][0] if p['instagram'] else '', '', {True:'Var',False:'Yok'}.get(p['fiyat'].get('adet_indirimi'))]
     for c,v in enumerate(vals,1):
         x = ws.cell(row=r, column=c, value=v); x.font = BF; x.border = BR; x.alignment = Alignment(vertical='top', wrap_text=c in (2,15))
-        if c in (5,6,7,9,10,11): x.fill = YEL; x.font = IN
+        if c in (5,6,7,9,10,11,16): x.fill = YEL; x.font = IN
         if c in (6,7,8,9,10): x.number_format = '#,##0" TL";-#,##0" TL";"-"'
         if c == 14 and v: x.hyperlink = v; x.font = Font(name='Arial', color='0563C1', underline='single')
         if c == 12 and not p['gorseller']: x.font = Font(name='Arial', bold=True, color='C00000')
