@@ -574,10 +574,10 @@
     "https://www.instagram.com/reel/De61gnTo6Km/"
    ],
    "fiyat": {
-    "standart": null,
+    "standart": 850.0,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null,
+    "adet_indirimi": false,
     "kademe": []
    },
    "malzeme": [
