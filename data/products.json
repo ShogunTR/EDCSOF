@@ -1074,6 +1074,16 @@
     "adet_indirimi": false,
     "kademe": []
    },
+   "secenek": {
+    "ad": "Renk",
+    "liste": [
+     "Siyah",
+     "Beyaz",
+     "Mavi",
+     "Turuncu",
+     "Gri"
+    ]
+   },
    "malzeme": null
   },
   {

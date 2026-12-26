@@ -125,7 +125,7 @@ EXTRA = {
  "fast-load-8": {"ek_gorsel_once": ["img/fast-load-8-1.jpg","img/fast-load-8-2.jpg","img/fast-load-8-3.jpg","img/fast-load-8-4.jpg"]},
  "qrs": {"ek_gorsel_once": ["img/qrs-1.jpg","img/qrs-2.jpg","img/qrs-3.jpg"]},
  "solid": {"ek_gorsel_once": ["img/solid-1.jpg","img/solid-2.jpg","img/solid-3.jpg","img/solid-4.jpg"], "yerel_video": ["vid/solid-1.mp4"]},
- "kulaklik-kutu": {"ek_gorsel_once": ["img/kulaklik-kutu-1.jpg","img/kulaklik-kutu-2.jpg","img/kulaklik-kutu-3.jpg","img/kulaklik-kutu-4.jpg","img/kulaklik-kutu-5.jpg","img/kulaklik-kutu-6.jpg","img/kulaklik-kutu-7.jpg"]},
+ "kulaklik-kutu": {"secenek": {"ad": "Renk", "liste": ["Siyah", "Beyaz", "Mavi", "Turuncu", "Gri"]}, "ek_gorsel_once": ["img/kulaklik-kutu-1.jpg","img/kulaklik-kutu-2.jpg","img/kulaklik-kutu-3.jpg","img/kulaklik-kutu-4.jpg","img/kulaklik-kutu-5.jpg","img/kulaklik-kutu-6.jpg","img/kulaklik-kutu-7.jpg"]},
  "quad-load-12": {"ek_gorsel_once": ["img/quad-load-12-1.jpg", "img/quad-load-12-2.jpg", "img/quad-load-12-3.jpg", "img/quad-load-12-4.jpg", "img/quad-load-12-5.jpg", "img/quad-load-12-6.jpg", "img/quad-load-12-7.jpg", "img/quad-load-12-8.jpg"], "ek_gorsel": ["img/quad-load-12-9.jpg", "img/quad-load-12-10.jpg", "img/quad-load-12-11.jpg"]},
  "qd-askı": {"ek_gorsel_once": ["img/qd-aski-1.jpg","img/qd-aski-2.jpg","img/qd-aski-3.jpg","img/qd-aski-4.jpg"]},
  "ar-85": {"ek_gorsel": ["img/ar-85-1.jpg","img/ar-85-2.jpg","img/ar-85-ar-125-1.jpg","img/ar-85-ar-125-2.jpg"]},
