@@ -1208,6 +1208,34 @@
    "malzeme": null
   },
   {
+   "id": "turk-atalari",
+   "kategori": "koleksiyon",
+   "ad": "Türk Ataları Figür Seti (4'lü)",
+   "durum": "Siparişe üretim",
+   "aciklama": "Mermer görünümlü 4 figürden oluşan Türk Ataları seti: kılıçlı savaşçı, okçu, kadeh tutan ve bağdaş kurmuş figürler.",
+   "ozellikler": [
+    "4 figürlük set",
+    "Mermer görünümlü yüzey"
+   ],
+   "gorseller": [
+    "img/turk-atalari-1.jpg",
+    "img/turk-atalari-2.jpg",
+    "img/turk-atalari-3.jpg",
+    "img/turk-atalari-4.jpg",
+    "img/turk-atalari-5.jpg"
+   ],
+   "instagram": [],
+   "video": [],
+   "fiyat": {
+    "standart": null,
+    "karbon": null,
+    "ilan": 1200.0,
+    "adet_indirimi": false,
+    "kademe": []
+   },
+   "malzeme": null
+  },
+  {
    "id": "bust-kalemlik",
    "kategori": "koleksiyon",
    "ad": "Taktik Büst Kalemlik",

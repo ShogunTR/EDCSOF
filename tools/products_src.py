@@ -105,6 +105,9 @@ P = [
  ("kalem-asker", "koleksiyon", "Kalem Sunan Asker Figürü", [], "Siparişe üretim", None,
   "Diz çökmüş, iki eliyle kalemi uzatan asker figürü. Masanızda kalem tutucu ve dekor olarak kullanılır.",
   ["Kalemi yatay olarak tutar","Bej ve yeşil renkte üretildi"]),
+ ("turk-atalari", "koleksiyon", "Türk Ataları Figür Seti (4'lü)", [], "Siparişe üretim", None,
+  "Mermer görünümlü 4 figürden oluşan Türk Ataları seti: kılıçlı savaşçı, okçu, kadeh tutan ve bağdaş kurmuş figürler.",
+  ["4 figürlük set","Mermer görünümlü yüzey"]),
  ("bust-kalemlik", "koleksiyon", "Taktik Büst Kalemlik", [40], "Sınırlı (5 adet)", None,
   "Ağır, tok ve masada sarsılmaz duran taktik büst kalemlik. Uzun baskı süresi nedeniyle sınırlı üretilir.",
   ["Yüksek doluluk oranı, ağır gövde","Yalnızca 5 adet üretildi"]),
@@ -113,6 +116,7 @@ CATS = {"fisekik":"Fişeklikler","tufek":"Tüfek Tutucu & Askı","tabanca":"Taba
 
 # Ürüne özel ek alanlar: baslangic = fiyat "...'den başlayan"; sor = WhatsApp mesajına eklenecek sorular
 EXTRA = {
+ "turk-atalari": {"ek_gorsel_once": ["img/turk-atalari-1.jpg","img/turk-atalari-2.jpg","img/turk-atalari-3.jpg","img/turk-atalari-4.jpg","img/turk-atalari-5.jpg"]},
  "mlok-acil": {"ek_gorsel_once": ["img/mlok-acil-1.jpg","img/mlok-acil-2.jpg","img/mlok-acil-3.jpg","img/mlok-acil-4.jpg"]},
  "kalem-asker": {"ek_gorsel_once": ["img/kalem-asker-1.jpg","img/kalem-asker-2.jpg"], "yerel_video": ["vid/kalem-asker.mp4"]},
  "side-saddle": {"ek_gorsel": ["img/side-saddle-1.jpg"]},
