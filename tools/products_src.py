@@ -110,6 +110,7 @@ CATS = {"fisekik":"Fişeklikler","tufek":"Tüfek Tutucu & Askı","tabanca":"Taba
 
 # Ürüne özel ek alanlar: baslangic = fiyat "...'den başlayan"; sor = WhatsApp mesajına eklenecek sorular
 EXTRA = {
+ "fast-load-8": {"ek_gorsel_once": ["img/fast-load-8-1.jpg","img/fast-load-8-2.jpg","img/fast-load-8-3.jpg","img/fast-load-8-4.jpg"]},
  "qrs": {"ek_gorsel_once": ["img/qrs-1.jpg","img/qrs-2.jpg","img/qrs-3.jpg"]},
  "solid": {"ek_gorsel_once": ["img/solid-1.jpg","img/solid-2.jpg","img/solid-3.jpg","img/solid-4.jpg"]},
  "kulaklik-kutu": {"ek_gorsel_once": ["img/kulaklik-kutu-1.jpg","img/kulaklik-kutu-2.jpg","img/kulaklik-kutu-3.jpg","img/kulaklik-kutu-4.jpg","img/kulaklik-kutu-5.jpg","img/kulaklik-kutu-6.jpg","img/kulaklik-kutu-7.jpg"]},
