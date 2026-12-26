@@ -376,7 +376,7 @@ function render() {
     const pl = priceLabel(p);
     const th = p.gorseller[0] ? `<img src="${p.gorseller[0]}" alt="${esc(p.ad)}" loading="lazy">` : `<div class="ph"><div><b>EDC SOF</b>FOTOĞRAF<br>YAKINDA</div></div>`;
     return `<button class="card" data-id="${p.id}">
-      <div class="th">${th}<span class="badge ${badgeCls(p.durum)}">${esc(p.durum)}</span>${p.video.length ? '<span class="vid">▶ video</span>' : ''}</div>
+      <div class="th">${th}${p.video.length ? '<span class="vid">▶ video</span>' : ''}</div>
       <div class="bd"><span class="cat">${esc(DATA.kategoriler[p.kategori])}</span><h3>${esc(p.ad)}</h3></div>
       <div class="ft"><span class="pr ${pl.ask ? 'ask' : ''}">${esc(pl.t)}</span><span>İncele →</span></div>
     </button>`;
@@ -415,7 +415,7 @@ function updateOrder() {
 function open(id) {
   cur = DATA.urunler.find(p => p.id === id);
   const p = cur;
-  $('#d-cat').textContent = DATA.kategoriler[p.kategori] + ' · ' + p.durum;
+  $('#d-cat').textContent = DATA.kategoriler[p.kategori];
   $('#d-title').textContent = p.ad;
   $('#d-desc').textContent = p.aciklama;
   $('#d-feats').innerHTML = p.ozellikler.map(f => `<li>${esc(f)}</li>`).join('');
