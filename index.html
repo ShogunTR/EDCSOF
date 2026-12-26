@@ -326,6 +326,7 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':
 const tl = n => new Intl.NumberFormat('tr-TR').format(Math.round(n)) + ' TL';
 let S, DATA, cat = 'hepsi', cur = null, mat = 'karbon';
 
+const HIDDEN = /^(üretilmiyor|satıştan kalktı)$/i;
 const waLink = msg => `https://wa.me/${S.whatsapp}?text=${encodeURIComponent(msg)}`;
 
 function unitPrice(p, m, qty) {
@@ -417,7 +418,7 @@ $('#dlg').addEventListener('close', () => { $('#d-main').innerHTML = ''; history
 $('#q').oninput = render;
 
 Promise.all([fetch('data/ayarlar.json').then(r => r.json()), fetch('data/products.json').then(r => r.json())]).then(([s, d]) => {
-  S = s; DATA = d;
+  S = s; DATA = d; DATA.urunler = DATA.urunler.filter(p => !HIDDEN.test(p.durum || ''));
   document.querySelectorAll('.js-wa').forEach(a => a.href = waLink('Merhaba, EDC SOF web sitesinden yazıyorum. Ürünleriniz hakkında bilgi almak istiyorum.'));
   document.querySelectorAll('.js-ig').forEach(a => a.href = S.instagram);
   $('#f-count').textContent = d.urunler.length;

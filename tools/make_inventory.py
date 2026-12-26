@@ -27,7 +27,7 @@ for r,p in enumerate(D['urunler'],2):
         if c == 14 and v: x.hyperlink = v; x.font = Font(name='Arial', color='0563C1', underline='single')
         if c == 12 and not p['gorseller']: x.font = Font(name='Arial', bold=True, color='C00000')
 n = len(D['urunler']) + 1
-dv = DataValidation(type='list', formula1='"Stokta,Siparişe üretim,Ön sipariş,İlk parti,Sınırlı,Prototip,Tükendi,Yeni tasarım,Satıştan kalktı"', allow_blank=True)
+dv = DataValidation(type='list', formula1='"Stokta,Siparişe üretim,Ön sipariş,İlk parti,Sınırlı,Prototip,Tükendi,Yeni tasarım,Üretilmiyor"', allow_blank=True)
 ws.add_data_validation(dv); dv.add(f'D2:D{n}')
 ws.freeze_panes = 'C2'; ws.auto_filter.ref = f'A1:{get_column_letter(len(cols))}{n}'
 t = n + 2
