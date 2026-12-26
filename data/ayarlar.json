@@ -1,0 +1,37 @@
+{
+ "whatsapp": "905342084784",
+ "instagram": "https://www.instagram.com/edcsof/",
+ "fiyat_notu": "Fiyatlar seçilen hammaddeye ve adede göre değişir; adet arttıkça birim fiyat düşer. Güncel fiyat için WhatsApp'tan yazın.",
+ "kademeler": [
+  {
+   "min": 1,
+   "etiket": "1 adet",
+   "indirim": 0
+  },
+  {
+   "min": 2,
+   "etiket": "2-4 adet",
+   "indirim": null
+  },
+  {
+   "min": 5,
+   "etiket": "5-9 adet",
+   "indirim": null
+  },
+  {
+   "min": 10,
+   "etiket": "10+ adet / bayi",
+   "indirim": null
+  }
+ ],
+ "malzemeler": {
+  "standart": {
+   "ad": "Standart Polimer",
+   "aciklama": "Saha şartlarına ve dinamik yüklere dayanıklı, özel formüllü mühendislik kompozit polimeri. Karbon modele göre yaklaşık yarı fiyatına. Kırmızı, mavi, yeşil, gri, beyaz gibi renk seçenekleri."
+  },
+  "karbon": {
+   "ad": "Karbon Fiber Polimer",
+   "aciklama": "Profesyonel drone imalatında kullanılan karbon fiber takviyeli kompozit. Yüksek darbe, UV, su, çamur, kimyasal ve ısı dayanımı. Karbon dokusu nedeniyle siyah."
+  }
+ }
+}
