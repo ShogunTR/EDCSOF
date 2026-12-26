@@ -23,7 +23,7 @@ P = [
   ["8 adet 12 kalibre fişek","Tek-Lok tarzı toka veya MOLLE askı seçeneği","UV, su, çamur, kimyasal ve ısı dayanımı"]),
  ("mlok-acil", "fisekik", "M-LOK Acil Durum Fişekliği (12 Ga)", [15], "Siparişe üretim", None,
   "Tüfek boşaldığında şarjör tüpüne veya namlu yatağına hızlı fişek sürmek için M-LOK el kundaklarına takılan acil durum fişekliği.",
-  ["Tüm M-LOK kundaklara modifikasyonsuz montaj","Sert geri tepmede fişeği düşürmez, çekince takılmadan gelir","Tüm standart 12 Ga fişek boylarıyla uyumlu","Montaj vida ve somunları pakete dahil değildir"]),
+  ["Tüm M-LOK kundaklara modifikasyonsuz montaj","Sert geri tepmede fişeği düşürmez, çekince takılmadan gelir","Tüm standart 12 Ga fişek boylarıyla uyumlu","M-LOK vida ve somun seti pakete dahil değildir, ayrıca temin edilmelidir"]),
  ("side-saddle", "fisekik", "Side Saddle 6'lı", [16,17], "Siparişe üretim", None,
   "Tüp şarjörlü yarı otomatik veya manuel tüfekler için minimalist yan fişeklik.",
   ["6 fişek kapasitesi","3M VHB bantla montaj: delme, vidalama yok","Tüfek gövdesinde kalıcı değişiklik gerektirmez"]),
