@@ -5,7 +5,7 @@ P = [
  # id, kategori, ad, gönderiler, durum, fiyat, açıklama, özellikler
  ("quad-load-12", "fisekik", "Quad Load Fişeklik 12'li Manyetik (12 Cal)", [31,35,51,55,61,52], "Siparişe üretim", None,
   "Antrenman ve müsabakalarda hız ve dayanıklılık arayanlar için EDC SOF atölye imalatı fişeklik. IPSC ve ağır taktik kullanım için kırılmazlık ve esneklik dengesi optimize edildi.",
-  ["12 adet 12 kalibre fişek kapasitesi","Tek-Lok tarzı üniversal toka: günlük/savaşçı kemeri ve plaka taşıyıcı uyumu"]),
+  ["12 adet 12 kalibre fişek kapasitesi","Tek-Lok tarzı üniversal toka: günlük/savaşçı kemeri ve plaka taşıyıcı uyumu","Neodyum mıknatıslı manyetik fişek tutucular","Yaylı mekanizma ile fişeği sabit tutar"]),
  ("quad-load-24", "fisekik", "Quad Load Fişeklik 24'lü Manyetik (eski model)", [13], "Siparişe üretim", None,
   "24 fişek kapasiteli manyetik Quad Load fişeklik. Yaylı gem ve manyetik tutucular sayesinde hareket halinde bile fişeği sabit tutar.",
   ["24 adet 12 kalibre fişek","Yaylı gem + neodyum mıknatıslı tutucular","Tek-Lok tarzı üniversal toka","Drone imalatında kullanılan karbon fiber takviyeli kompozit"]),
