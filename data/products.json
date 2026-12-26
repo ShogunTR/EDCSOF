@@ -488,7 +488,7 @@
   {
    "id": "qd-askı",
    "kategori": "tufek",
-   "ad": "QD Tüfek Askısı (M-LOK)",
+   "ad": "EDC SOF QD Askı Aparatı (M-LOK)",
    "durum": "Siparişe üretim",
    "aciklama": "M-LOK kundaklı tüfekleri saniyeler içinde asıp çıkarmak için duvar askısı.",
    "ozellikler": [
@@ -504,11 +504,17 @@
     "https://www.instagram.com/reel/DdocenLo_dh/"
    ],
    "fiyat": {
-    "standart": null,
+    "standart": 850.0,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null,
-    "kademe": []
+    "adet_indirimi": true,
+    "kademe": [
+     {
+      "min": 2,
+      "standart": 625.0,
+      "karbon": null
+     }
+    ]
    },
    "malzeme": [
     "standart"
@@ -517,7 +523,7 @@
   {
    "id": "qdp-askı",
    "kategori": "tufek",
-   "ad": "QDP Tüfek Askısı (Picatinny)",
+   "ad": "EDC SOF QDP Askı Aparatı (Picatinny)",
    "durum": "Siparişe üretim",
    "aciklama": "Picatinny raylı tüfekler için hızlı asma-çıkarma askısı.",
    "ozellikler": [
@@ -534,11 +540,17 @@
     "https://www.instagram.com/reel/DhEFu9BIuDJ/"
    ],
    "fiyat": {
-    "standart": null,
+    "standart": 850.0,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null,
-    "kademe": []
+    "adet_indirimi": true,
+    "kademe": [
+     {
+      "min": 2,
+      "standart": 625.0,
+      "karbon": null
+     }
+    ]
    },
    "malzeme": [
     "standart"
