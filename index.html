@@ -175,7 +175,11 @@ dialog::backdrop{background:rgba(0,0,0,.72)}
 .est{display:flex;justify-content:space-between;align-items:baseline;border-top:1px dashed var(--line);padding-top:.7rem}
 .est b{font:700 1.5rem/1 var(--f-d)}
 .est span{color:var(--muted);font-size:.85rem}
-.ig{font-size:.88rem;color:var(--muted)}
+.ig{font-size:.88rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ig a{display:inline-block;padding:8px 12px;border:1px solid var(--line,#444);border-radius:6px;color:inherit;text-decoration:none;font-weight:600}
+.ig a:hover{border-color:currentColor}
+.vwrap{display:flex;flex-direction:column;height:100%}
+.vopen{display:block;text-align:center;padding:10px;background:#111;color:#fff;font-weight:600;text-decoration:none;border-top:1px solid #333}
 @media (max-width:820px){.md{grid-template-columns:1fr;overflow-y:auto}.md{display:block}.md .gal{display:block}.md .main{min-height:0}.md .main img{height:auto;max-height:55dvh}.md .info{overflow:visible}.md .main iframe{min-height:480px}.md .main video{max-height:60dvh}}
 </style>
 </head>
@@ -386,7 +390,7 @@ function showMedia(i) {
   $('#d-main').innerHTML = m.type === 'img'
     ? `<img src="${m.src}" alt="${esc(p.ad)}">`
     : /\.mp4$/.test(m.src) ? `<video src="${m.src}" controls playsinline preload="metadata" title="${esc(p.ad)} videosu"></video>`
-    : `<iframe src="${m.src}embed/" loading="lazy" allowfullscreen title="${esc(p.ad)} videosu"></iframe>`;
+    : `<div class="vwrap"><iframe src="${m.src}embed/" loading="lazy" allowfullscreen title="${esc(p.ad)} videosu"></iframe><a class="vopen" href="${m.src}" target="_blank" rel="noopener">▶ Video açılmazsa Instagram'da izleyin</a></div>`;
   $('#d-thumbs').querySelectorAll('button').forEach((b, j) => b.setAttribute('aria-current', j === i));
 }
 function mediaList(p) {
@@ -437,7 +441,7 @@ function open(id) {
   $('#d-mat').innerHTML = mats.map(([k, v]) => `<button type="button" data-m="${k}" aria-pressed="${k === mat}">${esc(v.ad)}</button>`).join('');
   $('#d-mat').querySelectorAll('button').forEach(b => b.onclick = () => { mat = b.dataset.m; $('#d-mat').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); updateOrder(); });
   $('#d-qty').value = 1; $('#d-color').value = '';
-  $('#d-ig').innerHTML = p.instagram.length ? 'Instagram gönderileri: ' + p.instagram.map((u, i) => `<a href="${u}" target="_blank" rel="noopener">${i + 1}</a>`).join(' · ') : '';
+  $('#d-ig').innerHTML = p.instagram.length ? p.instagram.map((u, i) => `<a href="${u}" target="_blank" rel="noopener">Instagram'da gör${p.instagram.length > 1 ? ' ' + (i + 1) : ''} ↗</a>`).join('') : '';
   updateOrder();
   $('#dlg').showModal();
   $('#dlg').scrollTop = 0; $('.md').scrollTop = 0;
