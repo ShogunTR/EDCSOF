@@ -56,11 +56,12 @@
   {
    "id": "quad-load-24",
    "kategori": "fisekik",
-   "ad": "Quad Load Fişeklik 24'lü Manyetik (12 Cal)",
-   "durum": "Üretilmiyor",
+   "ad": "EDC SOF 24'lü Quad Load (Manyetik) Fişeklik, kemere takılan model",
+   "durum": "Siparişe üretim",
    "aciklama": "24 fişek kapasiteli manyetik Quad Load fişeklik. Yaylı gem ve manyetik tutucular sayesinde hareket halinde bile fişeği sabit tutar.",
    "ozellikler": [
     "24 adet 12 kalibre fişek",
+    "Kemer dahil değildir; kemerli set ayrıca satılır",
     "Yaylı gem + neodyum mıknatıslı tutucular",
     "Tek-Lok tarzı üniversal toka",
     "Drone imalatında kullanılan karbon fiber takviyeli kompozit"
@@ -75,10 +76,10 @@
     "https://www.instagram.com/reel/Df_yQ4rIBj5/"
    ],
    "fiyat": {
-    "standart": null,
-    "karbon": null,
+    "standart": 5000.0,
+    "karbon": 8000.0,
     "ilan": null,
-    "adet_indirimi": null
+    "adet_indirimi": false
    }
   },
   {
