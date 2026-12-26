@@ -1046,7 +1046,7 @@
     "standart": null,
     "karbon": null,
     "ilan": 650.0,
-    "adet_indirimi": null,
+    "adet_indirimi": false,
     "kademe": []
    },
    "malzeme": null
