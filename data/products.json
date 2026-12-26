@@ -853,8 +853,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null,
-    "adet_indirimi": null,
+    "ilan": 450.0,
+    "adet_indirimi": false,
     "kademe": []
    },
    "malzeme": null
