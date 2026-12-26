@@ -112,6 +112,7 @@ CATS = {"fisekik":"Fişeklikler","tufek":"Tüfek Tutucu & Askı","tabanca":"Taba
 EXTRA = {
  "ar-85": {"ek_gorsel": ["img/ar-85-1.jpg","img/ar-85-2.jpg","img/ar-85-ar-125-1.jpg","img/ar-85-ar-125-2.jpg"]},
  "ar-125": {"ek_gorsel": ["img/ar-85-ar-125-1.jpg","img/ar-85-ar-125-2.jpg"]},
+ "rrs-ksg": {"ek_gorsel_once": ["img/rrs-ksg-1.jpg","img/rrs-ksg-2.jpg","img/rrs-ksg-3.jpg"]},
  "dryfire-sarjor": {"adet_maks": 3, "sor": ["Silah modeli:"]},
  "cup-holster": {"baslangic": True, "sor": ["Araç marka-modeli:", "Tabanca marka-modeli:"]},
 }

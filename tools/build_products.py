@@ -9,6 +9,7 @@ for pid, cat, name, idx, status, price, desc, feats in P:
     ps = [posts[i] for i in idx]
     ex = dict(EXTRA.get(pid, {}))
     imgs = [f"img/{p['sc']}.jpg" for p in ps if os.path.exists(os.path.join(root, 'img', p['sc'] + '.jpg'))] + ex.pop('ek_gorsel', [])
+    imgs = ex.pop('ek_gorsel_once', []) + imgs
     links = [("https://www.instagram.com/" + ("reel" if p['type'] == 'R' else "p") + f"/{p['sc']}/") for p in ps]
     out.append({
         "id": pid, "kategori": cat, "ad": name, "durum": status,
