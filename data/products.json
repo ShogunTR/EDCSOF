@@ -737,11 +737,15 @@
     "Bardaklık yuvasına uyumlu",
     "Güvenli ve mevzuata uygun muhafaza esastır"
    ],
-   "gorseller": [],
+   "gorseller": [
+    "img/cup-holster-1.jpg",
+    "img/cup-holster-2.jpg"
+   ],
    "instagram": [
     "https://www.instagram.com/reel/DggDsWjKrj2/"
    ],
    "video": [
+    "vid/cup-holster.mp4",
     "https://www.instagram.com/reel/DggDsWjKrj2/"
    ],
    "fiyat": {

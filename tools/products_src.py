@@ -136,5 +136,5 @@ EXTRA = {
  "rrs": {"ek_gorsel_once": ["img/rrs-1.jpg","img/rrs-2.jpg","img/rrs-3.jpg","img/rrs-4.jpg","img/rrs-5.jpg"]},
  "rrs-ksg": {"ek_gorsel_once": ["img/rrs-ksg-1.jpg","img/rrs-ksg-2.jpg","img/rrs-ksg-3.jpg"]},
  "dryfire-sarjor": {"ek_gorsel_once": ["img/dryfire-sarjor-1.jpg","img/dryfire-sarjor-2.jpg","img/dryfire-sarjor-3.jpg","img/dryfire-sarjor-4.jpg","img/dryfire-sarjor-5.jpg","img/dryfire-sarjor-6.jpg"], "adet_maks": 3, "sor": ["Silah modeli:"]},
- "cup-holster": {"baslangic": True, "sor": ["Araç marka-modeli:", "Tabanca marka-modeli:"]},
+ "cup-holster": {"ek_gorsel_once": ["img/cup-holster-1.jpg","img/cup-holster-2.jpg"], "yerel_video": ["vid/cup-holster.mp4"], "baslangic": True, "sor": ["Araç marka-modeli:", "Tabanca marka-modeli:"]},
 }
