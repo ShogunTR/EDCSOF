@@ -119,7 +119,7 @@ EXTRA = {
  "turk-atalari": {"ek_gorsel_once": ["img/turk-atalari-1.jpg","img/turk-atalari-2.jpg","img/turk-atalari-3.jpg","img/turk-atalari-4.jpg","img/turk-atalari-5.jpg"]},
  "mlok-acil": {"ek_gorsel_once": ["img/mlok-acil-1.jpg","img/mlok-acil-2.jpg","img/mlok-acil-3.jpg","img/mlok-acil-4.jpg"]},
  "kalem-asker": {"ek_gorsel_once": ["img/kalem-asker-1.jpg","img/kalem-asker-2.jpg"], "yerel_video": ["vid/kalem-asker.mp4"]},
- "side-saddle": {"ek_gorsel": ["img/side-saddle-1.jpg"]},
+ "side-saddle": {"ek_gorsel": ["img/side-saddle-1.jpg","img/side-saddle-2.jpg"]},
  "qdp-askı": {"ek_gorsel_once": ["img/qdp-aski-1.jpg","img/qdp-aski-2.jpg"], "yerel_video": ["vid/qdp-bantli.mp4"], "secenek": {"ad": "Montaj", "liste": ["Vidalı", "Bantlı (3M VHB)"]}},
  "fisekik-50": {"ek_gorsel_once": ["img/fisekik-50-1.jpg"]},
  "fast-load-8": {"ek_gorsel_once": ["img/fast-load-8-1.jpg","img/fast-load-8-2.jpg","img/fast-load-8-3.jpg","img/fast-load-8-4.jpg"]},
@@ -135,6 +135,6 @@ EXTRA = {
  "insert": {"ek_gorsel_once": ["img/insert-1.jpg","img/insert-2.jpg","img/insert-3.jpg","img/insert-4.jpg"]},
  "rrs": {"ek_gorsel_once": ["img/rrs-1.jpg","img/rrs-2.jpg","img/rrs-3.jpg","img/rrs-4.jpg","img/rrs-5.jpg"]},
  "rrs-ksg": {"ek_gorsel_once": ["img/rrs-ksg-1.jpg","img/rrs-ksg-2.jpg","img/rrs-ksg-3.jpg"]},
- "dryfire-sarjor": {"adet_maks": 3, "sor": ["Silah modeli:"]},
+ "dryfire-sarjor": {"ek_gorsel_once": ["img/dryfire-sarjor-1.jpg","img/dryfire-sarjor-2.jpg","img/dryfire-sarjor-3.jpg","img/dryfire-sarjor-4.jpg","img/dryfire-sarjor-5.jpg","img/dryfire-sarjor-6.jpg"], "adet_maks": 3, "sor": ["Silah modeli:"]},
  "cup-holster": {"baslangic": True, "sor": ["Araç marka-modeli:", "Tabanca marka-modeli:"]},
 }
