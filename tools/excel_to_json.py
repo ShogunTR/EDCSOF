@@ -14,6 +14,7 @@ for row in ws.iter_rows(min_row=2, values_only=True):
     p = by.get(row[0])
     if not p: continue
     p['durum'] = row[col['Durum']] or p['durum']
+    p['ad'] = row[col['Ürün adı']] or p['ad']
     p['fiyat']['standart'] = num(row[col['Standart polimer fiyatı (TL)']])
     p['fiyat']['karbon'] = num(row[col['Karbon fiber fiyatı (TL)']])
     p['fiyat']['ilan'] = num(row[col['Son ilan fiyatı (TL)']])
