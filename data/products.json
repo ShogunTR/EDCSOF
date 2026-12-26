@@ -1177,6 +1177,33 @@
    "malzeme": null
   },
   {
+   "id": "kalem-asker",
+   "kategori": "koleksiyon",
+   "ad": "Kalem Sunan Asker Figürü",
+   "durum": "Siparişe üretim",
+   "aciklama": "Diz çökmüş, iki eliyle kalemi uzatan asker figürü. Masanızda kalem tutucu ve dekor olarak kullanılır.",
+   "ozellikler": [
+    "Kalemi yatay olarak tutar",
+    "Bej ve yeşil renkte üretildi"
+   ],
+   "gorseller": [
+    "img/kalem-asker-1.jpg",
+    "img/kalem-asker-2.jpg"
+   ],
+   "instagram": [],
+   "video": [
+    "vid/kalem-asker.mp4"
+   ],
+   "fiyat": {
+    "standart": null,
+    "karbon": null,
+    "ilan": 1000.0,
+    "adet_indirimi": false,
+    "kademe": []
+   },
+   "malzeme": null
+  },
+  {
    "id": "bust-kalemlik",
    "kategori": "koleksiyon",
    "ad": "Taktik Büst Kalemlik",
