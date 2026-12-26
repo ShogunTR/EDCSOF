@@ -7,7 +7,8 @@ posts = json.load(open(os.path.join(root, 'tools', 'posts.json')))
 out = []
 for pid, cat, name, idx, status, price, desc, feats in P:
     ps = [posts[i] for i in idx]
-    imgs = [f"img/{p['sc']}.jpg" for p in ps if os.path.exists(os.path.join(root, 'img', p['sc'] + '.jpg'))]
+    ex = dict(EXTRA.get(pid, {}))
+    imgs = [f"img/{p['sc']}.jpg" for p in ps if os.path.exists(os.path.join(root, 'img', p['sc'] + '.jpg'))] + ex.pop('ek_gorsel', [])
     links = [("https://www.instagram.com/" + ("reel" if p['type'] == 'R' else "p") + f"/{p['sc']}/") for p in ps]
     out.append({
         "id": pid, "kategori": cat, "ad": name, "durum": status,
@@ -15,7 +16,7 @@ for pid, cat, name, idx, status, price, desc, feats in P:
         "gorseller": imgs, "instagram": links,
         "video": [l for l, p in zip(links, ps) if p['type'] == 'R'],
         "fiyat": {"standart": None, "karbon": None, "ilan": price},
-        **EXTRA.get(pid, {}),
+        **ex,
     })
 os.makedirs(os.path.join(root, 'data'), exist_ok=True)
 json.dump({"kategoriler": CATS, "urunler": out}, open(os.path.join(root, 'data', 'products.json'), 'w'), ensure_ascii=False, indent=1)

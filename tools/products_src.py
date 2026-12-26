@@ -80,7 +80,10 @@ P = [
   ["Farklı sandık ölçülerine uygun üretim","Hafif, kompakt ve ekonomik"]),
  ("ar-125", "egitim", "AR-125 Taktik Eğitim Bıçağı", [46], "Siparişe üretim", None,
   "Çelikten 6 kat hafif, %100 metal içermeyen eğitim ve demonstrasyon bıçağı. Kesici özelliği yoktur.",
-  ["Vida, pim veya metal bileşen yok","Karbon fiber kompozit gövde","AR-15 kurma kolu şeklinde T-kabza","MOLLE uyumlu taktik kılıf","Kargo dahil"]),
+  ["Vida, pim veya metal bileşen yok","Karbon fiber kompozit gövde","AR-15 kurma kolu şeklinde T-kabza","MOLLE uyumlu taktik kılıf fiyata dahil","Kargo dahil"]),
+ ("ar-85", "egitim", "AR-85 Taktik Eğitim Bıçağı (Kompakt)", [], "Siparişe üretim", None,
+  "AR-125'in kompakt küçük kardeşi. %100 metal içermeyen, karbon fiber kompozit eğitim ve demonstrasyon bıçağı. Kesici özelliği yoktur.",
+  ["AR-125'ten daha küçük, avuç içi boyutunda","Vida, pim veya metal bileşen yok","Karbon fiber kompozit gövde","AR-15 kurma kolu şeklinde T-kabza","Kılıf fiyata dahil"]),
  ("egitim-modeli", "egitim", "Eğitim & Simülasyon Tabanca Modelleri", [43], "Siparişe üretim", None,
   "Manipülasyon antrenmanı, sınıf içi eğitim ve kılıf çekiş pratiği için birebir ölçülü, işlevsiz eğitim modelleri.",
   ["Standart Kydex/polimer kılıflarla uyumlu ölçüler","Yüksek darbe dayanımı","Beretta, Canik, CZ, Glock, FN, SIG gibi geniş model listesi"]),
@@ -107,6 +110,8 @@ CATS = {"fisekik":"Fişeklikler","tufek":"Tüfek Tutucu & Askı","tabanca":"Taba
 
 # Ürüne özel ek alanlar: baslangic = fiyat "...'den başlayan"; sor = WhatsApp mesajına eklenecek sorular
 EXTRA = {
+ "ar-85": {"ek_gorsel": ["img/ar-85-1.jpg","img/ar-85-2.jpg","img/ar-85-ar-125-1.jpg","img/ar-85-ar-125-2.jpg"]},
+ "ar-125": {"ek_gorsel": ["img/ar-85-ar-125-1.jpg","img/ar-85-ar-125-2.jpg"]},
  "dryfire-sarjor": {"adet_maks": 3, "sor": ["Silah modeli:"]},
  "cup-holster": {"baslangic": True, "sor": ["Araç marka-modeli:", "Tabanca marka-modeli:"]},
 }
