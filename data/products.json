@@ -342,7 +342,8 @@
    "durum": "Siparişe üretim",
    "aciklama": "Tüfeği kilitli kasada, duvarda veya çalışma alanında istenen açıyla sabitlemek için tutucu.",
    "ozellikler": [
-    "Neodyum mıknatıslı veya yalnızca vidalı (daha ekonomik) seçenek",
+    "İki versiyon: Vidalı veya Manyetik (neodyum mıknatıslı)",
+    "Dipçik tablası dahil",
     "Çizmeyen esnek iç tutma yapısı",
     "36 GA, .410 ve yivli/av tüfekleriyle üniversal uyum",
     "Renk kombinasyonu seçilebilir"
@@ -363,14 +364,24 @@
     "https://www.instagram.com/reel/DcvfPc5oWU6/"
    ],
    "fiyat": {
-    "standart": null,
+    "standart": 1750.0,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null,
+    "adet_indirimi": false,
     "kademe": []
    },
    "malzeme": [
     "standart"
+   ],
+   "versiyonlar": [
+    {
+     "ad": "Vidalı",
+     "fiyat": 1750.0
+    },
+    {
+     "ad": "Manyetik",
+     "fiyat": 2000.0
+    }
    ]
   },
   {

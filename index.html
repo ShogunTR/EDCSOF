@@ -307,6 +307,9 @@ dialog::backdrop{background:rgba(0,0,0,.72)}
       <p id="d-desc"></p>
       <ul id="d-feats"></ul>
       <div class="order">
+        <label id="d-verl" hidden>Versiyon
+          <div class="seg" id="d-ver"></div>
+        </label>
         <label>Hammadde
           <div class="seg" id="d-mat"></div>
         </label>
@@ -327,12 +330,13 @@ dialog::backdrop{background:rgba(0,0,0,.72)}
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const tl = n => new Intl.NumberFormat('tr-TR').format(Math.round(n)) + ' TL';
-let S, DATA, cat = 'hepsi', cur = null, mat = 'karbon';
+let S, DATA, cat = 'hepsi', cur = null, mat = 'karbon', ver = null;
 
 const HIDDEN = /^(üretilmiyor|satıştan kalktı)$/i;
 const waLink = msg => `https://wa.me/${S.whatsapp}?text=${encodeURIComponent(msg)}`;
 
 function unitPrice(p, m, qty) {
+  if (p.versiyonlar && ver != null) return p.versiyonlar[ver].fiyat;
   const base = p.fiyat[m] ?? null;
   if (base == null) return null;
   const pk = (p.fiyat.kademe || []).filter(k => qty >= k.min && k[m] != null).pop();
@@ -343,7 +347,7 @@ function unitPrice(p, m, qty) {
   return base * (1 - off / 100);
 }
 function priceLabel(p) {
-  const v = [p.fiyat.standart, p.fiyat.karbon].filter(x => x != null);
+  const v = p.versiyonlar ? p.versiyonlar.map(x => x.fiyat) : [p.fiyat.standart, p.fiyat.karbon].filter(x => x != null);
   if (v.length) return { t: v.length > 1 ? tl(Math.min(...v)) + "'den" : tl(v[0]), ask: false };
   if (p.fiyat.ilan != null) return { t: tl(p.fiyat.ilan), ask: false };
   return { t: 'Fiyat için yazın', ask: true };
@@ -393,7 +397,7 @@ function updateOrder() {
   else if (p.fiyat.ilan != null) { $('#d-estl').textContent = p._single ? `Birim fiyat · ${qty} adet toplam ${tl(p.fiyat.ilan * qty)}` : 'Son ilan fiyatı'; $('#d-est').textContent = tl(p.fiyat.ilan); }
   else { $('#d-estl').textContent = 'Fiyat'; $('#d-est').textContent = 'WhatsApp\'tan sorun'; }
   const color = $('#d-color').value.trim();
-  const msg = `Merhaba, EDC SOF web sitesinden yazıyorum.\nÜrün: ${p.ad}` + (p._single ? '' : `\nHammadde: ${S.malzemeler[mat].ad}`) + `\nAdet: ${qty}` + (color ? `\nRenk / not: ${color}` : '') + `\nFiyat ve teslim süresi hakkında bilgi alabilir miyim?`;
+  const msg = `Merhaba, EDC SOF web sitesinden yazıyorum.\nÜrün: ${p.ad}` + (p.versiyonlar ? `\nVersiyon: ${p.versiyonlar[ver].ad}` : '') + (p._single ? '' : `\nHammadde: ${S.malzemeler[mat].ad}`) + `\nAdet: ${qty}` + (color ? `\nRenk / not: ${color}` : '') + `\nFiyat ve teslim süresi hakkında bilgi alabilir miyim?`;
   $('#d-wa').href = waLink(msg);
 }
 function open(id) {
@@ -411,7 +415,10 @@ function open(id) {
   let mats = allowed.filter(([k]) => p.fiyat[k] != null);
   const single = !mats.length && p.fiyat.ilan != null && !p.malzeme;
   if (!mats.length) mats = allowed;
-  $('#d-mat').closest('label').hidden = single; cur._single = single;
+  $('#d-mat').closest('label').hidden = single || (!!p.versiyonlar && mats.length < 2); cur._single = single;
+  ver = p.versiyonlar ? 0 : null; $('#d-verl').hidden = !p.versiyonlar;
+  $('#d-ver').innerHTML = (p.versiyonlar || []).map((v, i) => `<button type="button" data-v="${i}" aria-pressed="${i === 0}">${esc(v.ad)} · ${tl(v.fiyat)}</button>`).join('');
+  $('#d-ver').querySelectorAll('button').forEach(b => b.onclick = () => { ver = +b.dataset.v; $('#d-ver').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); updateOrder(); });
   if (!mats.some(([k]) => k === mat)) mat = mats[0][0];
   $('#d-mat').innerHTML = mats.map(([k, v]) => `<button type="button" data-m="${k}" aria-pressed="${k === mat}">${esc(v.ad)}</button>`).join('');
   $('#d-mat').querySelectorAll('button').forEach(b => b.onclick = () => { mat = b.dataset.m; $('#d-mat').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); updateOrder(); });

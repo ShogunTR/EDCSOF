@@ -35,7 +35,7 @@ P = [
   ["50 fişek kapasitesi","Renk seçimi size kalmış"]),
  ("rrs", "tufek", "RRS Rifle Retention System", [45,30,38], "Siparişe üretim", None,
   "Tüfeği kilitli kasada, duvarda veya çalışma alanında istenen açıyla sabitlemek için tutucu.",
-  ["Neodyum mıknatıslı veya yalnızca vidalı (daha ekonomik) seçenek","Çizmeyen esnek iç tutma yapısı","36 GA, .410 ve yivli/av tüfekleriyle üniversal uyum","Renk kombinasyonu seçilebilir"]),
+  ["İki versiyon: Vidalı veya Manyetik (neodyum mıknatıslı)","Dipçik tablası dahil","Çizmeyen esnek iç tutma yapısı","36 GA, .410 ve yivli/av tüfekleriyle üniversal uyum","Renk kombinasyonu seçilebilir"]),
  ("srs", "tufek", "SRS Slim Retention System", [42,30], "Siparişe üretim", None,
   "RRS'nin ince profilli versiyonu. Namluyu manyetik iç tutma yapısıyla sıkıca kavrar.",
   ["Mıknatıslı veya vidalı montaj","Dar kasalar için ince profil","Üniversal tüfek uyumu"]),
