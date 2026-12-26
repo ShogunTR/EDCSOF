@@ -465,14 +465,24 @@
     "https://www.instagram.com/reel/Dd8-NRmiKbN/"
    ],
    "fiyat": {
-    "standart": null,
+    "standart": 2250.0,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null,
+    "adet_indirimi": false,
     "kademe": []
    },
    "malzeme": [
     "standart"
+   ],
+   "versiyonlar": [
+    {
+     "ad": "Vidalı",
+     "fiyat": 2250.0
+    },
+    {
+     "ad": "Manyetik",
+     "fiyat": 2500.0
+    }
    ]
   },
   {
