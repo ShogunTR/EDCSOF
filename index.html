@@ -392,11 +392,11 @@ function mediaList(p) {
 }
 function updateOrder() {
   const p = cur, qty = Math.max(1, parseInt($('#d-qty').value) || 1);
-  const u = unitPrice(p, mat, qty);
-  if (u != null) { const kd = (p.fiyat.kademe || []).filter(k => k[mat] != null).map(k => `${k.min}+ adet ${tl(k[mat])}/adet`).join(', '); $('#d-estl').textContent = `Birim fiyat · ${qty} adet toplam ${tl(u * qty)}` + (kd ? ` · ${kd}` : p.fiyat.adet_indirimi === false ? ' · adet indirimi yok' : ''); $('#d-est').textContent = tl(u); }
+  const u = p.adet_maks && qty > p.adet_maks ? null : unitPrice(p, mat, qty);
+  if (u != null) { const kd = (p.fiyat.kademe || []).filter(k => k[mat] != null).map(k => `${k.min}${p.adet_maks ? "" : "+"} adet ${tl(k[mat] * (p.adet_maks ? k.min : 1))}${p.adet_maks ? "" : "/adet"}`).join(', '); $('#d-estl').textContent = `Birim fiyat · ${qty} adet toplam ${tl(u * qty)}` + (kd ? ` · ${kd}` : p.fiyat.adet_indirimi === false ? ' · adet indirimi yok' : ''); $('#d-est').textContent = tl(u); }
   else if (p.fiyat.ilan != null && p.baslangic) { $('#d-estl').textContent = 'Başlangıç fiyatı · kesin fiyat marka-modele göre verilir'; $('#d-est').textContent = tl(p.fiyat.ilan) + "'den"; }
   else if (p.fiyat.ilan != null) { $('#d-estl').textContent = p._single ? `Birim fiyat · ${qty} adet toplam ${tl(p.fiyat.ilan * qty)}` : 'Son ilan fiyatı'; $('#d-est').textContent = tl(p.fiyat.ilan); }
-  else { $('#d-estl').textContent = 'Fiyat'; $('#d-est').textContent = 'WhatsApp\'tan sorun'; }
+  else { $('#d-estl').textContent = p.adet_maks && qty > p.adet_maks ? `${p.adet_maks} adetten fazlası için` : 'Fiyat'; $('#d-est').textContent = 'WhatsApp\'tan sorun'; }
   const color = $('#d-color').value.trim();
   const msg = `Merhaba, EDC SOF web sitesinden yazıyorum.\nÜrün: ${p.ad}` + (p.versiyonlar ? `\nVersiyon: ${p.versiyonlar[ver].ad}` : '') + (p._single ? '' : `\nHammadde: ${S.malzemeler[mat].ad}`) + `\nAdet: ${qty}` + (color ? `\nRenk / not: ${color}` : '') + (p.sor ? '\n' + p.sor.join('\n') : '') + `\nFiyat ve teslim süresi hakkında bilgi alabilir miyim?`;
   $('#d-wa').href = waLink(msg);

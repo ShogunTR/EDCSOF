@@ -734,11 +734,13 @@
   {
    "id": "dryfire-sarjor",
    "kategori": "sarjor",
-   "ad": "Dry Fire Polimer Şarjör (Canik uyumlu)",
+   "ad": "EDC SOF Dry Fire Polimer Şarjör (Canik TP9 serisi)",
    "durum": "Siparişe üretim",
    "aciklama": "Kuru tetik ve hızlı şarjör değiştirme antrenmanları için polimer eğitim şarjörü.",
    "ozellikler": [
-    "Canik uyumlu",
+    "Canik TP9 serileri için üretilir",
+    "Diğer silah modelleri için WhatsApp'tan sorun",
+    "1 adet 950 TL · 2 adet 1.750 TL · 3 adet 2.100 TL",
     "Güvenlik için yalnızca canlı renklerde üretilir (siyah yok)"
    ],
    "gorseller": [],
@@ -749,13 +751,30 @@
     "https://www.instagram.com/reel/DehxBUZCrJf/"
    ],
    "fiyat": {
-    "standart": null,
+    "standart": 950.0,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null,
-    "kademe": []
+    "adet_indirimi": true,
+    "kademe": [
+     {
+      "min": 2,
+      "standart": 875.0,
+      "karbon": null
+     },
+     {
+      "min": 3,
+      "standart": 700.0,
+      "karbon": null
+     }
+    ]
    },
-   "malzeme": null
+   "adet_maks": 3,
+   "sor": [
+    "Silah modeli:"
+   ],
+   "malzeme": [
+    "standart"
+   ]
   },
   {
    "id": "muhimmat-50",

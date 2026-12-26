@@ -66,9 +66,9 @@ P = [
  ("tabanca-stand", "tabanca", "Universal Tabanca Standı", [41], "Siparişe üretim", None,
   "Masada, vitrinde veya kasada tabancaları sergilemek için neredeyse tüm modellerle uyumlu stand.",
   ["Farklı kabza ve tetik korkuluğu yapılarına uyum","Maksimum doluluk oranı, ağır tabancada bile sarsılmaz","Özel renk ve toplu sipariş mümkün"]),
- ("dryfire-sarjor", "sarjor", "Dry Fire Polimer Şarjör (Canik uyumlu)", [20], "Siparişe üretim", None,
+ ("dryfire-sarjor", "sarjor", "EDC SOF Dry Fire Polimer Şarjör (Canik TP9 serisi)", [20], "Siparişe üretim", None,
   "Kuru tetik ve hızlı şarjör değiştirme antrenmanları için polimer eğitim şarjörü.",
-  ["Canik uyumlu","Güvenlik için yalnızca canlı renklerde üretilir (siyah yok)"]),
+  ["Canik TP9 serileri için üretilir","Diğer silah modelleri için WhatsApp'tan sorun","1 adet 950 TL · 2 adet 1.750 TL · 3 adet 2.100 TL","Güvenlik için yalnızca canlı renklerde üretilir (siyah yok)"]),
  ("muhimmat-50", "depolama", "Manyetik Mühimmat Kutu Seti (50'li, 9mm / .380)", [39], "Siparişe üretim", None,
   "Ofis, kasa veya çanta için modüler manyetik mühimmat kutusu ve 4'lü stant.",
   ["50 adet 9mm veya .380 ACP kapasite","1-3 mıknatısla ayarlanabilir kapak sertliği","120 x 80 x 40 mm","Mıknatıslı 4'lü stant, vidalı montaj delikleri"]),
@@ -107,5 +107,6 @@ CATS = {"fisekik":"Fişeklikler","tufek":"Tüfek Tutucu & Askı","tabanca":"Taba
 
 # Ürüne özel ek alanlar: baslangic = fiyat "...'den başlayan"; sor = WhatsApp mesajına eklenecek sorular
 EXTRA = {
+ "dryfire-sarjor": {"adet_maks": 3, "sor": ["Silah modeli:"]},
  "cup-holster": {"baslangic": True, "sor": ["Araç marka-modeli:", "Tabanca marka-modeli:"]},
 }
