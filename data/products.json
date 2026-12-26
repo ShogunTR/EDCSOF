@@ -1072,6 +1072,38 @@
    "malzeme": null
   },
   {
+   "id": "kurt-disi",
+   "kategori": "ekipman",
+   "ad": "Kurt Dişi",
+   "durum": "Sınırlı (100 adet)",
+   "aciklama": "Orijinal Cold Steel polimer av ucu; EDC SOF Atölyesi'nde elmas desenle işlenen karbon fiber katkılı polimer sap ve kılıf ile hayatta kalma aletine dönüşür. Kesme, delme, yarma ve sabitleme işleri için.",
+   "ozellikler": [
+    "Yalnızca 100 adet ile sınırlı",
+    "Cold Steel polimer av ucu: metal içermez, paslanmaz, kararmaz",
+    "Tırtıklı ağız",
+    "Karbon fiber katkılı polimer sap ve kılıf (EDC SOF Atölyesi)"
+   ],
+   "gorseller": [
+    "img/DgMkb3bI4ZG.jpg"
+   ],
+   "instagram": [
+    "https://www.instagram.com/reel/DgMkb3bI4ZG/"
+   ],
+   "video": [
+    "https://www.instagram.com/reel/DgMkb3bI4ZG/"
+   ],
+   "fiyat": {
+    "standart": null,
+    "karbon": null,
+    "ilan": null,
+    "adet_indirimi": false,
+    "kademe": []
+   },
+   "malzeme": [
+    "karbon"
+   ]
+  },
+  {
    "id": "kulaklik-kutu",
    "kategori": "ekipman",
    "ad": "Elektronik Kulaklık Muhafaza Kutusu",
