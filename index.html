@@ -407,9 +407,10 @@ function open(id) {
   $('#d-thumbs').innerHTML = media.length > 1 ? media.map((m, i) => `<button aria-label="${m.type === 'vid' ? 'Video' : 'Görsel ' + (i + 1)}">${m.type === 'img' ? `<img src="${m.src}" alt="">` : '▶<br>VİDEO'}</button>`).join('') : '';
   $('#d-thumbs').querySelectorAll('button').forEach((b, i) => b.onclick = () => showMedia(i));
   if (media[0].type === 'ph') $('#d-main').innerHTML = `<div class="ph" style="min-height:360px"><div><b>EDC SOF</b>FOTOĞRAF YAKINDA</div></div>`; else showMedia(0);
-  let mats = Object.entries(S.malzemeler).filter(([k]) => p.fiyat[k] != null);
-  const single = !mats.length && p.fiyat.ilan != null;
-  if (!mats.length) mats = Object.entries(S.malzemeler);
+  const allowed = Object.entries(S.malzemeler).filter(([k]) => !p.malzeme || p.malzeme.includes(k));
+  let mats = allowed.filter(([k]) => p.fiyat[k] != null);
+  const single = !mats.length && p.fiyat.ilan != null && !p.malzeme;
+  if (!mats.length) mats = allowed;
   $('#d-mat').closest('label').hidden = single; cur._single = single;
   if (!mats.some(([k]) => k === mat)) mat = mats[0][0];
   $('#d-mat').innerHTML = mats.map(([k, v]) => `<button type="button" data-m="${k}" aria-pressed="${k === mat}">${esc(v.ad)}</button>`).join('');

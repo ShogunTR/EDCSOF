@@ -52,7 +52,8 @@
     "ilan": null,
     "adet_indirimi": false,
     "kademe": []
-   }
+   },
+   "malzeme": null
   },
   {
    "id": "quad-load-24",
@@ -81,7 +82,8 @@
     "ilan": null,
     "adet_indirimi": null,
     "kademe": []
-   }
+   },
+   "malzeme": null
   },
   {
    "id": "ipsc-kemer",
@@ -110,7 +112,8 @@
     "ilan": null,
     "adet_indirimi": false,
     "kademe": []
-   }
+   },
+   "malzeme": null
   },
   {
    "id": "edcsof-24",
@@ -140,7 +143,8 @@
     "ilan": null,
     "adet_indirimi": false,
     "kademe": []
-   }
+   },
+   "malzeme": null
   },
   {
    "id": "fast-load-4",
@@ -168,7 +172,8 @@
     "ilan": null,
     "adet_indirimi": false,
     "kademe": []
-   }
+   },
+   "malzeme": null
   },
   {
    "id": "fast-load-8",
@@ -199,7 +204,8 @@
     "ilan": null,
     "adet_indirimi": false,
     "kademe": []
-   }
+   },
+   "malzeme": null
   },
   {
    "id": "mlok-acil",
@@ -228,7 +234,10 @@
     "ilan": null,
     "adet_indirimi": null,
     "kademe": []
-   }
+   },
+   "malzeme": [
+    "karbon"
+   ]
   },
   {
    "id": "side-saddle",
@@ -265,7 +274,8 @@
       "karbon": 750.0
      }
     ]
-   }
+   },
+   "malzeme": null
   },
   {
    "id": "plus-one",
@@ -294,7 +304,10 @@
     "ilan": null,
     "adet_indirimi": false,
     "kademe": []
-   }
+   },
+   "malzeme": [
+    "karbon"
+   ]
   },
   {
    "id": "fisekik-50",
@@ -319,7 +332,8 @@
     "ilan": 2000.0,
     "adet_indirimi": false,
     "kademe": []
-   }
+   },
+   "malzeme": null
   },
   {
    "id": "rrs",
@@ -354,7 +368,10 @@
     "ilan": null,
     "adet_indirimi": null,
     "kademe": []
-   }
+   },
+   "malzeme": [
+    "standart"
+   ]
   },
   {
    "id": "srs",
@@ -385,7 +402,10 @@
     "ilan": null,
     "adet_indirimi": null,
     "kademe": []
-   }
+   },
+   "malzeme": [
+    "standart"
+   ]
   },
   {
    "id": "rrs-ksg",
@@ -413,7 +433,10 @@
     "ilan": null,
     "adet_indirimi": null,
     "kademe": []
-   }
+   },
+   "malzeme": [
+    "standart"
+   ]
   },
   {
    "id": "qd-askı",
@@ -439,7 +462,10 @@
     "ilan": null,
     "adet_indirimi": null,
     "kademe": []
-   }
+   },
+   "malzeme": [
+    "standart"
+   ]
   },
   {
    "id": "qdp-askı",
@@ -466,7 +492,10 @@
     "ilan": null,
     "adet_indirimi": null,
     "kademe": []
-   }
+   },
+   "malzeme": [
+    "standart"
+   ]
   },
   {
    "id": "qrs",
@@ -491,7 +520,10 @@
     "ilan": null,
     "adet_indirimi": null,
     "kademe": []
-   }
+   },
+   "malzeme": [
+    "standart"
+   ]
   },
   {
    "id": "solid",
@@ -517,7 +549,10 @@
     "ilan": null,
     "adet_indirimi": null,
     "kademe": []
-   }
+   },
+   "malzeme": [
+    "standart"
+   ]
   },
   {
    "id": "kasa-tutucu",
@@ -545,7 +580,8 @@
     "ilan": null,
     "adet_indirimi": null,
     "kademe": []
-   }
+   },
+   "malzeme": null
   },
   {
    "id": "arac-tutucu",
@@ -572,7 +608,8 @@
     "ilan": null,
     "adet_indirimi": null,
     "kademe": []
-   }
+   },
+   "malzeme": null
   },
   {
    "id": "cup-holster",
@@ -597,7 +634,8 @@
     "ilan": null,
     "adet_indirimi": null,
     "kademe": []
-   }
+   },
+   "malzeme": null
   },
   {
    "id": "tabanca-stand",
@@ -625,7 +663,8 @@
     "ilan": null,
     "adet_indirimi": null,
     "kademe": []
-   }
+   },
+   "malzeme": null
   },
   {
    "id": "sarjor-klips",
@@ -648,7 +687,8 @@
     "ilan": 1100.0,
     "adet_indirimi": null,
     "kademe": []
-   }
+   },
+   "malzeme": null
   },
   {
    "id": "sarjor-tutacak",
@@ -673,7 +713,8 @@
     "ilan": 1200.0,
     "adet_indirimi": null,
     "kademe": []
-   }
+   },
+   "malzeme": null
   },
   {
    "id": "sarjor-tutacak-m",
@@ -697,7 +738,8 @@
     "ilan": 1500.0,
     "adet_indirimi": null,
     "kademe": []
-   }
+   },
+   "malzeme": null
   },
   {
    "id": "dryfire-sarjor",
@@ -722,7 +764,8 @@
     "ilan": null,
     "adet_indirimi": null,
     "kademe": []
-   }
+   },
+   "malzeme": null
   },
   {
    "id": "muhimmat-50",
@@ -751,7 +794,8 @@
     "ilan": null,
     "adet_indirimi": null,
     "kademe": []
-   }
+   },
+   "malzeme": null
   },
   {
    "id": "muhimmat-100",
@@ -777,7 +821,8 @@
     "ilan": null,
     "adet_indirimi": null,
     "kademe": []
-   }
+   },
+   "malzeme": null
   },
   {
    "id": "insert",
@@ -802,7 +847,8 @@
     "ilan": null,
     "adet_indirimi": null,
     "kademe": []
-   }
+   },
+   "malzeme": null
   },
   {
    "id": "ar-125",
@@ -831,7 +877,8 @@
     "ilan": null,
     "adet_indirimi": null,
     "kademe": []
-   }
+   },
+   "malzeme": null
   },
   {
    "id": "egitim-modeli",
@@ -857,7 +904,8 @@
     "ilan": null,
     "adet_indirimi": null,
     "kademe": []
-   }
+   },
+   "malzeme": null
   },
   {
    "id": "kulaklik-kutu",
@@ -884,7 +932,8 @@
     "ilan": null,
     "adet_indirimi": null,
     "kademe": []
-   }
+   },
+   "malzeme": null
   },
   {
    "id": "organizer",
@@ -911,7 +960,8 @@
     "ilan": null,
     "adet_indirimi": null,
     "kademe": []
-   }
+   },
+   "malzeme": null
   },
   {
    "id": "chin-mount",
@@ -939,7 +989,8 @@
     "ilan": 650.0,
     "adet_indirimi": null,
     "kademe": []
-   }
+   },
+   "malzeme": null
   },
   {
    "id": "figur-25",
@@ -967,7 +1018,8 @@
     "ilan": null,
     "adet_indirimi": null,
     "kademe": []
-   }
+   },
+   "malzeme": null
   },
   {
    "id": "asker-lamba",
@@ -996,7 +1048,8 @@
     "ilan": null,
     "adet_indirimi": null,
     "kademe": []
-   }
+   },
+   "malzeme": null
   },
   {
    "id": "bust-kalemlik",
@@ -1023,7 +1076,8 @@
     "ilan": null,
     "adet_indirimi": null,
     "kademe": []
-   }
+   },
+   "malzeme": null
   }
  ]
 }

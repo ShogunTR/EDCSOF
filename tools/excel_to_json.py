@@ -27,6 +27,8 @@ for row in ws.iter_rows(min_row=2, values_only=True):
         a, b = part.split(':', 1); st, ka = (b.split('/') + [''])[:2]
         f = lambda v: float(v.strip()) if v.strip() not in ('', '-') else None
         kad.append({'min': int(a.strip()), 'standart': f(st), 'karbon': f(ka)})
+    hm = row[col['Hammadde']] if 'Hammadde' in col else None
+    p['malzeme'] = {'Standart': ['standart'], 'Karbon': ['karbon']}.get(hm)
     p['fiyat']['kademe'] = sorted(kad, key=lambda k: k['min'])
     n += 1
 json.dump(D, open(pj, 'w'), ensure_ascii=False, indent=1); print(n, 'ürün güncellendi')
