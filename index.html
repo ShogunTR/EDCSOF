@@ -407,7 +407,7 @@ function updateOrder() {
   else if (p.fiyat.ilan != null) { $('#d-estl').textContent = p._single ? `Birim fiyat · ${qty} adet toplam ${tl(p.fiyat.ilan * qty)}` : 'Son ilan fiyatı'; $('#d-est').textContent = tl(p.fiyat.ilan); }
   else { $('#d-estl').textContent = p.adet_maks && qty > p.adet_maks ? `${p.adet_maks} adetten fazlası için` : 'Fiyat'; $('#d-est').textContent = 'WhatsApp\'tan sorun'; }
   const color = $('#d-color').value.trim();
-  const msg = `Merhaba, EDC SOF web sitesinden yazıyorum.\nÜrün: ${p.ad}` + (p.versiyonlar ? `\nVersiyon: ${p.versiyonlar[ver].ad}` : '') + (p.secenek ? `\n${p.secenek.ad}: ${p.secenek.liste[sec]}` : '') + (p._single ? '' : `\nHammadde: ${S.malzemeler[mat].ad}`) + `\nAdet: ${qty}` + (color ? `\n${$('#d-colorl').textContent}: ${color}` : '') + (p.sor ? '\n' + p.sor.join('\n') : '') + `\nFiyat ve teslim süresi hakkında bilgi alabilir miyim?`;
+  const msg = `Merhaba, EDC SOF web sitesinden yazıyorum.\nÜrün: ${p.ad}` + (p.versiyonlar ? `\nVersiyon: ${p.versiyonlar[ver].ad}` : '') + (p.secenek ? `\n${p.secenek.ad}: ${p.secenek.liste[sec]}` : '') + (p._single ? '' : `\nHammadde: ${S.malzemeler[mat].ad}`) + `\nAdet: ${qty}` + (color ? `\n${$('#d-colorl').textContent}: ${color}` : '') + (p.sor ? '\n' + p.sor.join('\n') : '') + `\nÜrün linki: ${location.origin}${location.pathname}#urun=${encodeURIComponent(p.id)}` + `\nFiyat ve teslim süresi hakkında bilgi alabilir miyim?`;
   $('#d-wa').href = waLink(msg);
 }
 function open(id) {
@@ -441,7 +441,7 @@ function open(id) {
   $('#d-mat').innerHTML = mats.map(([k, v]) => `<button type="button" data-m="${k}" aria-pressed="${k === mat}">${esc(v.ad)}</button>`).join('');
   $('#d-mat').querySelectorAll('button').forEach(b => b.onclick = () => { mat = b.dataset.m; $('#d-mat').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); updateOrder(); });
   $('#d-qty').value = 1; $('#d-color').value = '';
-  $('#d-ig').innerHTML = p.instagram.length ? p.instagram.map((u, i) => `<a href="${u}" target="_blank" rel="noopener">Instagram'da gör${p.instagram.length > 1 ? ' ' + (i + 1) : ''} ↗</a>`).join('') : '';
+  $('#d-ig').innerHTML = p.instagram.length ? p.instagram.map((u, i) => `<a href="${u}" target="_blank" rel="noopener">Instagram'da gör${p.instagram.length > 1 ? ' ' + (i + 1) : ''} ↗</a>`).join('') : `<a href="${S.instagram}" target="_blank" rel="noopener">Instagram profilimiz ↗</a>`;
   updateOrder();
   $('#dlg').showModal();
   $('#dlg').scrollTop = 0; $('.md').scrollTop = 0;
@@ -464,7 +464,7 @@ Promise.all([fetch('data/ayarlar.json').then(r => r.json()), fetch('data/product
   $('#tiers').innerHTML = S.kademeler.map(t => `<tr><td>${esc(t.etiket)}</td><td>${t.indirim == null ? 'Adet arttıkça düşer · WhatsApp\'tan sorun' : t.indirim ? '%' + t.indirim + ' indirimli' : 'Liste fiyatı'}</td></tr>`).join('');
   $('#genel').innerHTML = (S.genel_bilgi || []).map(t => `<li>${esc(t)}</li>`).join('');
   chips(); render();
-  const m = location.hash.match(/^#urun=(.+)$/); if (m && DATA.urunler.some(p => p.id === m[1])) open(m[1]);
+  const m = location.hash.match(/^#urun=(.+)$/); let hid = null; try { hid = m && decodeURIComponent(m[1]); } catch (e) {} if (hid && DATA.urunler.some(p => p.id === hid)) open(hid);
 });
 </script>
 </body>
