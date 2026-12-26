@@ -3,7 +3,7 @@
 # price: Instagram'da yazan fiyat (TL). None = gönderide fiyat yok, WhatsApp'tan sorulur.
 P = [
  # id, kategori, ad, gönderiler, durum, fiyat, açıklama, özellikler
- ("quad-load-12", "fisekik", "Quad Load Fişeklik 12'li (12 Cal)", [31,35,51,55,61,52], "Siparişe üretim", None,
+ ("quad-load-12", "fisekik", "Quad Load Fişeklik 12'li Manyetik (12 Cal)", [31,35,51,55,61,52], "Siparişe üretim", None,
   "Antrenman ve müsabakalarda hız ve dayanıklılık arayanlar için EDC SOF atölye imalatı fişeklik. IPSC ve ağır taktik kullanım için kırılmazlık ve esneklik dengesi optimize edildi.",
   ["12 adet 12 kalibre fişek kapasitesi","Tek-Lok tarzı üniversal toka: günlük/savaşçı kemeri ve plaka taşıyıcı uyumu","Ayarlanabilir fişek tutucular, yerli ve yabancı fişeklerle uyum","27 pirinç somun, 19 inox vida, 15 parça; 12 saat baskı + 1 saat el işçiliği"]),
  ("quad-load-24", "fisekik", "Quad Load Fişeklik 24'lü Manyetik (eski model)", [13], "Siparişe üretim", None,
@@ -110,6 +110,9 @@ CATS = {"fisekik":"Fişeklikler","tufek":"Tüfek Tutucu & Askı","tabanca":"Taba
 
 # Ürüne özel ek alanlar: baslangic = fiyat "...'den başlayan"; sor = WhatsApp mesajına eklenecek sorular
 EXTRA = {
+ "kulaklik-kutu": {"ek_gorsel_once": ["img/kulaklik-kutu-1.jpg","img/kulaklik-kutu-2.jpg","img/kulaklik-kutu-3.jpg","img/kulaklik-kutu-4.jpg","img/kulaklik-kutu-5.jpg","img/kulaklik-kutu-6.jpg","img/kulaklik-kutu-7.jpg"]},
+ "quad-load-12": {"ek_gorsel_once": ["img/quad-load-12-1.jpg", "img/quad-load-12-2.jpg", "img/quad-load-12-3.jpg", "img/quad-load-12-4.jpg", "img/quad-load-12-5.jpg", "img/quad-load-12-6.jpg", "img/quad-load-12-7.jpg", "img/quad-load-12-8.jpg"], "ek_gorsel": ["img/quad-load-12-9.jpg", "img/quad-load-12-10.jpg", "img/quad-load-12-11.jpg"]},
+ "qd-askı": {"ek_gorsel_once": ["img/qd-aski-1.jpg","img/qd-aski-2.jpg","img/qd-aski-3.jpg"]},
  "ar-85": {"ek_gorsel": ["img/ar-85-1.jpg","img/ar-85-2.jpg","img/ar-85-ar-125-1.jpg","img/ar-85-ar-125-2.jpg"]},
  "ar-125": {"ek_gorsel": ["img/ar-85-ar-125-1.jpg","img/ar-85-ar-125-2.jpg"]},
  "tabanca-stand": {"ek_gorsel_once": ["img/tabanca-stand-1.jpg","img/tabanca-stand-2.jpg","img/tabanca-stand-3.jpg","img/tabanca-stand-4.jpg"]},
