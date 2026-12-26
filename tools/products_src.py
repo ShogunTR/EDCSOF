@@ -86,7 +86,7 @@ P = [
   ["AR-125'ten daha küçük, avuç içi boyutunda","Vida, pim veya metal bileşen yok","Karbon fiber kompozit gövde","AR-15 kurma kolu şeklinde T-kabza","Kılıf fiyata dahil"]),
  ("egitim-modeli", "egitim", "Eğitim & Simülasyon Tabanca Modelleri", [43], "Siparişe üretim", None,
   "Manipülasyon antrenmanı, sınıf içi eğitim ve kılıf çekiş pratiği için birebir ölçülü, işlevsiz eğitim modelleri.",
-  ["Standart Kydex/polimer kılıflarla uyumlu ölçüler","Yüksek darbe dayanımı","Beretta, Canik, CZ, Glock, FN, SIG gibi geniş model listesi"]),
+  ["Hareketli parçası yoktur, ölçüleri orijinaline çok yakındır","Standart Kydex/polimer kılıflarla uyumlu ölçüler","Yüksek darbe dayanımı","Beretta, Canik, CZ, Glock, FN, SIG gibi geniş model listesi"]),
  ("kulaklik-kutu", "ekipman", "Elektronik Kulaklık Muhafaza Kutusu", [27], "Stokta", None,
   "Walker's, Earmor ve Impact Sport kulaklıklar için darbe, toz ve ezilmeye karşı koruma kutusu.",
   ["Walker's / Earmor / Impact Sport %100 uyum","Tam oturan iç yapı"]),

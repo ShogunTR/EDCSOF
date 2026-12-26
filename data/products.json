@@ -945,6 +945,7 @@
    "durum": "Siparişe üretim",
    "aciklama": "Manipülasyon antrenmanı, sınıf içi eğitim ve kılıf çekiş pratiği için birebir ölçülü, işlevsiz eğitim modelleri.",
    "ozellikler": [
+    "Hareketli parçası yoktur, ölçüleri orijinaline çok yakındır",
     "Standart Kydex/polimer kılıflarla uyumlu ölçüler",
     "Yüksek darbe dayanımı",
     "Beretta, Canik, CZ, Glock, FN, SIG gibi geniş model listesi"
@@ -959,8 +960,8 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": null,
-    "adet_indirimi": null,
+    "ilan": 1250.0,
+    "adet_indirimi": false,
     "kademe": []
    },
    "malzeme": null
