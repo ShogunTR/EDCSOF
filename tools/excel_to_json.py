@@ -20,5 +20,13 @@ for row in ws.iter_rows(min_row=2, values_only=True):
     p['fiyat']['ilan'] = num(row[col['Son ilan fiyatı (TL)']])
     ind = row[col['Adet indirimi']] if 'Adet indirimi' in col else None
     p['fiyat']['adet_indirimi'] = {'Var': True, 'Yok': False}.get(ind)
+    oz = row[col['Özel adet fiyatı (adet: polimer/karbon birim)']] if 'Özel adet fiyatı (adet: polimer/karbon birim)' in col else None
+    kad = []
+    for part in str(oz or '').split(';'):
+        if ':' not in part: continue
+        a, b = part.split(':', 1); st, ka = (b.split('/') + [''])[:2]
+        f = lambda v: float(v.strip()) if v.strip() not in ('', '-') else None
+        kad.append({'min': int(a.strip()), 'standart': f(st), 'karbon': f(ka)})
+    p['fiyat']['kademe'] = sorted(kad, key=lambda k: k['min'])
     n += 1
 json.dump(D, open(pj, 'w'), ensure_ascii=False, indent=1); print(n, 'ürün güncellendi')

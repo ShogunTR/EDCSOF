@@ -334,7 +334,9 @@ const waLink = msg => `https://wa.me/${S.whatsapp}?text=${encodeURIComponent(msg
 function unitPrice(p, m, qty) {
   const base = p.fiyat[m] ?? null;
   if (base == null) return null;
-  if (p.fiyat.adet_indirimi === false) return base;
+  const pk = (p.fiyat.kademe || []).filter(k => qty >= k.min && k[m] != null).pop();
+  if (pk) return pk[m];
+  if (p.fiyat.adet_indirimi !== true) return base;
   const tier = [...S.kademeler].reverse().find(t => qty >= t.min);
   const off = tier && tier.indirim ? tier.indirim : 0;
   return base * (1 - off / 100);
@@ -386,7 +388,7 @@ function mediaList(p) {
 function updateOrder() {
   const p = cur, qty = Math.max(1, parseInt($('#d-qty').value) || 1);
   const u = unitPrice(p, mat, qty);
-  if (u != null) { $('#d-estl').textContent = p.fiyat.adet_indirimi === false ? `Birim fiyat (adet indirimi yok) · toplam ${tl(u * qty)}` : 'Tahmini birim fiyat'; $('#d-est').textContent = tl(u); }
+  if (u != null) { const kd = (p.fiyat.kademe || []).filter(k => k[mat] != null).map(k => `${k.min}+ adet ${tl(k[mat])}/adet`).join(', '); $('#d-estl').textContent = `Birim fiyat · ${qty} adet toplam ${tl(u * qty)}` + (kd ? ` · ${kd}` : p.fiyat.adet_indirimi === false ? ' · adet indirimi yok' : ''); $('#d-est').textContent = tl(u); }
   else if (p.fiyat.ilan != null) { $('#d-estl').textContent = 'Son ilan fiyatı'; $('#d-est').textContent = tl(p.fiyat.ilan); }
   else { $('#d-estl').textContent = 'Fiyat'; $('#d-est').textContent = 'WhatsApp\'tan sorun'; }
   const color = $('#d-color').value.trim();

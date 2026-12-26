@@ -50,7 +50,8 @@
     "standart": 2000.0,
     "karbon": 3500.0,
     "ilan": null,
-    "adet_indirimi": false
+    "adet_indirimi": false,
+    "kademe": []
    }
   },
   {
@@ -78,7 +79,8 @@
     "standart": null,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null
+    "adet_indirimi": null,
+    "kademe": []
    }
   },
   {
@@ -106,7 +108,8 @@
     "standart": 6500.0,
     "karbon": 8500.0,
     "ilan": null,
-    "adet_indirimi": false
+    "adet_indirimi": false,
+    "kademe": []
    }
   },
   {
@@ -135,7 +138,8 @@
     "standart": 5000.0,
     "karbon": 8000.0,
     "ilan": null,
-    "adet_indirimi": false
+    "adet_indirimi": false,
+    "kademe": []
    }
   },
   {
@@ -162,7 +166,8 @@
     "standart": 750.0,
     "karbon": 1250.0,
     "ilan": null,
-    "adet_indirimi": false
+    "adet_indirimi": false,
+    "kademe": []
    }
   },
   {
@@ -192,7 +197,8 @@
     "standart": 1000.0,
     "karbon": 1500.0,
     "ilan": null,
-    "adet_indirimi": false
+    "adet_indirimi": false,
+    "kademe": []
    }
   },
   {
@@ -220,7 +226,8 @@
     "standart": null,
     "karbon": 650.0,
     "ilan": null,
-    "adet_indirimi": null
+    "adet_indirimi": null,
+    "kademe": []
    }
   },
   {
@@ -247,10 +254,17 @@
     "https://www.instagram.com/reel/DfX8HUHIkBe/"
    ],
    "fiyat": {
-    "standart": null,
-    "karbon": null,
+    "standart": 650.0,
+    "karbon": 1000.0,
     "ilan": null,
-    "adet_indirimi": null
+    "adet_indirimi": true,
+    "kademe": [
+     {
+      "min": 2,
+      "standart": 500.0,
+      "karbon": 750.0
+     }
+    ]
    }
   },
   {
@@ -276,9 +290,10 @@
    ],
    "fiyat": {
     "standart": null,
-    "karbon": null,
+    "karbon": 450.0,
     "ilan": null,
-    "adet_indirimi": null
+    "adet_indirimi": false,
+    "kademe": []
    }
   },
   {
@@ -302,7 +317,8 @@
     "standart": null,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null
+    "adet_indirimi": null,
+    "kademe": []
    }
   },
   {
@@ -336,7 +352,8 @@
     "standart": null,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null
+    "adet_indirimi": null,
+    "kademe": []
    }
   },
   {
@@ -366,7 +383,8 @@
     "standart": null,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null
+    "adet_indirimi": null,
+    "kademe": []
    }
   },
   {
@@ -393,7 +411,8 @@
     "standart": null,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null
+    "adet_indirimi": null,
+    "kademe": []
    }
   },
   {
@@ -418,7 +437,8 @@
     "standart": null,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null
+    "adet_indirimi": null,
+    "kademe": []
    }
   },
   {
@@ -444,7 +464,8 @@
     "standart": null,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null
+    "adet_indirimi": null,
+    "kademe": []
    }
   },
   {
@@ -468,7 +489,8 @@
     "standart": null,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null
+    "adet_indirimi": null,
+    "kademe": []
    }
   },
   {
@@ -493,7 +515,8 @@
     "standart": null,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null
+    "adet_indirimi": null,
+    "kademe": []
    }
   },
   {
@@ -520,7 +543,8 @@
     "standart": null,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null
+    "adet_indirimi": null,
+    "kademe": []
    }
   },
   {
@@ -546,7 +570,8 @@
     "standart": null,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null
+    "adet_indirimi": null,
+    "kademe": []
    }
   },
   {
@@ -570,7 +595,8 @@
     "standart": null,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null
+    "adet_indirimi": null,
+    "kademe": []
    }
   },
   {
@@ -597,7 +623,8 @@
     "standart": null,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null
+    "adet_indirimi": null,
+    "kademe": []
    }
   },
   {
@@ -619,7 +646,8 @@
     "standart": null,
     "karbon": null,
     "ilan": 1100.0,
-    "adet_indirimi": null
+    "adet_indirimi": null,
+    "kademe": []
    }
   },
   {
@@ -643,7 +671,8 @@
     "standart": null,
     "karbon": null,
     "ilan": 1200.0,
-    "adet_indirimi": null
+    "adet_indirimi": null,
+    "kademe": []
    }
   },
   {
@@ -666,7 +695,8 @@
     "standart": null,
     "karbon": null,
     "ilan": 1500.0,
-    "adet_indirimi": null
+    "adet_indirimi": null,
+    "kademe": []
    }
   },
   {
@@ -690,7 +720,8 @@
     "standart": null,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null
+    "adet_indirimi": null,
+    "kademe": []
    }
   },
   {
@@ -718,7 +749,8 @@
     "standart": null,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null
+    "adet_indirimi": null,
+    "kademe": []
    }
   },
   {
@@ -743,7 +775,8 @@
     "standart": null,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null
+    "adet_indirimi": null,
+    "kademe": []
    }
   },
   {
@@ -767,7 +800,8 @@
     "standart": null,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null
+    "adet_indirimi": null,
+    "kademe": []
    }
   },
   {
@@ -795,7 +829,8 @@
     "standart": null,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null
+    "adet_indirimi": null,
+    "kademe": []
    }
   },
   {
@@ -820,7 +855,8 @@
     "standart": null,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null
+    "adet_indirimi": null,
+    "kademe": []
    }
   },
   {
@@ -846,7 +882,8 @@
     "standart": null,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null
+    "adet_indirimi": null,
+    "kademe": []
    }
   },
   {
@@ -872,7 +909,8 @@
     "standart": null,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null
+    "adet_indirimi": null,
+    "kademe": []
    }
   },
   {
@@ -899,7 +937,8 @@
     "standart": null,
     "karbon": null,
     "ilan": 650.0,
-    "adet_indirimi": null
+    "adet_indirimi": null,
+    "kademe": []
    }
   },
   {
@@ -926,7 +965,8 @@
     "standart": null,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null
+    "adet_indirimi": null,
+    "kademe": []
    }
   },
   {
@@ -954,7 +994,8 @@
     "standart": null,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null
+    "adet_indirimi": null,
+    "kademe": []
    }
   },
   {
@@ -980,7 +1021,8 @@
     "standart": null,
     "karbon": null,
     "ilan": null,
-    "adet_indirimi": null
+    "adet_indirimi": null,
+    "kademe": []
    }
   }
  ]
