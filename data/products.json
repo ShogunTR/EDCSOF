@@ -589,7 +589,11 @@
     "Şarjör yuvasından tutuş",
     "Dikey ve yatay iki konum"
    ],
-   "gorseller": [],
+   "gorseller": [
+    "img/qrs-1.jpg",
+    "img/qrs-2.jpg",
+    "img/qrs-3.jpg"
+   ],
    "instagram": [
     "https://www.instagram.com/reel/De61gnTo6Km/"
    ],
@@ -618,7 +622,12 @@
     "AR-10 / AR-15 platform uyumu",
     "Model bazında uyumluluk kontrolü gerekir"
    ],
-   "gorseller": [],
+   "gorseller": [
+    "img/solid-1.jpg",
+    "img/solid-2.jpg",
+    "img/solid-3.jpg",
+    "img/solid-4.jpg"
+   ],
    "instagram": [
     "https://www.instagram.com/reel/De61gnTo6Km/"
    ],
