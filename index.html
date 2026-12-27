@@ -465,7 +465,7 @@ document.addEventListener('keydown', e => { if (!$('#dlg').open || !cur || /INPU
 $('#dlg').addEventListener('close', () => { $('#d-main').innerHTML = ''; history.replaceState(null, '', location.pathname); });
 $('#q').oninput = render;
 
-Promise.all([fetch('data/ayarlar.json').then(r => r.json()), fetch('data/products.json').then(r => r.json())]).then(([s, d]) => {
+Promise.all([fetch('data/ayarlar.json', { cache: 'no-cache' }).then(r => r.json()), fetch('data/products.json', { cache: 'no-cache' }).then(r => r.json())]).then(([s, d]) => {
   S = s; DATA = d; DATA.urunler = DATA.urunler.filter(p => !HIDDEN.test(p.durum || ''));
   document.querySelectorAll('.js-wa').forEach(a => a.href = waLink('Merhaba, EDC SOF web sitesinden yazıyorum. Ürünleriniz hakkında bilgi almak istiyorum.'));
   document.querySelectorAll('.js-ig').forEach(a => a.href = S.instagram);
