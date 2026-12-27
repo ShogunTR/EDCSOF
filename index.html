@@ -155,8 +155,11 @@ dialog::backdrop{background:rgba(0,0,0,.72)}
 .md .main img{width:100%;height:100%;object-fit:contain;background:#000;max-height:70dvh}
 .md .main iframe{width:100%;height:100%;min-height:560px;border:0;background:#000}
 .md .main video{width:100%;height:100%;max-height:80dvh;background:#000;display:block}
-.md .thumbs{display:flex;gap:.4rem;padding:.5rem;overflow-x:auto}
-.md .thumbs button{flex:none;width:58px;height:72px;border:1px solid var(--line);border-radius:4px;overflow:hidden;padding:0;background:var(--surface2);cursor:pointer;color:var(--muted);font:500 .65rem var(--f-m)}
+.md .thumbs{display:flex;flex-wrap:wrap;gap:.4rem;padding:.5rem;max-height:172px;overflow-y:auto}
+.md .nav{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(15,16,14,.7);color:#fff;font-size:1.4rem;line-height:1;cursor:pointer}
+.md .nav.prev{left:.6rem}.md .nav.next{right:.6rem}
+.md .cnt{position:absolute;right:.6rem;bottom:.6rem;z-index:3;font:500 .72rem var(--f-m);background:rgba(15,16,14,.75);padding:.25rem .45rem;border-radius:3px;color:#fff}
+.md .thumbs button{flex:none;width:52px;height:64px;border:1px solid var(--line);border-radius:4px;overflow:hidden;padding:0;background:var(--surface2);cursor:pointer;color:var(--muted);font:500 .65rem var(--f-m)}
 .md .thumbs button[aria-current="true"]{border-color:var(--accent)}
 .md .thumbs img{width:100%;height:100%;object-fit:cover}
 .md .info{padding:1.4rem;overflow-y:auto;display:grid;gap:1rem;align-content:start}
@@ -338,6 +341,7 @@ dialog::backdrop{background:rgba(0,0,0,.72)}
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const tl = n => new Intl.NumberFormat('tr-TR').format(Math.round(n)) + ' TL';
+let curIdx = 0;
 let S, DATA, cat = 'hepsi', cur = null, mat = 'karbon', ver = null, sec = null;
 
 const HIDDEN = /^(üretilmiyor|satıştan kalktı)$/i;
@@ -392,6 +396,11 @@ function showMedia(i) {
     : /\.mp4$/.test(m.src) ? `<video src="${m.src}" controls playsinline preload="metadata" title="${esc(p.ad)} videosu"></video>`
     : `<div class="vwrap"><iframe src="${m.src}embed/" loading="lazy" allowfullscreen title="${esc(p.ad)} videosu"></iframe><a class="vopen" href="${m.src}" target="_blank" rel="noopener">▶ Video açılmazsa Instagram'da izleyin</a></div>`;
   $('#d-thumbs').querySelectorAll('button').forEach((b, j) => b.setAttribute('aria-current', j === i));
+  curIdx = i;
+  if (media.length > 1) $('#d-main').insertAdjacentHTML('beforeend', `<button class="nav prev" aria-label="Önceki">‹</button><button class="nav next" aria-label="Sonraki">›</button><span class="cnt">${i + 1} / ${media.length}</span>`);
+  const pv = $('#d-main .prev'), nx = $('#d-main .next');
+  if (pv) { pv.onclick = () => showMedia((i - 1 + media.length) % media.length); nx.onclick = () => showMedia((i + 1) % media.length); }
+  const tb = $('#d-thumbs').children[i]; if (tb) tb.scrollIntoView({ block: 'nearest', inline: 'nearest' });
 }
 function mediaList(p) {
   const m = p.gorseller.map(src => ({ type: 'img', src }));
@@ -452,6 +461,7 @@ function open(id) {
 $('#d-qty').oninput = updateOrder; $('#d-color').oninput = updateOrder;
 $('#d-close').onclick = () => $('#dlg').close();
 $('#dlg').addEventListener('click', e => { if (e.target.id === 'dlg') $('#dlg').close(); });
+document.addEventListener('keydown', e => { if (!$('#dlg').open || !cur || /INPUT|TEXTAREA/.test(document.activeElement.tagName)) return; const n = mediaList(cur).length; if (n < 2) return; if (e.key === 'ArrowRight') showMedia((curIdx + 1) % n); if (e.key === 'ArrowLeft') showMedia((curIdx - 1 + n) % n); });
 $('#dlg').addEventListener('close', () => { $('#d-main').innerHTML = ''; history.replaceState(null, '', location.pathname); });
 $('#q').oninput = render;
 
