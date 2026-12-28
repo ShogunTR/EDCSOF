@@ -105,6 +105,37 @@
    ]
   },
   {
+   "id": "garaj-fast-load-8",
+   "kategori": "garaj",
+   "ad": "Fast Load Fişeklik 8'li, Polimer (Garaj)",
+   "durum": "Stokta",
+   "aciklama": "8 fişek kapasiteli Fast Load fişeklik, standart polimer. Stokta 1 adet var.",
+   "ozellikler": [
+    "Stokta 1 adet",
+    "Standart polimer",
+    "8 adet 12 kalibre fişek"
+   ],
+   "gorseller": [
+    "img/fast-load-8-1.jpg",
+    "img/fast-load-8-2.jpg",
+    "img/fast-load-8-3.jpg",
+    "img/fast-load-8-4.jpg"
+   ],
+   "instagram": [],
+   "video": [],
+   "fiyat": {
+    "standart": 500.0,
+    "karbon": null,
+    "ilan": null,
+    "adet_indirimi": false,
+    "kademe": []
+   },
+   "adet_maks": 1,
+   "malzeme": [
+    "standart"
+   ]
+  },
+  {
    "id": "quad-load-24",
    "kategori": "fisekik",
    "ad": "Quad Load Fişeklik 24'lü Manyetik (eski model)",
