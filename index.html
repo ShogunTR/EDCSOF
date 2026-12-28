@@ -197,7 +197,7 @@ dialog::backdrop{background:rgba(0,0,0,.72)}
     </a>
     <nav class="nav">
       <a href="#urunler">Ürünler</a>
-      <a href="#urunler" class="js-garaj">Garaj</a>
+      <a href="#kategori=garaj" class="js-garaj">Garaj</a>
       <a href="#malzeme">Malzeme & fiyat</a>
       <a href="#siparis">Sipariş</a>
       <a href="#hakkinda">Hakkında</a>
@@ -247,6 +247,7 @@ dialog::backdrop{background:rgba(0,0,0,.72)}
     </div>
     <div class="tools">
       <div id="chips" style="display:contents"></div>
+      <a href="#" class="chip js-copy" data-what="kat" style="text-decoration:none">🔗 Bu bölümün linki</a>
       <input class="search" id="q" type="search" placeholder="Ürün ara: fişeklik, askı, şarjör…" aria-label="Ürün ara">
     </div>
     <div class="garaj-note" id="garaj-note" hidden><b>Garaj</b> · Kozmetik hasarlı ancak çalışmasında kusur olmayan ürünler.</div>
@@ -337,6 +338,7 @@ dialog::backdrop{background:rgba(0,0,0,.72)}
         <a class="btn btn-wa" id="d-wa" href="#" target="_blank" rel="noopener">WhatsApp'tan sipariş ver</a>
       </div>
       <p class="ig" id="d-ig"></p>
+      <p class="ig"><a href="#" class="js-copy" data-what="urun">🔗 Ürün linkini kopyala</a></p>
     </div>
   </div>
 </dialog>
@@ -370,11 +372,17 @@ function priceLabel(p) {
 }
 function badgeCls(d) { return /stok|ilk parti/i.test(d) ? 'ok' : /tükendi|sınırlı|prototip|ön sipariş/i.test(d) ? 'warn' : ''; }
 
+function catHash() { return cat === 'hepsi' ? location.pathname : '#kategori=' + cat; }
+function setCat(c, scroll) {
+  cat = DATA.kategoriler[c] ? c : 'hepsi'; chips(); render();
+  history.replaceState(null, '', catHash());
+  if (scroll) document.getElementById('urunler').scrollIntoView({ behavior: 'smooth' });
+}
 function chips() {
   const counts = {}; DATA.urunler.forEach(p => counts[p.kategori] = (counts[p.kategori] || 0) + 1);
   const list = [['hepsi', 'Hepsi', DATA.urunler.length], ...Object.entries(DATA.kategoriler).map(([k, v]) => [k, v, counts[k] || 0])];
   $('#chips').innerHTML = list.map(([k, v, n]) => `<button class="chip" data-c="${k}" aria-pressed="${k === cat}">${esc(v)}<span>${n}</span></button>`).join('');
-  $('#chips').querySelectorAll('.chip').forEach(b => b.onclick = () => { cat = b.dataset.c; chips(); render(); });
+  $('#chips').querySelectorAll('.chip').forEach(b => b.onclick = () => setCat(b.dataset.c));
 }
 function render() {
   const q = $('#q').value.trim().toLocaleLowerCase('tr');
@@ -467,15 +475,22 @@ function open(id) {
 $('#d-qty').oninput = updateOrder; $('#d-color').oninput = updateOrder;
 $('#d-close').onclick = () => $('#dlg').close();
 $('#dlg').addEventListener('click', e => { if (e.target.id === 'dlg') $('#dlg').close(); });
+document.addEventListener('click', e => {
+  const a = e.target.closest('.js-copy'); if (!a) return; e.preventDefault();
+  const base = location.origin + location.pathname;
+  const url = a.dataset.what === 'urun' && cur ? base + '#urun=' + encodeURIComponent(cur.id) : (cat === 'hepsi' ? base + '#urunler' : base + '#kategori=' + cat);
+  const t = a.textContent; const done = () => { a.textContent = '✓ Link kopyalandı'; setTimeout(() => a.textContent = t, 1600); };
+  if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, () => { history.replaceState(null, '', url.slice(base.length)); a.textContent = 'Adres çubuğundaki linki kopyalayın'; setTimeout(() => a.textContent = t, 2500); });
+});
 document.addEventListener('keydown', e => { if (!$('#dlg').open || !cur || /INPUT|TEXTAREA/.test(document.activeElement.tagName)) return; const n = mediaList(cur).length; if (n < 2) return; if (e.key === 'ArrowRight') showMedia((curIdx + 1) % n); if (e.key === 'ArrowLeft') showMedia((curIdx - 1 + n) % n); });
-$('#dlg').addEventListener('close', () => { $('#d-main').innerHTML = ''; history.replaceState(null, '', location.pathname); });
+$('#dlg').addEventListener('close', () => { $('#d-main').innerHTML = ''; history.replaceState(null, '', catHash()); });
 $('#q').oninput = render;
 
 Promise.all([fetch('data/ayarlar.json', { cache: 'no-cache' }).then(r => r.json()), fetch('data/products.json', { cache: 'no-cache' }).then(r => r.json())]).then(([s, d]) => {
   S = s; DATA = d; DATA.urunler = DATA.urunler.filter(p => !HIDDEN.test(p.durum || ''));
   document.querySelectorAll('.js-wa').forEach(a => a.href = waLink('Merhaba, EDC SOF web sitesinden yazıyorum. Ürünleriniz hakkında bilgi almak istiyorum.'));
   document.querySelectorAll('.js-ig').forEach(a => a.href = S.instagram);
-  document.querySelectorAll('.js-garaj').forEach(a => a.onclick = () => { cat = 'garaj'; chips(); render(); });
+  document.querySelectorAll('.js-garaj').forEach(a => a.onclick = e => { e.preventDefault(); setCat('garaj', true); });
   $('#f-count').textContent = d.urunler.length;
   $('#fiyat-notu').textContent = S.fiyat_notu;
   const sw = { standart: ['#b3261e', '#1f4fa3', '#3f7d3a', '#8a8d90', '#f1f1ee'], karbon: ['#111', '#1c1c1c'] };
@@ -483,6 +498,7 @@ Promise.all([fetch('data/ayarlar.json', { cache: 'no-cache' }).then(r => r.json(
   $('#tiers').innerHTML = S.kademeler.map(t => `<tr><td>${esc(t.etiket)}</td><td>${t.indirim == null ? 'Adet arttıkça düşer · WhatsApp\'tan sorun' : t.indirim ? '%' + t.indirim + ' indirimli' : 'Liste fiyatı'}</td></tr>`).join('');
   $('#genel').innerHTML = (S.genel_bilgi || []).map(t => `<li>${esc(t)}</li>`).join('');
   chips(); render();
+  const km = location.hash.match(/^#kategori=(.+)$/); if (km) { let kc = km[1]; try { kc = decodeURIComponent(kc); } catch (e) {} if (DATA.kategoriler[kc]) { setCat(kc); setTimeout(() => document.getElementById('urunler').scrollIntoView(), 50); } }
   const m = location.hash.match(/^#urun=(.+)$/); let hid = null; try { hid = m && decodeURIComponent(m[1]); } catch (e) {} if (hid && DATA.urunler.some(p => p.id === hid)) open(hid);
 });
 </script>
