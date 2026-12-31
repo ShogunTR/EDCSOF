@@ -1,12 +1,15 @@
 """1 Ocak 2027 %35 zam (Şef, 31.12.2026). Tek seferlik: data/ayarlar.json'da "zam_2027_35" varsa çalışmaz.
-Kullanım: python3 tools/zam35.py <xlsx> [--yuvarla 10]"""
+Kullanım: python3 tools/zam35.py <xlsx> [--kademe-zamli]"""
 import sys, re, json, shutil, datetime, openpyxl
-X = sys.argv[1]; R = int(sys.argv[sys.argv.index('--yuvarla')+1]) if '--yuvarla' in sys.argv else 10
+X = sys.argv[1]
 A = 'data/ayarlar.json'; S = json.load(open(A, encoding='utf-8'))
 if S.get('zam_2027_35'): sys.exit('ZATEN UYGULANDI: ' + S['zam_2027_35'])
+KADEME = '--kademe-zamli' in sys.argv  # kademe zamlı fiyata göre mi (varsayılan: zam öncesi fiyata göre)
 def z(v):
-    x = float(v) * 1.35
-    return int((x / R) + 0.5) * R if R > 1 else int(x + 0.5)
+    # Şef 31.12.2026: <500 -> 50'nin, 500-1000 -> 100'ün, 1000+ -> 150'nin katına AŞAĞI yuvarla
+    v = float(v); x = v * 1.35; b = x if KADEME else v
+    adim = 50 if b < 500 else 100 if b < 1000 else 150
+    return int(x // adim) * adim
 shutil.copy(X, X.replace('.xlsx', '_zam_oncesi_20261231.xlsx'))
 wb = openpyxl.load_workbook(X); ws = wb['3D Envanter']; log = []
 for r in range(2, 42):
@@ -30,6 +33,6 @@ fmt = lambda n: f'{n:,}'.replace(',', '.')
 if old in src:
     src = src.replace(old, f"1 adet {fmt(q[1])} TL · 2 adet {fmt(2*q[2])} TL · 3 adet {fmt(3*q[3])} TL"); open(P, 'w', encoding='utf-8').write(src); log.append('dryfire metni güncellendi')
 else: log.append('UYARI: dryfire metni bulunamadı')
-S['zam_2027_35'] = datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None).isoformat(timespec='minutes') + 'Z, yuvarlama ' + str(R)
+S['zam_2027_35'] = datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None).isoformat(timespec='minutes') + 'Z, yuvarlama ' + ('zamli' if KADEME else 'eski') + ' fiyat kademesi'
 json.dump(S, open(A, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('\n'.join(log))
