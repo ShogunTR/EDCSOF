@@ -1,0 +1,35 @@
+"""1 Ocak 2027 %35 zam (Şef, 31.12.2026). Tek seferlik: data/ayarlar.json'da "zam_2027_35" varsa çalışmaz.
+Kullanım: python3 tools/zam35.py <xlsx> [--yuvarla 10]"""
+import sys, re, json, shutil, datetime, openpyxl
+X = sys.argv[1]; R = int(sys.argv[sys.argv.index('--yuvarla')+1]) if '--yuvarla' in sys.argv else 10
+A = 'data/ayarlar.json'; S = json.load(open(A, encoding='utf-8'))
+if S.get('zam_2027_35'): sys.exit('ZATEN UYGULANDI: ' + S['zam_2027_35'])
+def z(v):
+    x = float(v) * 1.35
+    return int((x / R) + 0.5) * R if R > 1 else int(x + 0.5)
+shutil.copy(X, X.replace('.xlsx', '_zam_oncesi_20261231.xlsx'))
+wb = openpyxl.load_workbook(X); ws = wb['3D Envanter']; log = []
+for r in range(2, 42):
+    kod = ws.cell(r, 1).value
+    if not kod: continue
+    for c in (6, 7, 8):
+        v = ws.cell(r, c).value
+        if isinstance(v, (int, float)): ws.cell(r, c).value = z(v); log.append(f'{kod} {c}: {v}->{z(v)}')
+    for c in (17, 19):  # Özel adet fiyatı "2: 500/750", Versiyonlar "Vidalı=1750"
+        v = ws.cell(r, c).value
+        if isinstance(v, str) and v.strip():
+            n = re.sub(r'=\s*(\d+(?:\.\d+)?)', lambda m: '=' + str(z(m.group(1))), v) if c == 19 else \
+                re.sub(r'(\d+):\s*([^;]+)', lambda m: m.group(1) + ': ' + '/'.join(p if p.strip() in ('-', '') else str(z(p)) for p in m.group(2).split('/')), v)
+            ws.cell(r, c).value = n; log.append(f'{kod} {c}: {v} -> {n}')
+wb.save(X)
+# Dry fire şarjör özellik metnindeki adet fiyatları
+q = {1: z(950), 2: z(875), 3: z(700)}
+P = 'tools/products_src.py'; src = open(P, encoding='utf-8').read()
+old = "1 adet 950 TL · 2 adet 1.750 TL · 3 adet 2.100 TL"
+fmt = lambda n: f'{n:,}'.replace(',', '.')
+if old in src:
+    src = src.replace(old, f"1 adet {fmt(q[1])} TL · 2 adet {fmt(2*q[2])} TL · 3 adet {fmt(3*q[3])} TL"); open(P, 'w', encoding='utf-8').write(src); log.append('dryfire metni güncellendi')
+else: log.append('UYARI: dryfire metni bulunamadı')
+S['zam_2027_35'] = datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None).isoformat(timespec='minutes') + 'Z, yuvarlama ' + str(R)
+json.dump(S, open(A, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+print('\n'.join(log))
