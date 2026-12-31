@@ -6,9 +6,9 @@ P = [
  ("quad-load-12", "fisekik", "Quad Load Fişeklik 12'li Manyetik (12 Cal)", [31,35,51,55,61,52], "Siparişe üretim", None,
   "Antrenman ve müsabakalarda hız ve dayanıklılık arayanlar için EDC SOF atölye imalatı fişeklik. IPSC ve ağır taktik kullanım için kırılmazlık ve esneklik dengesi optimize edildi.",
   ["12 adet 12 kalibre fişek kapasitesi","Tek-Lok tarzı üniversal toka: günlük/savaşçı kemeri ve plaka taşıyıcı uyumu","Neodyum mıknatıslı manyetik fişek tutucular","Yaylı mekanizma ile fişeği sabit tutar"]),
- ("garaj-quad-load-12", "garaj", "Quad Load Fişeklik 12'li Manyetik, Polimer (Garaj)", [], "Stokta (2 adet)", None,
-  "12'li Manyetik Quad Load fişeklik, standart polimer. Stokta 2 adet var.",
-  ["Stokta 2 adet","Standart polimer","12 adet 12 kalibre fişek kapasitesi","Neodyum mıknatıslı manyetik fişek tutucular","Yaylı mekanizma ile fişeği sabit tutar"]),
+ ("garaj-quad-load-12", "garaj", "Quad Load Fişeklik 12'li Manyetik, Polimer (Garaj)", [], "Tükendi", None,
+  "12'li Manyetik Quad Load fişeklik, standart polimer. Şu an stokta yok.",
+  ["Şu an stokta yok","Standart polimer","12 adet 12 kalibre fişek kapasitesi","Neodyum mıknatıslı manyetik fişek tutucular","Yaylı mekanizma ile fişeği sabit tutar"]),
  ("garaj-fast-load-8", "garaj", "Fast Load Fişeklik 8'li, Polimer (Garaj)", [], "Stokta (1 adet)", None,
   "8 fişek kapasiteli Fast Load fişeklik, standart polimer. Stokta 1 adet var.",
   ["Stokta 1 adet","Standart polimer","8 adet 12 kalibre fişek"]),
@@ -129,7 +129,7 @@ CATS = {"fisekik":"Fişeklikler","tufek":"Tüfek Tutucu & Askı","tabanca":"Taba
 # Ürüne özel ek alanlar: baslangic = fiyat "...'den başlayan"; sor = WhatsApp mesajına eklenecek sorular
 EXTRA = {
  "garaj-fast-load-8": {"ek_gorsel_once": ["img/fast-load-8-1.jpg","img/fast-load-8-2.jpg","img/fast-load-8-3.jpg","img/fast-load-8-4.jpg"], "adet_maks": 1},
- "garaj-quad-load-12": {"ek_gorsel_once": ["img/quad-load-12-1.jpg","img/quad-load-12-2.jpg","img/quad-load-12-3.jpg","img/quad-load-12-4.jpg","img/quad-load-12-5.jpg"], "adet_maks": 2},
+ "garaj-quad-load-12": {"ek_gorsel_once": ["img/quad-load-12-1.jpg","img/quad-load-12-2.jpg","img/quad-load-12-3.jpg","img/quad-load-12-4.jpg","img/quad-load-12-5.jpg"]},
  "kurt-disi": {"sor": ["Yalnızca kolluk kuvvetleri mensuplarına satılır; gönderim öncesi WhatsApp'tan kurum kimliği istenir."]},
  "yivli-kutu": {"ek_gorsel_once": ["img/yivli-kutu-1.jpg","img/yivli-kutu-2.jpg","img/yivli-kutu-3.jpg"], "sor": ["Mühimmat detayları (kalibre):"]},
  "turk-atalari": {"renk_yok": True, "ek_gorsel_once": ["img/turk-atalari-1.jpg","img/turk-atalari-2.jpg","img/turk-atalari-3.jpg","img/turk-atalari-4.jpg","img/turk-atalari-5.jpg"]},

@@ -74,10 +74,10 @@
    "id": "garaj-quad-load-12",
    "kategori": "garaj",
    "ad": "Quad Load Fişeklik 12'li Manyetik, Polimer (Garaj)",
-   "durum": "Stokta",
-   "aciklama": "12'li Manyetik Quad Load fişeklik, standart polimer. Stokta 2 adet var.",
+   "durum": "Tükendi",
+   "aciklama": "12'li Manyetik Quad Load fişeklik, standart polimer. Şu an stokta yok.",
    "ozellikler": [
-    "Stokta 2 adet",
+    "Şu an stokta yok",
     "Standart polimer",
     "12 adet 12 kalibre fişek kapasitesi",
     "Neodyum mıknatıslı manyetik fişek tutucular",
@@ -93,13 +93,12 @@
    "instagram": [],
    "video": [],
    "fiyat": {
-    "standart": 1000.0,
+    "standart": null,
     "karbon": null,
     "ilan": null,
     "adet_indirimi": false,
     "kademe": []
    },
-   "adet_maks": 2,
    "malzeme": [
     "standart"
    ]
