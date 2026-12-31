@@ -77,7 +77,7 @@ P = [
   ["Canik TP9 serileri için üretilir","Diğer silah modelleri için WhatsApp'tan sorun","1 adet 950 TL · 2 adet 1.750 TL · 3 adet 2.100 TL","Güvenlik için yalnızca canlı renklerde üretilir (siyah yok)"]),
  ("g17-dummy-sarjor", "sarjor", "EDC SOF Dry Fire Polimer Şarjör (Glock 17 uyumlu)", [], "Siparişe üretim", None,
   "Kuru tetik, şarjör değiştirme ve güvenli silah kullanımı antrenmanları için Glock 17 uyumlu polimer eğitim (dummy) şarjörü. Göz alıcı turuncu rengi sayesinde eğitim şarjörü uzaktan kolayca ayırt edilir.",
-  ["Glock 17 Gen3, Gen4 ve Gen5 ile uyumlu","G17 şarjörü kullanan tam boy modellerde de kullanılabilir (G34, G45, G47, G19X gibi)","Tabanda EDC SOF logosu","1 adet 950 TL · 2 adet 1.750 TL · 3 adet 2.100 TL","Güvenlik için yalnızca canlı renklerde üretilir (siyah yok)"]),
+  ["Glock 17 Gen3, Gen4 ve Gen5 ile uyumlu","G17 şarjörü kullanan tam boy modellerde de kullanılabilir (G34, G45, G47, G19X gibi)","Tabanda EDC SOF logosu","Fiyat: 1 adet 950 TL, 2 adet 1.750 TL, 3 adet 2.100 TL","Güvenlik için yalnızca canlı renklerde üretilir (siyah yok)"]),
  ("muhimmat-50", "depolama", "EDC SOF 4 Kutu Kapasiteli Manyetik Mühimmat Muhafaza Seti", [39], "Siparişe üretim", None,
   "Ofis, kasa veya çanta için modüler manyetik mühimmat kutusu ve 4'lü stant.",
   ["4 kutu, toplam 200 fişek kapasitesi (kutu başı 50 adet 9mm veya .380 ACP)","1-3 mıknatısla ayarlanabilir kapak sertliği","120 x 80 x 40 mm","Mıknatıslı 4'lü stant, vidalı montaj delikleri"]),

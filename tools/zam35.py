@@ -4,7 +4,7 @@ import sys, re, json, shutil, datetime, openpyxl
 X = sys.argv[1]
 A = 'data/ayarlar.json'; S = json.load(open(A, encoding='utf-8'))
 if S.get('zam_2027_35'): sys.exit('ZATEN UYGULANDI: ' + S['zam_2027_35'])
-HARIC = {'kasa-sabitleme'}  # Şef 31.12.2026: zam uygulanmaz
+HARIC = {'kasa-sabitleme', 'g17-dummy-sarjor'}  # Şef 31.12.2026: zam uygulanmaz
 KADEME = '--kademe-zamli' in sys.argv  # kademe zamlı fiyata göre mi (varsayılan: zam öncesi fiyata göre)
 def z(v):
     # Şef 31.12.2026: <500 -> 50'nin, 500-1000 -> 100'ün, 1000+ -> 150'nin katına AŞAĞI yuvarla
