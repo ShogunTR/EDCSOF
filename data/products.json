@@ -135,36 +135,6 @@
    ]
   },
   {
-   "id": "quad-load-24",
-   "kategori": "fisekik",
-   "ad": "Quad Load Fişeklik 24'lü Manyetik (eski model)",
-   "durum": "Üretilmiyor",
-   "aciklama": "24 fişek kapasiteli manyetik Quad Load fişeklik. Yaylı gem ve manyetik tutucular sayesinde hareket halinde bile fişeği sabit tutar.",
-   "ozellikler": [
-    "24 adet 12 kalibre fişek",
-    "Yaylı gem + neodyum mıknatıslı tutucular",
-    "Tek-Lok tarzı üniversal toka",
-    "Drone imalatında kullanılan karbon fiber takviyeli kompozit"
-   ],
-   "gorseller": [
-    "img/Df_yQ4rIBj5.jpg"
-   ],
-   "instagram": [
-    "https://www.instagram.com/reel/Df_yQ4rIBj5/"
-   ],
-   "video": [
-    "https://www.instagram.com/reel/Df_yQ4rIBj5/"
-   ],
-   "fiyat": {
-    "standart": null,
-    "karbon": null,
-    "ilan": null,
-    "adet_indirimi": null,
-    "kademe": []
-   },
-   "malzeme": null
-  },
-  {
    "id": "ipsc-kemer",
    "kategori": "fisekik",
    "ad": "EDC SOF IPSC 24'lü Quad Load (Manyetik) Fişeklik + Kemer Seti",
