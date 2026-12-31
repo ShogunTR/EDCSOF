@@ -811,6 +811,46 @@
    "malzeme": null
   },
   {
+   "id": "kasa-sabitleme",
+   "kategori": "tabanca",
+   "ad": "EDC SOF Minimal Kasa / Dolap içi Tabanca Sabitleme Aparatı",
+   "durum": "Siparişe üretim",
+   "aciklama": "Tabancayı kasa veya dolap içinde namlusundan geçirilen pim ile dik ve sabit tutan minimal aparat. Mıknatıslı tabanı sayesinde metal kasa zeminine tutunur, az yer kaplar.",
+   "ozellikler": [
+    "Namluya geçen pim ile dik konumda sabitleme",
+    "Mıknatıslı taban",
+    "Kasa ve silah dolapları için kompakt tasarım",
+    "İkili alımda 750 TL"
+   ],
+   "gorseller": [
+    "img/kasa-sabitleme-1.jpg",
+    "img/kasa-sabitleme-2.jpg",
+    "img/kasa-sabitleme-3.jpg",
+    "img/kasa-sabitleme-4.jpg"
+   ],
+   "instagram": [],
+   "video": [
+    "vid/kasa-sabitleme.mp4"
+   ],
+   "fiyat": {
+    "standart": 500.0,
+    "karbon": null,
+    "ilan": null,
+    "adet_indirimi": true,
+    "kademe": [
+     {
+      "min": 2,
+      "standart": 375.0,
+      "karbon": null
+     }
+    ]
+   },
+   "renk_yok": true,
+   "malzeme": [
+    "standart"
+   ]
+  },
+  {
    "id": "tabanca-stand",
    "kategori": "tabanca",
    "ad": "Universal Tabanca Standı",

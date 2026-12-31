@@ -66,6 +66,9 @@ P = [
  ("cup-holster", "tabanca", "Cup Holster", [10], "Yeni tasarım", None,
   "Araçların bardaklık yuvasına oturan, minimalist çizgili özel üretim tabancalık konsepti.",
   ["Fiyat araç ve tabanca marka-modeline göre belirlenir","Bardaklık yuvasına uyumlu","Güvenli ve mevzuata uygun muhafaza esastır"]),
+ ("kasa-sabitleme", "tabanca", "EDC SOF Minimal Kasa / Dolap içi Tabanca Sabitleme Aparatı", [], "Siparişe üretim", None,
+  "Tabancayı kasa veya dolap içinde namlusundan geçirilen pim ile dik ve sabit tutan minimal aparat. Mıknatıslı tabanı sayesinde metal kasa zeminine tutunur, az yer kaplar.",
+  ["Namluya geçen pim ile dik konumda sabitleme","Mıknatıslı taban","Kasa ve silah dolapları için kompakt tasarım","İkili alımda 750 TL"]),
  ("tabanca-stand", "tabanca", "Universal Tabanca Standı", [41], "Siparişe üretim", None,
   "Masada, vitrinde veya kasada tabancaları sergilemek için neredeyse tüm modellerle uyumlu stand.",
   ["Farklı kabza ve tetik korkuluğu yapılarına uyum","Maksimum doluluk oranı, ağır tabancada bile sarsılmaz","Özel renk ve toplu sipariş mümkün"]),
@@ -125,6 +128,7 @@ CATS = {"fisekik":"Fişeklikler","tufek":"Tüfek Tutucu & Askı","tabanca":"Taba
 
 # Ürüne özel ek alanlar: baslangic = fiyat "...'den başlayan"; sor = WhatsApp mesajına eklenecek sorular
 EXTRA = {
+    "kasa-sabitleme": {"ek_gorsel_once": ["img/kasa-sabitleme-%d.jpg" % i for i in range(1,5)], "yerel_video": ["vid/kasa-sabitleme.mp4"], "renk_yok": True},
     "edcsof-24": {"ek_gorsel_once": ["img/edcsof-24-%d.jpg" % i for i in range(1,7)], "yerel_video": ["vid/edcsof-24.mp4"], "ig_gorsel_yok": True},
  "garaj-fast-load-8": {"ek_gorsel_once": ["img/fast-load-8-1.jpg","img/fast-load-8-2.jpg","img/fast-load-8-3.jpg","img/fast-load-8-4.jpg"], "adet_maks": 1},
  "garaj-quad-load-12": {"ek_gorsel_once": ["img/quad-load-12-1.jpg","img/quad-load-12-2.jpg","img/quad-load-12-3.jpg","img/quad-load-12-4.jpg","img/quad-load-12-5.jpg"]},
