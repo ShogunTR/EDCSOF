@@ -18,9 +18,9 @@ P = [
  ("ipsc-kemer", "fisekik", "EDC SOF IPSC 24'lü Quad Load (Manyetik) Fişeklik + Kemer Seti", [25], "Ön sipariş", None,
   "Dinamik atıcılık (IPSC / IDPA) için geliştirilen kemer + 24'lü manyetik Quad Load ünitesi. İsteğe bağlı ekstra 12'li veya 24'lü üniteler eklenebilir.",
   ["15 cm velcro yüzey, sert PVC gövde ve alüminyum paneller","12 adet yüksek güçlü neodyum mıknatıs, yaylı tolerans mekanizması","2 yıl koşulsuz parça ve servis garantisi","Kargo ücretsiz"]),
- ("edcsof-24", "fisekik", "EDC SOF 24 Görev Kemeri Fişekliği", [23], "İlk parti", None,
+ ("edcsof-24", "fisekik", "EDC SOF 24 Görev Kemeri Fişekliği (24'lü, Manyetik)", [23], "İlk parti", None,
   "Savaş / görev kemerleri için optimize edilmiş, antreman performansını öne alan ekonomik fişeklik modeli.",
-  ["Kemere sıfır boşlukla oturan kilit mekanizması","Hızlı ve sezgisel çekiş","Ultra hafif ve rijit gövde"]),
+  ["24 adet 12 kalibre fişek (2 sıra × 12)","Mıknatıslı fişek tutucular","Alüminyum sırt plakası","2 adet kemer klipsi","Kemere sıfır boşlukla oturan kilit mekanizması","Hızlı ve sezgisel çekiş","Ultra hafif ve rijit gövde"]),
  ("fast-load-4", "fisekik", "Fast Load Fişeklik 4'lü (12 Cal)", [54], "Siparişe üretim", None,
   "Karbon takviyeli kompozit, 4 fişek kapasiteli hızlı dolum fişekliği. İsterseniz yan yana 2-3 fişeklik eklenebilir.",
   ["4 adet 12 kalibre fişek","Tek-Lok tarzı toka veya MOLLE askı seçeneği","Yerli ve yabancı fişeklerle tam uyum"]),
@@ -128,6 +128,7 @@ CATS = {"fisekik":"Fişeklikler","tufek":"Tüfek Tutucu & Askı","tabanca":"Taba
 
 # Ürüne özel ek alanlar: baslangic = fiyat "...'den başlayan"; sor = WhatsApp mesajına eklenecek sorular
 EXTRA = {
+    "edcsof-24": {"ek_gorsel_once": ["img/edcsof-24-%d.jpg" % i for i in range(1,7)], "yerel_video": ["vid/edcsof-24.mp4"], "ig_gorsel_yok": True},
  "garaj-fast-load-8": {"ek_gorsel_once": ["img/fast-load-8-1.jpg","img/fast-load-8-2.jpg","img/fast-load-8-3.jpg","img/fast-load-8-4.jpg"], "adet_maks": 1},
  "garaj-quad-load-12": {"ek_gorsel_once": ["img/quad-load-12-1.jpg","img/quad-load-12-2.jpg","img/quad-load-12-3.jpg","img/quad-load-12-4.jpg","img/quad-load-12-5.jpg"]},
  "kurt-disi": {"sor": ["Yalnızca kolluk kuvvetleri mensuplarına satılır; gönderim öncesi WhatsApp'tan kurum kimliği istenir."]},
