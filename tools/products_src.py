@@ -75,6 +75,9 @@ P = [
  ("dryfire-sarjor", "sarjor", "EDC SOF Dry Fire Polimer Şarjör (Canik TP9 serisi)", [20], "Siparişe üretim", None,
   "Kuru tetik ve hızlı şarjör değiştirme antrenmanları için polimer eğitim şarjörü.",
   ["Canik TP9 serileri için üretilir","Diğer silah modelleri için WhatsApp'tan sorun","1 adet 950 TL · 2 adet 1.750 TL · 3 adet 2.100 TL","Güvenlik için yalnızca canlı renklerde üretilir (siyah yok)"]),
+ ("g17-dummy-sarjor", "sarjor", "EDC SOF Dry Fire Polimer Şarjör (Glock 17 uyumlu)", [], "Siparişe üretim", None,
+  "Kuru tetik, şarjör değiştirme ve güvenli silah kullanımı antrenmanları için Glock 17 uyumlu polimer eğitim (dummy) şarjörü. Göz alıcı turuncu rengi sayesinde eğitim şarjörü uzaktan kolayca ayırt edilir.",
+  ["Glock 17 Gen3, Gen4 ve Gen5 ile uyumlu","G17 şarjörü kullanan tam boy modellerde de kullanılabilir (G34, G45, G47, G19X gibi)","Tabanda EDC SOF logosu","1 adet 950 TL · 2 adet 1.750 TL · 3 adet 2.100 TL","Güvenlik için yalnızca canlı renklerde üretilir (siyah yok)"]),
  ("muhimmat-50", "depolama", "EDC SOF 4 Kutu Kapasiteli Manyetik Mühimmat Muhafaza Seti", [39], "Siparişe üretim", None,
   "Ofis, kasa veya çanta için modüler manyetik mühimmat kutusu ve 4'lü stant.",
   ["4 kutu, toplam 200 fişek kapasitesi (kutu başı 50 adet 9mm veya .380 ACP)","1-3 mıknatısla ayarlanabilir kapak sertliği","120 x 80 x 40 mm","Mıknatıslı 4'lü stant, vidalı montaj delikleri"]),
@@ -128,6 +131,7 @@ CATS = {"fisekik":"Fişeklikler","tufek":"Tüfek Tutucu & Askı","tabanca":"Taba
 
 # Ürüne özel ek alanlar: baslangic = fiyat "...'den başlayan"; sor = WhatsApp mesajına eklenecek sorular
 EXTRA = {
+    "g17-dummy-sarjor": {"ek_gorsel_once": ["img/g17-dummy-%d.jpg" % i for i in range(1,6)], "adet_maks": 3, "sor": ["Silah modeli / jenerasyon:"]},
     "kasa-sabitleme": {"ek_gorsel_once": ["img/kasa-sabitleme-%d.jpg" % i for i in range(1,5)], "yerel_video": ["vid/kasa-sabitleme.mp4"], "renk_yok": True},
     "edcsof-24": {"ek_gorsel_once": ["img/edcsof-24-%d.jpg" % i for i in range(1,7)], "yerel_video": ["vid/edcsof-24.mp4"], "ig_gorsel_yok": True},
  "garaj-fast-load-8": {"ek_gorsel_once": ["img/fast-load-8-1.jpg","img/fast-load-8-2.jpg","img/fast-load-8-3.jpg","img/fast-load-8-4.jpg"], "adet_maks": 1},

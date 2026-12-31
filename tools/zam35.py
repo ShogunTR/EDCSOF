@@ -32,6 +32,7 @@ P = 'tools/products_src.py'; src = open(P, encoding='utf-8').read()
 old = "1 adet 950 TL · 2 adet 1.750 TL · 3 adet 2.100 TL"
 fmt = lambda n: f'{n:,}'.replace(',', '.')
 if old in src:
+    log.append(f'dryfire metni {src.count(old)} yerde')
     src = src.replace(old, f"1 adet {fmt(q[1])} TL · 2 adet {fmt(2*q[2])} TL · 3 adet {fmt(3*q[3])} TL"); open(P, 'w', encoding='utf-8').write(src); log.append('dryfire metni güncellendi')
 else: log.append('UYARI: dryfire metni bulunamadı')
 S['zam_2027_35'] = datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None).isoformat(timespec='minutes') + 'Z, yuvarlama ' + ('zamli' if KADEME else 'eski') + ' fiyat kademesi'

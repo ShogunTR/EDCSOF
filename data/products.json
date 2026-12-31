@@ -936,6 +936,54 @@
    ]
   },
   {
+   "id": "g17-dummy-sarjor",
+   "kategori": "sarjor",
+   "ad": "EDC SOF Dry Fire Polimer Şarjör (Glock 17 uyumlu)",
+   "durum": "Siparişe üretim",
+   "aciklama": "Kuru tetik, şarjör değiştirme ve güvenli silah kullanımı antrenmanları için Glock 17 uyumlu polimer eğitim (dummy) şarjörü. Göz alıcı turuncu rengi sayesinde eğitim şarjörü uzaktan kolayca ayırt edilir.",
+   "ozellikler": [
+    "Glock 17 Gen3, Gen4 ve Gen5 ile uyumlu",
+    "G17 şarjörü kullanan tam boy modellerde de kullanılabilir (G34, G45, G47, G19X gibi)",
+    "Tabanda EDC SOF logosu",
+    "1 adet 950 TL · 2 adet 1.750 TL · 3 adet 2.100 TL",
+    "Güvenlik için yalnızca canlı renklerde üretilir (siyah yok)"
+   ],
+   "gorseller": [
+    "img/g17-dummy-1.jpg",
+    "img/g17-dummy-2.jpg",
+    "img/g17-dummy-3.jpg",
+    "img/g17-dummy-4.jpg",
+    "img/g17-dummy-5.jpg"
+   ],
+   "instagram": [],
+   "video": [],
+   "fiyat": {
+    "standart": 950.0,
+    "karbon": null,
+    "ilan": null,
+    "adet_indirimi": true,
+    "kademe": [
+     {
+      "min": 2,
+      "standart": 875.0,
+      "karbon": null
+     },
+     {
+      "min": 3,
+      "standart": 700.0,
+      "karbon": null
+     }
+    ]
+   },
+   "adet_maks": 3,
+   "sor": [
+    "Silah modeli / jenerasyon:"
+   ],
+   "malzeme": [
+    "standart"
+   ]
+  },
+  {
    "id": "muhimmat-50",
    "kategori": "depolama",
    "ad": "EDC SOF 4 Kutu Kapasiteli Manyetik Mühimmat Muhafaza Seti",
