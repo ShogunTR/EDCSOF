@@ -21,7 +21,7 @@ P = [
  ("fast-load-4", "fisekik", "Fast Load Fişeklik 4'lü (12 Cal)", [54], "Siparişe üretim", None,
   "Karbon takviyeli kompozit, 4 fişek kapasiteli hızlı dolum fişekliği. İsterseniz yan yana 2-3 fişeklik eklenebilir.",
   ["4 adet 12 kalibre fişek","Tek-Lok tarzı toka veya MOLLE askı seçeneği","Yerli ve yabancı fişeklerle tam uyum"]),
- ("fast-load-8", "fisekik", "Fast Load Fişeklik 8'li (12 Cal)", [58,60], "Siparişe üretim", None,
+ ("fast-load-8", "fisekik", "Fast Load Fişeklik 8'li (12 Cal)", [60], "Siparişe üretim", None,
   "Karbon takviyeli kompozit, 8 fişek kapasiteli hızlı dolum fişekliği. Yan yana 2-3 adet birleştirilebilir.",
   ["8 adet 12 kalibre fişek","Tek-Lok tarzı toka veya MOLLE askı seçeneği","UV, su, çamur, kimyasal ve ısı dayanımı"]),
  ("mlok-acil", "fisekik", "M-LOK Acil Durum Fişekliği (12 Ga)", [15], "Siparişe üretim", None,
