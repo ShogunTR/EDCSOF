@@ -74,7 +74,7 @@ P = [
   ["Farklı kabza ve tetik korkuluğu yapılarına uyum","Maksimum doluluk oranı, ağır tabancada bile sarsılmaz","Özel renk ve toplu sipariş mümkün"]),
  ("dryfire-sarjor", "sarjor", "EDC SOF Dry Fire Polimer Şarjör (Canik TP9 serisi)", [20], "Siparişe üretim", None,
   "Kuru tetik ve hızlı şarjör değiştirme antrenmanları için polimer eğitim şarjörü.",
-  ["Canik TP9 serileri için üretilir","Diğer silah modelleri için WhatsApp'tan sorun","1 adet 950 TL · 2 adet 1.750 TL · 3 adet 2.100 TL","Güvenlik için yalnızca canlı renklerde üretilir (siyah yok)"]),
+  ["Canik TP9 serileri için üretilir","Diğer silah modelleri için WhatsApp'tan sorun","1 adet 1.200 TL · 2 adet 2.200 TL · 3 adet 2.700 TL","Güvenlik için yalnızca canlı renklerde üretilir (siyah yok)"]),
  ("g17-dummy-sarjor", "sarjor", "EDC SOF Dry Fire Polimer Şarjör (Glock 17 uyumlu)", [], "Siparişe üretim", None,
   "Kuru tetik, şarjör değiştirme ve güvenli silah kullanımı antrenmanları için Glock 17 uyumlu polimer eğitim (dummy) şarjörü. Göz alıcı turuncu rengi sayesinde eğitim şarjörü uzaktan kolayca ayırt edilir.",
   ["Glock 17 Gen3, Gen4 ve Gen5 ile uyumlu","G17 şarjörü kullanan tam boy modellerde de kullanılabilir (G34, G45, G47, G19X gibi)","Tabanda EDC SOF logosu","Fiyat: 1 adet 950 TL, 2 adet 1.750 TL, 3 adet 2.100 TL","Güvenlik için yalnızca canlı renklerde üretilir (siyah yok)"]),

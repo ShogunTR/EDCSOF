@@ -62,8 +62,8 @@
     "https://www.instagram.com/reel/DbC18hdok_X/"
    ],
    "fiyat": {
-    "standart": 2000.0,
-    "karbon": 3500.0,
+    "standart": 2700.0,
+    "karbon": 4650.0,
     "ilan": null,
     "adet_indirimi": false,
     "kademe": []
@@ -123,7 +123,7 @@
    "instagram": [],
    "video": [],
    "fiyat": {
-    "standart": 500.0,
+    "standart": 600.0,
     "karbon": null,
     "ilan": null,
     "adet_indirimi": false,
@@ -156,8 +156,8 @@
     "https://www.instagram.com/reel/DduOZBnKFwB/"
    ],
    "fiyat": {
-    "standart": 6500.0,
-    "karbon": 8500.0,
+    "standart": 8700.0,
+    "karbon": 11400.0,
     "ilan": null,
     "adet_indirimi": false,
     "kademe": []
@@ -195,8 +195,8 @@
     "https://www.instagram.com/reel/DeL0HFLirhc/"
    ],
    "fiyat": {
-    "standart": 6500.0,
-    "karbon": 8500.0,
+    "standart": 8700.0,
+    "karbon": 11400.0,
     "ilan": null,
     "adet_indirimi": false,
     "kademe": []
@@ -224,8 +224,8 @@
     "https://www.instagram.com/reel/Da7cA78IA7Q/"
    ],
    "fiyat": {
-    "standart": 750.0,
-    "karbon": 1250.0,
+    "standart": 1000.0,
+    "karbon": 1650.0,
     "ilan": null,
     "adet_indirimi": false,
     "kademe": []
@@ -260,8 +260,8 @@
     "https://www.instagram.com/reel/DaVnIQcKI5n/"
    ],
    "fiyat": {
-    "standart": 1000.0,
-    "karbon": 1500.0,
+    "standart": 1350.0,
+    "karbon": 1950.0,
     "ilan": null,
     "adet_indirimi": false,
     "kademe": []
@@ -295,7 +295,7 @@
    ],
    "fiyat": {
     "standart": null,
-    "karbon": 650.0,
+    "karbon": 800.0,
     "ilan": null,
     "adet_indirimi": null,
     "kademe": []
@@ -330,15 +330,15 @@
     "https://www.instagram.com/reel/DfX8HUHIkBe/"
    ],
    "fiyat": {
-    "standart": 650.0,
-    "karbon": 1000.0,
+    "standart": 800.0,
+    "karbon": 1350.0,
     "ilan": null,
     "adet_indirimi": true,
     "kademe": [
      {
       "min": 2,
-      "standart": 500.0,
-      "karbon": 750.0
+      "standart": 600.0,
+      "karbon": 1000.0
      }
     ]
    },
@@ -367,7 +367,7 @@
    ],
    "fiyat": {
     "standart": null,
-    "karbon": 450.0,
+    "karbon": 600.0,
     "ilan": null,
     "adet_indirimi": false,
     "kademe": []
@@ -398,7 +398,7 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": 2000.0,
+    "ilan": 2700.0,
     "adet_indirimi": false,
     "kademe": []
    },
@@ -440,7 +440,7 @@
     "https://www.instagram.com/reel/DcvfPc5oWU6/"
    ],
    "fiyat": {
-    "standart": 1750.0,
+    "standart": 2250.0,
     "karbon": null,
     "ilan": null,
     "adet_indirimi": false,
@@ -452,11 +452,11 @@
    "versiyonlar": [
     {
      "ad": "Vidalı",
-     "fiyat": 1750.0
+     "fiyat": 2250.0
     },
     {
      "ad": "Manyetik",
-     "fiyat": 2000.0
+     "fiyat": 2700.0
     }
    ]
   },
@@ -484,7 +484,7 @@
     "https://www.instagram.com/reel/DdVeUKxokxI/"
    ],
    "fiyat": {
-    "standart": 1750.0,
+    "standart": 2250.0,
     "karbon": null,
     "ilan": null,
     "adet_indirimi": false,
@@ -496,27 +496,27 @@
    "versiyonlar": [
     {
      "ad": "Yivli / 36 Ga · Vidalı",
-     "fiyat": 1750.0
+     "fiyat": 2250.0
     },
     {
      "ad": "Yivli / 36 Ga · Manyetik",
-     "fiyat": 2000.0
+     "fiyat": 2700.0
     },
     {
      "ad": "12-20 Cal (namlu Ø 25 mm'ye kadar) · Vidalı",
-     "fiyat": 2000.0
+     "fiyat": 2700.0
     },
     {
      "ad": "12-20 Cal (namlu Ø 25 mm'ye kadar) · Manyetik",
-     "fiyat": 2250.0
+     "fiyat": 3000.0
     },
     {
      "ad": "PCP ve namlu giydirmeli 12-20 Cal (Ø 40 mm'ye kadar) · Vidalı",
-     "fiyat": 2250.0
+     "fiyat": 3000.0
     },
     {
      "ad": "PCP ve namlu giydirmeli 12-20 Cal (Ø 40 mm'ye kadar) · Manyetik",
-     "fiyat": 2500.0
+     "fiyat": 3300.0
     }
    ]
   },
@@ -544,7 +544,7 @@
     "https://www.instagram.com/reel/Dd8-NRmiKbN/"
    ],
    "fiyat": {
-    "standart": 2250.0,
+    "standart": 3000.0,
     "karbon": null,
     "ilan": null,
     "adet_indirimi": false,
@@ -556,11 +556,11 @@
    "versiyonlar": [
     {
      "ad": "Vidalı",
-     "fiyat": 2250.0
+     "fiyat": 3000.0
     },
     {
      "ad": "Manyetik",
-     "fiyat": 2500.0
+     "fiyat": 3300.0
     }
    ]
   },
@@ -588,14 +588,14 @@
     "https://www.instagram.com/reel/DdocenLo_dh/"
    ],
    "fiyat": {
-    "standart": 850.0,
+    "standart": 1100.0,
     "karbon": null,
     "ilan": null,
     "adet_indirimi": true,
     "kademe": [
      {
       "min": 2,
-      "standart": 625.0,
+      "standart": 800.0,
       "karbon": null
      }
     ]
@@ -627,14 +627,14 @@
     "https://www.instagram.com/reel/DhEFu9BIuDJ/"
    ],
    "fiyat": {
-    "standart": 850.0,
+    "standart": 1100.0,
     "karbon": null,
     "ilan": null,
     "adet_indirimi": true,
     "kademe": [
      {
       "min": 2,
-      "standart": 625.0,
+      "standart": 800.0,
       "karbon": null
      }
     ]
@@ -672,7 +672,7 @@
     "https://www.instagram.com/reel/De61gnTo6Km/"
    ],
    "fiyat": {
-    "standart": 850.0,
+    "standart": 1100.0,
     "karbon": null,
     "ilan": null,
     "adet_indirimi": false,
@@ -707,7 +707,7 @@
     "https://www.instagram.com/reel/De61gnTo6Km/"
    ],
    "fiyat": {
-    "standart": 600.0,
+    "standart": 800.0,
     "karbon": null,
     "ilan": null,
     "adet_indirimi": false,
@@ -740,7 +740,7 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": 1250.0,
+    "ilan": 1650.0,
     "adet_indirimi": false,
     "kademe": []
    },
@@ -768,7 +768,7 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": 850.0,
+    "ilan": 1100.0,
     "adet_indirimi": false,
     "kademe": []
    },
@@ -799,7 +799,7 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": 1000.0,
+    "ilan": 1350.0,
     "adet_indirimi": false,
     "kademe": []
    },
@@ -877,7 +877,7 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": 900.0,
+    "ilan": 1200.0,
     "adet_indirimi": false,
     "kademe": []
    },
@@ -892,7 +892,7 @@
    "ozellikler": [
     "Canik TP9 serileri için üretilir",
     "Diğer silah modelleri için WhatsApp'tan sorun",
-    "1 adet 950 TL · 2 adet 1.750 TL · 3 adet 2.100 TL",
+    "1 adet 1.200 TL · 2 adet 2.200 TL · 3 adet 2.700 TL",
     "Güvenlik için yalnızca canlı renklerde üretilir (siyah yok)"
    ],
    "gorseller": [
@@ -910,19 +910,19 @@
     "https://www.instagram.com/reel/DehxBUZCrJf/"
    ],
    "fiyat": {
-    "standart": 950.0,
+    "standart": 1200.0,
     "karbon": null,
     "ilan": null,
     "adet_indirimi": true,
     "kademe": [
      {
       "min": 2,
-      "standart": 875.0,
+      "standart": 1100.0,
       "karbon": null
      },
      {
       "min": 3,
-      "standart": 700.0,
+      "standart": 900.0,
       "karbon": null
      }
     ]
@@ -1007,7 +1007,7 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": 3500.0,
+    "ilan": 4650.0,
     "adet_indirimi": false,
     "kademe": []
    },
@@ -1034,7 +1034,7 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": 750.0,
+    "ilan": 1000.0,
     "adet_indirimi": false,
     "kademe": []
    },
@@ -1064,7 +1064,7 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": 1200.0,
+    "ilan": 1500.0,
     "adet_indirimi": false,
     "kademe": []
    },
@@ -1094,7 +1094,7 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": 450.0,
+    "ilan": 600.0,
     "adet_indirimi": false,
     "kademe": []
    },
@@ -1126,14 +1126,14 @@
    ],
    "fiyat": {
     "standart": null,
-    "karbon": 975.0,
+    "karbon": 1300.0,
     "ilan": null,
     "adet_indirimi": true,
     "kademe": [
      {
       "min": 2,
       "standart": null,
-      "karbon": 750.0
+      "karbon": 1000.0
      }
     ]
    },
@@ -1164,14 +1164,14 @@
    "video": [],
    "fiyat": {
     "standart": null,
-    "karbon": 575.0,
+    "karbon": 700.0,
     "ilan": null,
     "adet_indirimi": true,
     "kademe": [
      {
       "min": 2,
       "standart": null,
-      "karbon": 500.0
+      "karbon": 600.0
      }
     ]
    },
@@ -1201,7 +1201,7 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": 1250.0,
+    "ilan": 1650.0,
     "adet_indirimi": false,
     "kademe": []
    },
@@ -1271,7 +1271,7 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": 1200.0,
+    "ilan": 1500.0,
     "adet_indirimi": false,
     "kademe": []
    },
@@ -1309,7 +1309,7 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": 900.0,
+    "ilan": 1200.0,
     "adet_indirimi": false,
     "kademe": []
    },
@@ -1338,7 +1338,7 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": 650.0,
+    "ilan": 800.0,
     "adet_indirimi": false,
     "kademe": []
    },
@@ -1367,7 +1367,7 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": 2500.0,
+    "ilan": 3300.0,
     "adet_indirimi": false,
     "kademe": []
    },
@@ -1397,7 +1397,7 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": 1500.0,
+    "ilan": 1950.0,
     "adet_indirimi": false,
     "kademe": []
    },
@@ -1424,7 +1424,7 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": 1000.0,
+    "ilan": 1350.0,
     "adet_indirimi": false,
     "kademe": []
    },
@@ -1452,7 +1452,7 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": 1200.0,
+    "ilan": 1500.0,
     "adet_indirimi": false,
     "kademe": []
    },
@@ -1485,7 +1485,7 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": 1000.0,
+    "ilan": 1350.0,
     "adet_indirimi": false,
     "kademe": []
    },
