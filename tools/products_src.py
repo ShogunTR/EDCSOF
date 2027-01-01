@@ -3,7 +3,7 @@
 # price: Instagram'da yazan fiyat (TL). None = gönderide fiyat yok, WhatsApp'tan sorulur.
 P = [
  # id, kategori, ad, gönderiler, durum, fiyat, açıklama, özellikler
- ("quad-load-12", "fisekik", "Quad Load Fişeklik 12'li Manyetik (12 Cal)", [31,51,55,61,52], "Siparişe üretim", None,
+ ("quad-load-12", "fisekik", "Quad Load Fişeklik 12'li Manyetik (12 Cal)", [31,51,52], "Siparişe üretim", None,
   "Antrenman ve müsabakalarda hız ve dayanıklılık arayanlar için EDC SOF atölye imalatı fişeklik. IPSC ve ağır taktik kullanım için kırılmazlık ve esneklik dengesi optimize edildi.",
   ["12 adet 12 kalibre fişek kapasitesi","Tek-Lok tarzı üniversal toka: günlük/savaşçı kemeri ve plaka taşıyıcı uyumu","Neodyum mıknatıslı manyetik fişek tutucular","Yaylı mekanizma ile fişeği sabit tutar"]),
  ("garaj-quad-load-12", "garaj", "Quad Load Fişeklik 12'li Manyetik, Polimer (Garaj)", [], "Tükendi", None,
