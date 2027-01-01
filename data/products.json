@@ -1271,21 +1271,38 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": 1500.0,
+    "ilan": 1200.0,
     "adet_indirimi": false,
     "kademe": []
    },
-   "secenek": {
-    "ad": "Renk",
-    "liste": [
-     "Siyah",
-     "Beyaz",
-     "Mavi",
-     "Turuncu",
-     "Gri"
-    ]
-   },
-   "malzeme": null
+   "renk_yok": true,
+   "malzeme": null,
+   "versiyonlar": [
+    {
+     "ad": "Siyah",
+     "fiyat": 1200.0
+    },
+    {
+     "ad": "Beyaz",
+     "fiyat": 1200.0
+    },
+    {
+     "ad": "Mavi",
+     "fiyat": 1200.0
+    },
+    {
+     "ad": "Turuncu",
+     "fiyat": 1200.0
+    },
+    {
+     "ad": "Gri",
+     "fiyat": 1200.0
+    },
+    {
+     "ad": "Desert Sand (kum rengi)",
+     "fiyat": 1500.0
+    }
+   ]
   },
   {
    "id": "organizer",
