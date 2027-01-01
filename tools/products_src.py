@@ -8,7 +8,7 @@ P = [
   ["12 adet 12 kalibre fişek kapasitesi","Tek-Lok tarzı üniversal toka: günlük/savaşçı kemeri ve plaka taşıyıcı uyumu","Neodyum mıknatıslı manyetik fişek tutucular","Yaylı mekanizma ile fişeği sabit tutar","Kemer klipsi","Kemere sıfır boşlukla oturan kilit mekanizması","Hızlı ve sezgisel çekiş","Ultra hafif ve rijit gövde"]),
  ("garaj-quad-load-12", "garaj", "Quad Load Fişeklik 12'li Manyetik, Polimer (Garaj)", [], "Tükendi", None,
   "12'li Manyetik Quad Load fişeklik, standart polimer. Şu an stokta yok.",
-  ["Şu an stokta yok","Standart polimer","12 adet 12 kalibre fişek kapasitesi","Neodyum mıknatıslı manyetik fişek tutucular","Yaylı mekanizma ile fişeği sabit tutar"]),
+  ["Şu an stokta yok","Standart polimer","12 adet 12 kalibre fişek kapasitesi","Neodyum mıknatıslı manyetik fişek tutucular","Yaylı mekanizma ile fişeği sabit tutar","Kemer klipsi","Kemere sıfır boşlukla oturan kilit mekanizması","Hızlı ve sezgisel çekiş","Ultra hafif ve rijit gövde"]),
  ("garaj-fast-load-8", "garaj", "Fast Load Fişeklik 8'li, Polimer (Garaj)", [], "Stokta (1 adet)", None,
   "8 fişek kapasiteli Fast Load fişeklik, standart polimer. Stokta 1 adet var.",
   ["Stokta 1 adet","Standart polimer","8 adet 12 kalibre fişek"]),
