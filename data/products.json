@@ -289,7 +289,7 @@
    ],
    "fiyat": {
     "standart": null,
-    "karbon": 800.0,
+    "karbon": 550.0,
     "ilan": null,
     "adet_indirimi": null,
     "kademe": []
@@ -361,7 +361,7 @@
    ],
    "fiyat": {
     "standart": null,
-    "karbon": 600.0,
+    "karbon": 450.0,
     "ilan": null,
     "adet_indirimi": false,
     "kademe": []
