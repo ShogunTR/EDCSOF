@@ -14,7 +14,7 @@ P = [
   ["Stokta 1 adet","Standart polimer","8 adet 12 kalibre fişek"]),
  ("ipsc-kemer", "fisekik", "EDC SOF IPSC 24'lü Quad Load (Manyetik) Fişeklik + Kemer Seti", [25], "Ön sipariş", None,
   "Dinamik atıcılık (IPSC / IDPA) için geliştirilen kemer + 24'lü manyetik Quad Load ünitesi. İsteğe bağlı ekstra 12'li veya 24'lü üniteler eklenebilir.",
-  ["15 cm velcro yüzey, sert PVC gövde ve alüminyum paneller","12 adet yüksek güçlü neodyum mıknatıs, yaylı tolerans mekanizması","2 yıl koşulsuz parça ve servis garantisi","Kargo ücretsiz"]),
+  ["15 cm velcro yüzey, sert PVC gövde ve alüminyum paneller","12 adet yüksek güçlü neodyum mıknatıs, yaylı tolerans mekanizması","2 yıl koşulsuz parça ve servis garantisi","750 TL ve üzeri alışverişlerinizde kargo ücretsiz"]),
  ("edcsof-24", "fisekik", "EDC SOF 24 Görev Kemeri Fişekliği (24'lü, Manyetik ve Yaylı)", [23], "İlk parti", None,
   "Savaş / görev kemerleri için optimize edilmiş, antreman performansını öne alan ekonomik fişeklik modeli.",
   ["24 adet 12 kalibre fişek (2 sıra × 12)","Manyetik ve yaylı versiyon: mıknatıslı, yaylı fişek tutucular","Stokta 1 adet","Alüminyum sırt plakası","2 adet kemer klipsi","Kemere sıfır boşlukla oturan kilit mekanizması","Hızlı ve sezgisel çekiş","Ultra hafif ve rijit gövde"]),
