@@ -65,11 +65,11 @@ h2{font-size:clamp(2rem,4.6vw,3.1rem)}
 .cta{display:flex;flex-wrap:wrap;gap:.7rem}
 .motto{font:500 .8rem/1.4 var(--f-m);color:var(--muted);letter-spacing:.06em}
 .motto b{color:var(--ink);font-weight:500}
-.collage{display:grid;grid-template-columns:1fr 1fr 1fr;gap:.6rem;min-width:0}
-.collage figure{margin:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--surface);aspect-ratio:9/14}
-.collage figure:nth-child(2){transform:translateY(-1.4rem)}
+.collage{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;min-width:0}
+.collage figure{margin:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--surface);aspect-ratio:4/3}
+.collage figure:nth-child(even){transform:translateY(-1.2rem)}
 .collage img{width:100%;height:100%;object-fit:cover}
-@media (max-width:880px){.hero .wrap{grid-template-columns:1fr}.collage figure:nth-child(2){transform:none}}
+@media (max-width:880px){.hero .wrap{grid-template-columns:1fr}.collage figure:nth-child(even){transform:none}}
 
 /* facts */
 .facts{border-bottom:1px solid var(--line)}
@@ -220,9 +220,10 @@ dialog::backdrop{background:rgba(0,0,0,.72)}
       <p class="motto"><b>"Semper Supra"</b> · Vergili yasal sayfa · Silah ve mühimmat satışı yoktur</p>
     </div>
     <div class="collage" aria-hidden="true">
-      <figure><img src="img/DdUF04xIaYl.jpg" alt=""></figure>
-      <figure><img src="img/DcdgQWaF8A9.jpg" alt=""></figure>
-      <figure><img src="img/Dd8-NRmiKbN.jpg" alt=""></figure>
+      <figure><img src="img/hero-1.jpg" alt="" style="object-position:50% 45%"></figure>
+      <figure><img src="img/hero-2.jpg" alt=""></figure>
+      <figure><img src="img/hero-3.jpg" alt=""></figure>
+      <figure><img src="img/hero-4.jpg" alt=""></figure>
     </div>
   </div>
 </section>
