@@ -167,12 +167,13 @@
   {
    "id": "edcsof-24",
    "kategori": "fisekik",
-   "ad": "EDC SOF 24 Görev Kemeri Fişekliği (24'lü, Manyetik)",
-   "durum": "İlk parti",
+   "ad": "EDC SOF 24 Görev Kemeri Fişekliği (24'lü, Manyetik ve Yaylı)",
+   "durum": "Stokta",
    "aciklama": "Savaş / görev kemerleri için optimize edilmiş, antreman performansını öne alan ekonomik fişeklik modeli.",
    "ozellikler": [
     "24 adet 12 kalibre fişek (2 sıra × 12)",
-    "Mıknatıslı fişek tutucular",
+    "Manyetik ve yaylı versiyon: mıknatıslı, yaylı fişek tutucular",
+    "Stokta 1 adet",
     "Alüminyum sırt plakası",
     "2 adet kemer klipsi",
     "Kemere sıfır boşlukla oturan kilit mekanizması",
@@ -201,6 +202,7 @@
     "adet_indirimi": false,
     "kademe": []
    },
+   "adet_maks": 1,
    "malzeme": null
   },
   {
