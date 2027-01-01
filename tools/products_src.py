@@ -133,7 +133,7 @@ CATS = {"fisekik":"Fişeklikler","tufek":"Tüfek Tutucu & Askı","tabanca":"Taba
 EXTRA = {
     "g17-dummy-sarjor": {"ek_gorsel_once": ["img/g17-dummy-%d.jpg" % i for i in range(1,6)], "adet_maks": 3, "sor": ["Silah modeli / jenerasyon:"]},
     "kasa-sabitleme": {"ek_gorsel_once": ["img/kasa-sabitleme-%d.jpg" % i for i in range(1,5)], "yerel_video": ["vid/kasa-sabitleme.mp4"], "renk_yok": True},
-    "edcsof-24": {"ek_gorsel_once": ["img/edcsof-24-%d.jpg" % i for i in range(1,7)], "yerel_video": ["vid/edcsof-24.mp4"], "ig_gorsel_yok": True, "adet_maks": 1},
+    "edcsof-24": {"ek_gorsel_once": ["img/edcsof-24-%d.jpg" % i for i in range(1,7)], "yerel_video": ["vid/edcsof-24.mp4"], "ig_gorsel_yok": True, "adet_maks": 1, "renk_yok": True},
  "garaj-fast-load-8": {"ek_gorsel_once": ["img/fast-load-8-1.jpg","img/fast-load-8-2.jpg","img/fast-load-8-3.jpg","img/fast-load-8-4.jpg"], "adet_maks": 1},
  "garaj-quad-load-12": {"ek_gorsel_once": ["img/quad-load-12-1.jpg","img/quad-load-12-2.jpg","img/quad-load-12-3.jpg","img/quad-load-12-4.jpg","img/quad-load-12-5.jpg"]},
  "kurt-disi": {"sor": ["Yalnızca kolluk kuvvetleri mensuplarına satılır; gönderim öncesi WhatsApp'tan kurum kimliği istenir."]},
