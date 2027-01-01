@@ -53,23 +53,25 @@ h2{font-size:clamp(2rem,4.6vw,3.1rem)}
 .nav .btn{padding:.55rem .85rem;font-size:.86rem;color:#06260f}
 @media (max-width:780px){.nav a:not(.btn){display:none}}
 
-/* hero */
-.hero{border-bottom:1px solid var(--line);background:
-  radial-gradient(1200px 500px at 85% -10%,rgba(201,164,106,.10),transparent 60%),
-  repeating-linear-gradient(135deg,rgba(255,255,255,.018) 0 2px,transparent 2px 14px)}
-.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;padding-block:clamp(2.5rem,6vw,5rem)}
-.hero h1{font-size:clamp(2.9rem,7.2vw,5.6rem)}
+/* hero v2 */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);min-height:clamp(560px,86vh,820px);display:flex;align-items:flex-end;background:#0b0c0a}
+.hero-bg{position:absolute;inset:0;background:url(img/hero-bg.jpg) 0% 38%/max(150%,1400px) auto no-repeat}
+.hero::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(90deg,rgba(11,12,10,.94) 0%,rgba(11,12,10,.78) 34%,rgba(11,12,10,.25) 62%,rgba(11,12,10,.05) 100%),
+  linear-gradient(0deg,rgba(11,12,10,.9) 0%,rgba(11,12,10,0) 38%)}
+.hero .wrap{position:relative;z-index:1;display:block;width:100%;padding-block:clamp(3rem,9vh,6rem)}
+.hero-t{display:grid;gap:1.4rem;max-width:620px}
+.hero h1{font-size:clamp(2.7rem,6.4vw,5.4rem);line-height:.95}
 .hero h1 em{font-style:normal;color:var(--accent)}
-.hero-t{display:grid;gap:1.3rem;min-width:0}
-.hero-t .lead{font-size:1.12rem}
+.hero-t .lead{font-size:1.15rem;color:#d9d6cc;max-width:34em}
+.hero .rule{width:64px;height:3px;background:var(--accent)}
 .cta{display:flex;flex-wrap:wrap;gap:.7rem}
-.motto{font:500 .8rem/1.4 var(--f-m);color:var(--muted);letter-spacing:.06em}
+.motto{font:500 .8rem/1.4 var(--f-m);color:#a9a69c;letter-spacing:.06em}
 .motto b{color:var(--ink);font-weight:500}
-.collage{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;min-width:0}
-.collage figure{margin:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--surface);aspect-ratio:4/3}
-.collage figure:nth-child(even){transform:translateY(-1.2rem)}
-.collage img{width:100%;height:100%;object-fit:cover}
-@media (max-width:880px){.hero .wrap{grid-template-columns:1fr}.collage figure:nth-child(even){transform:none}}
+@media (max-width:880px){.hero{display:block;min-height:0}
+ .hero-bg{position:relative;height:min(58svh,520px);background-position:38% 40%;background-size:cover}
+ .hero::after{inset:0 0 auto 0;height:min(58svh,520px);background:linear-gradient(0deg,rgba(11,12,10,1) 0%,rgba(11,12,10,0) 45%)}
+ .hero .wrap{margin-top:-4.5rem;padding-top:0;padding-bottom:2.6rem}}
 
 /* facts */
 .facts{border-bottom:1px solid var(--line)}
@@ -208,22 +210,18 @@ dialog::backdrop{background:rgba(0,0,0,.72)}
 
 <main id="top">
 <section class="hero">
+  <div class="hero-bg" role="img" aria-label="EDC SOF fişeklik ile sahada"></div>
   <div class="wrap">
     <div class="hero-t">
       <span class="eyebrow">EDC SOF Atölyesi · 3D üretim</span>
       <h1>Sahada test edilen <em>taktik</em> ve EDC ekipmanı</h1>
-      <p class="lead">Fişeklikler, tüfek ve tabanca tutucular, şarjör ekipmanı, mühimmat depolama ve koleksiyon ürünleri. Hepsi EDC SOF atölyesinde tasarlanıp siparişinize göre üretilir.</p>
+      <span class="rule"></span>
+      <p class="lead">Fişeklikler, tüfek ve tabanca tutucular, şarjör ekipmanı ve mühimmat depolama. Hepsi EDC SOF atölyesinde tasarlanıp siparişinize göre üretilir.</p>
       <div class="cta">
         <a class="btn btn-acc" href="#urunler">Ürünleri incele</a>
         <a class="btn btn-wa js-wa" href="#" target="_blank" rel="noopener">WhatsApp'tan sipariş ver</a>
       </div>
       <p class="motto"><b>"Semper Supra"</b> · Vergili yasal sayfa · Silah ve mühimmat satışı yoktur</p>
-    </div>
-    <div class="collage" aria-hidden="true">
-      <figure><img src="img/hero-1.jpg" alt="" style="object-position:50% 45%"></figure>
-      <figure><img src="img/hero-2.jpg" alt=""></figure>
-      <figure><img src="img/hero-3.jpg" alt=""></figure>
-      <figure><img src="img/hero-4.jpg" alt=""></figure>
     </div>
   </div>
 </section>
