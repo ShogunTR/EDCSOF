@@ -274,14 +274,13 @@
     "Tüm M-LOK kundaklara modifikasyonsuz montaj",
     "Sert geri tepmede fişeği düşürmez, çekince takılmadan gelir",
     "Tüm standart 12 Ga fişek boylarıyla uyumlu",
-    "M-LOK vida ve somun seti pakete dahil değildir, ayrıca temin edilmelidir"
+    "M-LOK vidalar dahil değildir, dilenirse +150 TL'ye gönderilir"
    ],
    "gorseller": [
-    "img/mlok-acil-1.jpg",
-    "img/mlok-acil-2.jpg",
-    "img/mlok-acil-3.jpg",
-    "img/mlok-acil-4.jpg",
-    "img/DfxNJppi2ga.jpg"
+    "img/mlok-acil-r1.jpg",
+    "img/mlok-acil-r2.jpg",
+    "img/mlok-acil-r3.jpg",
+    "img/mlok-acil-r4.jpg"
    ],
    "instagram": [
     "https://www.instagram.com/reel/DfxNJppi2ga/"
@@ -296,6 +295,9 @@
     "adet_indirimi": null,
     "kademe": []
    },
+   "sor": [
+    "M-LOK vida (+150 TL) istiyor musunuz?:"
+   ],
    "malzeme": [
     "karbon"
    ]
