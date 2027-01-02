@@ -6,6 +6,9 @@ P = [
  ("quad-load-12", "fisekik", "Quad Load Fişeklik 12'li Manyetik (12 Cal)", [31,51], "Siparişe üretim", None,
   "Antrenman ve müsabakalarda hız ve dayanıklılık arayanlar için EDC SOF atölye imalatı fişeklik. IPSC ve ağır taktik kullanım için kırılmazlık ve esneklik dengesi optimize edildi.",
   ["12 adet 12 kalibre fişek kapasitesi","Tek-Lok tarzı üniversal toka: günlük/savaşçı kemeri ve plaka taşıyıcı uyumu","Neodyum mıknatıslı manyetik fişek tutucular","Yaylı mekanizma ile fişeği sabit tutar","Kemer klipsi","Kemere sıfır boşlukla oturan kilit mekanizması","Hızlı ve sezgisel çekiş","Ultra hafif ve rijit gövde"]),
+ ("manyetik-8", "fisekik", "EDC SOF Quad Load Fişeklik 8'li Manyetik (12 Cal)", [], "Siparişe üretim", None,
+  "Antrenman ve müsabakalarda hız ve dayanıklılık arayanlar için EDC SOF atölye imalatı fişeklik. IPSC ve ağır taktik kullanım için kırılmazlık ve esneklik dengesi optimize edildi.",
+  ["8 adet 12 kalibre fişek kapasitesi","Tek-Lok tarzı üniversal toka: günlük/savaşçı kemeri ve plaka taşıyıcı uyumu","Neodyum mıknatıslı manyetik fişek tutucular","Yaylı mekanizma ile fişeği sabit tutar","Kemer klipsi","Kemere sıfır boşlukla oturan kilit mekanizması","Hızlı ve sezgisel çekiş","Ultra hafif ve rijit gövde"]),
  ("garaj-quad-load-12", "garaj", "Quad Load Fişeklik 12'li Manyetik, Polimer (Garaj)", [], "Tükendi", None,
   "12'li Manyetik Quad Load fişeklik, standart polimer. Şu an stokta yok.",
   ["Şu an stokta yok","Standart polimer","12 adet 12 kalibre fişek kapasitesi","Neodyum mıknatıslı manyetik fişek tutucular","Yaylı mekanizma ile fişeği sabit tutar","Kemer klipsi","Kemere sıfır boşlukla oturan kilit mekanizması","Hızlı ve sezgisel çekiş","Ultra hafif ve rijit gövde"]),
@@ -140,6 +143,7 @@ CATS = {"fisekik":"Fişeklikler","tufek":"Tüfek Tutucu & Askı","tabanca":"Taba
 
 # Ürüne özel ek alanlar: baslangic = fiyat "...'den başlayan"; sor = WhatsApp mesajına eklenecek sorular
 EXTRA = {
+    "manyetik-8": {"ek_gorsel_once": ["img/manyetik-8-%d.jpg" % i for i in range(1,6)]},
     "organizer-canik": {"ek_gorsel_once": ["img/organizer-1.jpg", "img/organizer-2.jpg"], "yerel_video": ["vid/organizer.mp4"]},
     "organizer-sig": {"ek_gorsel_once": ["img/organizer-5.jpg", "img/organizer-6.jpg", "img/organizer-2.jpg"]},
     "organizer-microtech": {"secenek": {"ad": "Renk", "liste": ["Siyah", "Kum rengi"]}, "ek_gorsel_once": ["img/organizer-3.jpg", "img/organizer-4.jpg", "img/organizer-7.jpg", "img/organizer-8.jpg", "img/organizer-9.jpg"]},

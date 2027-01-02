@@ -63,6 +63,40 @@
    "malzeme": null
   },
   {
+   "id": "manyetik-8",
+   "kategori": "fisekik",
+   "ad": "EDC SOF Quad Load Fişeklik 8'li Manyetik (12 Cal)",
+   "durum": "Siparişe üretim",
+   "aciklama": "Antrenman ve müsabakalarda hız ve dayanıklılık arayanlar için EDC SOF atölye imalatı fişeklik. IPSC ve ağır taktik kullanım için kırılmazlık ve esneklik dengesi optimize edildi.",
+   "ozellikler": [
+    "8 adet 12 kalibre fişek kapasitesi",
+    "Tek-Lok tarzı üniversal toka: günlük/savaşçı kemeri ve plaka taşıyıcı uyumu",
+    "Neodyum mıknatıslı manyetik fişek tutucular",
+    "Yaylı mekanizma ile fişeği sabit tutar",
+    "Kemer klipsi",
+    "Kemere sıfır boşlukla oturan kilit mekanizması",
+    "Hızlı ve sezgisel çekiş",
+    "Ultra hafif ve rijit gövde"
+   ],
+   "gorseller": [
+    "img/manyetik-8-1.jpg",
+    "img/manyetik-8-2.jpg",
+    "img/manyetik-8-3.jpg",
+    "img/manyetik-8-4.jpg",
+    "img/manyetik-8-5.jpg"
+   ],
+   "instagram": [],
+   "video": [],
+   "fiyat": {
+    "standart": 2000.0,
+    "karbon": 3500.0,
+    "ilan": null,
+    "adet_indirimi": false,
+    "kademe": []
+   },
+   "malzeme": null
+  },
+  {
    "id": "garaj-quad-load-12",
    "kategori": "garaj",
    "ad": "Quad Load Fişeklik 12'li Manyetik, Polimer (Garaj)",
