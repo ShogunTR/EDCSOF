@@ -110,7 +110,7 @@ P = [
   ["Ev ve ofis için","Ceplerdeki her şeye bir yer"]),
  ("chin-mount", "ekipman", "Aksiyon Kamerası Çene Aparatı (Chin Mount)", [59], "Stokta", 650,
   "Her marka ve model kaska uyumlu, POV çekim için kask çene bağlantı aparatı.",
-  ["UV ve rüzgar dayanımlı teknik filament","Orijinal 3M VHB bant","Fiyat 2026 boyunca sabit, kargo dahil"]),
+  ["UV ve rüzgar dayanımlı teknik filament","Orijinal 3M VHB bant","Kargo dahil"]),
  ("figur-25", "koleksiyon", "Kişiye Özel Koleksiyon Figürü (25 cm)", [11], "Siparişe üretim", None,
   "Özel kaideli, isim, unvan ve logo ile kişiselleştirilebilen 25 cm koleksiyon figürü.",
   ["Yüksek detaylı figür","Kişiye ve kuruma özel kaide","Özel renk kombinasyonları"]),
