@@ -376,12 +376,13 @@
   },
   {
    "id": "fisekik-50",
-   "kategori": "fisekik",
-   "ad": "50'li Fişeklik (12 Cal)",
+   "kategori": "depolama",
+   "ad": "50 Fişek Kapasiteli Fişek Muhafaza Kutusu (12 Cal)",
    "durum": "Siparişe üretim",
-   "aciklama": "12 kalibre için 50 fişek kapasiteli, kullanımı basit fişeklik. Onlarca renk seçeneği var.",
+   "aciklama": "12 kalibre fişekleri düzenli ve korunaklı saklamak için 50 fişek kapasiteli, kullanımı basit muhafaza kutusu. Onlarca renk seçeneği var.",
    "ozellikler": [
-    "50 fişek kapasitesi",
+    "50 adet 12 kalibre fişek kapasitesi",
+    "Fişek muhafaza ve taşıma kutusu",
     "Renk seçimi size kalmış"
    ],
    "gorseller": [
@@ -396,7 +397,7 @@
    "fiyat": {
     "standart": null,
     "karbon": null,
-    "ilan": 2700.0,
+    "ilan": 2200.0,
     "adet_indirimi": false,
     "kademe": []
    },
