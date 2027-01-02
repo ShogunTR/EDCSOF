@@ -1322,27 +1322,15 @@
    "aciklama": "Anahtar, telefon, cüzdan, fener, çakı ve bozuk parayı tek yerde toplayan masa üstü organizer.",
    "ozellikler": [
     "Ev ve ofis için",
-    "Ceplerdeki her şeye bir yer",
-    "5 bölmeli iç yapı, dokulu desenli alt yüz",
-    "Farklı renk ve logo seçenekleri (siyah, kum rengi)"
+    "Ceplerdeki her şeye bir yer"
    ],
    "gorseller": [
-    "img/organizer-1.jpg",
-    "img/organizer-2.jpg",
-    "img/organizer-3.jpg",
-    "img/organizer-4.jpg",
-    "img/organizer-5.jpg",
-    "img/organizer-6.jpg",
-    "img/organizer-7.jpg",
-    "img/organizer-8.jpg",
-    "img/organizer-9.jpg",
     "img/DdSBIkHokWk.jpg"
    ],
    "instagram": [
     "https://www.instagram.com/reel/DdSBIkHokWk/"
    ],
    "video": [
-    "vid/organizer.mp4",
     "https://www.instagram.com/reel/DdSBIkHokWk/"
    ],
    "fiyat": {
@@ -1351,6 +1339,100 @@
     "ilan": 1200.0,
     "adet_indirimi": false,
     "kademe": []
+   },
+   "malzeme": null
+  },
+  {
+   "id": "organizer-canik",
+   "kategori": "ekipman",
+   "ad": "EDC Organizer – Canik Logolu",
+   "durum": "Siparişe üretim",
+   "aciklama": "Anahtar, telefon, cüzdan, fener, çakı ve bozuk parayı tek yerde toplayan, Canik logolu masa üstü organizer.",
+   "ozellikler": [
+    "Ev ve ofis için",
+    "Ceplerdeki her şeye bir yer",
+    "5 bölmeli iç yapı, dokulu desenli alt yüz",
+    "Renk: siyah gövde, kırmızı kenar"
+   ],
+   "gorseller": [
+    "img/organizer-1.jpg",
+    "img/organizer-2.jpg"
+   ],
+   "instagram": [],
+   "video": [
+    "vid/organizer.mp4"
+   ],
+   "fiyat": {
+    "standart": null,
+    "karbon": null,
+    "ilan": 1200.0,
+    "adet_indirimi": false,
+    "kademe": []
+   },
+   "malzeme": null
+  },
+  {
+   "id": "organizer-sig",
+   "kategori": "ekipman",
+   "ad": "EDC Organizer – SIG Logolu",
+   "durum": "Siparişe üretim",
+   "aciklama": "Anahtar, telefon, cüzdan, fener, çakı ve bozuk parayı tek yerde toplayan, SIG logolu masa üstü organizer.",
+   "ozellikler": [
+    "Ev ve ofis için",
+    "Ceplerdeki her şeye bir yer",
+    "5 bölmeli iç yapı, dokulu desenli alt yüz",
+    "Renk: siyah gövde, beyaz kenar"
+   ],
+   "gorseller": [
+    "img/organizer-5.jpg",
+    "img/organizer-6.jpg",
+    "img/organizer-2.jpg"
+   ],
+   "instagram": [],
+   "video": [],
+   "fiyat": {
+    "standart": null,
+    "karbon": null,
+    "ilan": 1200.0,
+    "adet_indirimi": false,
+    "kademe": []
+   },
+   "malzeme": null
+  },
+  {
+   "id": "organizer-microtech",
+   "kategori": "ekipman",
+   "ad": "EDC Organizer – Microtech Logolu",
+   "durum": "Siparişe üretim",
+   "aciklama": "Anahtar, telefon, cüzdan, fener, çakı ve bozuk parayı tek yerde toplayan, Microtech logolu masa üstü organizer.",
+   "ozellikler": [
+    "Ev ve ofis için",
+    "Ceplerdeki her şeye bir yer",
+    "5 bölmeli iç yapı, dokulu desenli alt yüz",
+    "Renk: siyah veya kum rengi gövde, kırmızı kenar"
+   ],
+   "gorseller": [
+    "img/organizer-3.jpg",
+    "img/organizer-4.jpg",
+    "img/organizer-7.jpg",
+    "img/organizer-8.jpg",
+    "img/organizer-9.jpg"
+   ],
+   "instagram": [],
+   "video": [],
+   "fiyat": {
+    "standart": null,
+    "karbon": null,
+    "ilan": 1200.0,
+    "adet_indirimi": false,
+    "kademe": []
+   },
+   "secenek": {
+    "ad": "Renk",
+    "liste": [
+     "Siyah",
+     "Kum rengi"
+    ]
    },
    "malzeme": null
   },

@@ -107,7 +107,16 @@ P = [
   ["Walker's / Earmor / Impact Sport %100 uyum","Tam oturan iç yapı"]),
  ("organizer", "ekipman", "Günlük Eşya (EDC) Organizeri", [32], "Siparişe üretim", None,
   "Anahtar, telefon, cüzdan, fener, çakı ve bozuk parayı tek yerde toplayan masa üstü organizer.",
-  ["Ev ve ofis için","Ceplerdeki her şeye bir yer","5 bölmeli iç yapı, dokulu desenli alt yüz","Farklı renk ve logo seçenekleri (siyah, kum rengi)"]),
+  ["Ev ve ofis için","Ceplerdeki her şeye bir yer"]),
+ ("organizer-canik", "ekipman", "EDC Organizer – Canik Logolu", [], "Siparişe üretim", None,
+  "Anahtar, telefon, cüzdan, fener, çakı ve bozuk parayı tek yerde toplayan, Canik logolu masa üstü organizer.",
+  ["Ev ve ofis için","Ceplerdeki her şeye bir yer","5 bölmeli iç yapı, dokulu desenli alt yüz","Renk: siyah gövde, kırmızı kenar"]),
+ ("organizer-sig", "ekipman", "EDC Organizer – SIG Logolu", [], "Siparişe üretim", None,
+  "Anahtar, telefon, cüzdan, fener, çakı ve bozuk parayı tek yerde toplayan, SIG logolu masa üstü organizer.",
+  ["Ev ve ofis için","Ceplerdeki her şeye bir yer","5 bölmeli iç yapı, dokulu desenli alt yüz","Renk: siyah gövde, beyaz kenar"]),
+ ("organizer-microtech", "ekipman", "EDC Organizer – Microtech Logolu", [], "Siparişe üretim", None,
+  "Anahtar, telefon, cüzdan, fener, çakı ve bozuk parayı tek yerde toplayan, Microtech logolu masa üstü organizer.",
+  ["Ev ve ofis için","Ceplerdeki her şeye bir yer","5 bölmeli iç yapı, dokulu desenli alt yüz","Renk: siyah veya kum rengi gövde, kırmızı kenar"]),
  ("chin-mount", "ekipman", "Aksiyon Kamerası Çene Aparatı (Chin Mount)", [59], "Stokta", 650,
   "Her marka ve model kaska uyumlu, POV çekim için kask çene bağlantı aparatı.",
   ["UV ve rüzgar dayanımlı teknik filament","Orijinal 3M VHB bant","Kargo dahil"]),
@@ -131,7 +140,9 @@ CATS = {"fisekik":"Fişeklikler","tufek":"Tüfek Tutucu & Askı","tabanca":"Taba
 
 # Ürüne özel ek alanlar: baslangic = fiyat "...'den başlayan"; sor = WhatsApp mesajına eklenecek sorular
 EXTRA = {
-    "organizer": {"ek_gorsel_once": ["img/organizer-%d.jpg" % i for i in range(1,10)], "yerel_video": ["vid/organizer.mp4"]},
+    "organizer-canik": {"ek_gorsel_once": ["img/organizer-1.jpg", "img/organizer-2.jpg"], "yerel_video": ["vid/organizer.mp4"]},
+    "organizer-sig": {"ek_gorsel_once": ["img/organizer-5.jpg", "img/organizer-6.jpg", "img/organizer-2.jpg"]},
+    "organizer-microtech": {"secenek": {"ad": "Renk", "liste": ["Siyah", "Kum rengi"]}, "ek_gorsel_once": ["img/organizer-3.jpg", "img/organizer-4.jpg", "img/organizer-7.jpg", "img/organizer-8.jpg", "img/organizer-9.jpg"]},
     "g17-dummy-sarjor": {"ek_gorsel_once": ["img/g17-dummy-%d.jpg" % i for i in range(1,6)], "adet_maks": 3, "sor": ["Silah modeli / jenerasyon:"]},
     "kasa-sabitleme": {"ek_gorsel_once": ["img/kasa-sabitleme-%d.jpg" % i for i in range(1,5)], "yerel_video": ["vid/kasa-sabitleme.mp4"], "renk_yok": True},
     "edcsof-24": {"ek_gorsel_once": ["img/edcsof-24-%d.jpg" % i for i in range(1,7)], "yerel_video": ["vid/edcsof-24.mp4"], "ig_gorsel_yok": True, "adet_maks": 1, "renk_yok": True},
