@@ -383,7 +383,8 @@
    "ozellikler": [
     "50 adet 12 kalibre fişek kapasitesi",
     "Fişek muhafaza ve taşıma kutusu",
-    "Renk seçimi size kalmış"
+    "Renk seçimi size kalmış",
+    "Kum rengi olarak sipariş edilmesi durumunda fiyat 2.700 TL'dir"
    ],
    "gorseller": [
     "img/fisekik-50-1.jpg"
@@ -401,7 +402,17 @@
     "adet_indirimi": false,
     "kademe": []
    },
-   "malzeme": null
+   "malzeme": null,
+   "versiyonlar": [
+    {
+     "ad": "Standart renk",
+     "fiyat": 2200.0
+    },
+    {
+     "ad": "Kum rengi",
+     "fiyat": 2700.0
+    }
+   ]
   },
   {
    "id": "rrs",

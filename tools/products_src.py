@@ -35,7 +35,7 @@ P = [
   ["Neodyum mıknatıs ve geçmeli kilit","3M VHB: vida ve delme yok, 90°C dayanım","Sağ/sol el, üstten/alttan yükleme","70 mm'ye kadar 12 kalibre kovanlarla uyumlu"]),
  ("fisekik-50", "depolama", "50 Fişek Kapasiteli Fişek Muhafaza Kutusu (12 Cal)", [19], "Siparişe üretim", None,
   "12 kalibre fişekleri düzenli ve korunaklı saklamak için 50 fişek kapasiteli, kullanımı basit muhafaza kutusu. Onlarca renk seçeneği var.",
-  ["50 adet 12 kalibre fişek kapasitesi","Fişek muhafaza ve taşıma kutusu","Renk seçimi size kalmış"]),
+  ["50 adet 12 kalibre fişek kapasitesi","Fişek muhafaza ve taşıma kutusu","Renk seçimi size kalmış","Kum rengi olarak sipariş edilmesi durumunda fiyat 2.700 TL'dir"]),
  ("rrs", "tufek", "RRS Rifle Retention System", [45,30,38], "Siparişe üretim", None,
   "12 GA tüfekleri kilitli kasada, duvarda veya çalışma alanında istenen açıyla sabitlemek için tutucu.",
   ["İki versiyon: Vidalı veya Manyetik (neodyum mıknatıslı)","Dipçik tablası dahil","Çizmeyen esnek iç tutma yapısı","12 GA tüfekler için","Renk kombinasyonu seçilebilir"]),
