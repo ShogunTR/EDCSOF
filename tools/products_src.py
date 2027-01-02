@@ -33,7 +33,7 @@ P = [
  ("plus-one", "fisekik", "+1 Match Saver (12 GA)", [49], "Stokta", None,
   "Pompalı ve yarı otomatik tüfeklerde 1 saniyeden kısa sürede +1 fişek için aletsiz kurulan tutucu.",
   ["Neodyum mıknatıs ve geçmeli kilit","3M VHB: vida ve delme yok, 90°C dayanım","Sağ/sol el, üstten/alttan yükleme","70 mm'ye kadar 12 kalibre kovanlarla uyumlu"]),
- ("fisekik-50", "depolama", "50 Fişek Kapasiteli Fişek Muhafaza Kutusu (12 Cal)", [19], "Siparişe üretim", None,
+ ("fisekik-50", "fisekik", "50 Fişek Kapasiteli Fişek Muhafaza Kutusu (12 Cal)", [19], "Siparişe üretim", None,
   "12 kalibre fişekleri düzenli ve korunaklı saklamak için 50 fişek kapasiteli, kullanımı basit muhafaza kutusu. Onlarca renk seçeneği var.",
   ["50 adet 12 kalibre fişek kapasitesi","Fişek muhafaza ve taşıma kutusu","Renk seçimi size kalmış","Kum rengi olarak sipariş edilmesi durumunda fiyat 2.700 TL'dir"]),
  ("rrs", "tufek", "RRS Rifle Retention System", [45,30,38], "Siparişe üretim", None,
